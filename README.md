@@ -10,8 +10,8 @@
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK%20(v1.0.0)-34F2E8?style=for-the-badge&logo=android&logoColor=0B1220)](https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://moopuu.github.io/droid-recomp/)
 [![License](https://img.shields.io/badge/License-MIT-377BB6?style=for-the-badge)](LICENSE)
-[![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-379%2B%20Playable-34F2E8?style=for-the-badge)](catalog.json)
-[![Emulators Hub](https://img.shields.io/badge/Emulators-Curated%20Suites-34F2E8?style=for-the-badge)](emulators.json)
+[![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-500%2B%20Playable%20%26%20Alpha-34F2E8?style=for-the-badge)](catalog.json)
+[![Emulators Hub](https://img.shields.io/badge/Emulators-60%20Curated%20Suites-34F2E8?style=for-the-badge)](emulators.json)
 [![BYOR Legal](https://img.shields.io/badge/Zero%20ROMs-100%25%20Legal%20BYOR-52B788?style=for-the-badge)](#-legal-compliance--byor-architecture)
 [![Themes](https://img.shields.io/badge/Themes-Midnight%20%7C%20Light%20%7C%20OLED-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
 [![Obtainium Ready](https://img.shields.io/badge/Sync-Obtainium%20Ready-F77F00?style=for-the-badge)](https://github.com/ImranR98/Obtainium)
@@ -34,7 +34,7 @@
 
 **DroidRecomp** is the definitive open-source catalog, game launcher, and native Android application designed specifically for mobile retro gaming, game recompilations, source ports, and verified emulators. While traditional emulators interpret machine instructions dynamically with heavy performance overhead, **static recompilations and decompilations** recompile original game machine code directly into native ARM64 C/C++ or compile cleanly from reverse-engineered source trees.
 
-DroidRecomp indexes **379 verified native Android ports and static recompilations** and **curated Android emulators (Free & Paid) + Mesa Turnip GPU drivers** with step-by-step setup guides, hardware compatibility flags, dual English & Arabic localization, triple-theme switching (Midnight Slate, Cyber Frost Light, and Pure AMOLED Black), an integrated 1-tap game launcher with device app auto-detection, and deep-linking into **Obtainium** for seamless background updates.
+DroidRecomp indexes **500+ verified native Android ports and static recompilations** and **60 curated Android emulators (Free & Paid) + Mesa Turnip GPU driver suites** with step-by-step setup guides, hardware compatibility flags, dual English & Arabic localization, triple-theme switching (Midnight Slate, Cyber Frost Light, and Pure AMOLED Black), an integrated 1-tap game launcher with device app auto-detection, and deep-linking into **Obtainium** for seamless background updates.
 
 ---
 
@@ -65,7 +65,7 @@ DroidRecomp indexes **379 verified native Android ports and static recompilation
     <td width="50%">
       <h3>⚡ Android Emulators Hub</h3>
       <ul>
-        <li>Curated console & PC emulators (NetherSX2, Sudachi, Dolphin, PPSSPP, Lime3DS, DuckStation, Vita3K, Winlator, Mobox, melonDS, Flycast, ScummVM, etc.).</li>
+        <li>Curated console & PC emulators (NetherSX2, Eden, Citron, Kenji-NX, Azahar, Cemu Android, aPS3e, RPCSX, Sudachi, Dolphin, PPSSPP, DuckStation, Vita3K, Winlator, GameNative, MiceWine, melonDS, Flycast, ScummVM, ES-DE, etc.).</li>
         <li>Direct APK download links, Obtainium deep links, and GitHub source links.</li>
         <li>Mesa Turnip Qualcomm Adreno GPU driver package companion.</li>
       </ul>
@@ -92,11 +92,13 @@ Games are organized strictly by the original console or platform they were porte
 | **Nintendo 64** | Static Recomp & Decomp | *Zelda: Ocarina of Time* (Shipwright & Zelda64Recomp), *Majora's Mask* (2Ship2Harkinian), *Super Mario 64* (sm64ex), *Perfect Dark*, *Banjo-Kazooie*, *Doom 64 Remastered* | Touch & Gamepad |
 | **PlayStation 1** | C Decomp / Native C | *Silent Hill*, *Driver 2*, *Crash Bandicoot*, *Crash Team Racing* (OpenCTR), *Ace Combat 3: Electrosphere*, *Classic Tomb Raider I & II*, *wipEout*, *Heart of Darkness* | Touch & Gamepad |
 | **PlayStation 2** | OpenGOAL Source Port | *Jak and Daxter: The Precursor Legacy* (OpenGOAL Android), *Bully: Anniversary Edition*, *Dragon Ball Z: Budokai Tenkaichi 3*, *The Simpsons: Hit & Run* | Gamepad / Turnip |
-| **PlayStation 3** | Native ARM64 Source Port | *God of War III Remastered* | Gamepad / Turnip |
-| **Xbox 360** | ReXGlue Static Recomp | *Sonic Unleashed Recomp*, *Skate 3*, *Forza Horizon*, *GoldenEye 007 (XBLA)*, *Call of Duty: Black Ops II*, *Dante's Inferno* | Gamepad / Turnip |
-| **Original Xbox** | Native Decomp | *Halo: Combat Evolved*, *Black*, *Buffy the Vampire Slayer*, *Dead or Alive: Xtreme Beach Volleyball* | Gamepad / Turnip |
-| **GameCube & Wii** | Native Decomp & Engine Ports | *Super Mario Sunshine*, *Skies of Arcadia Legends*, *Super Mario Galaxy*, *Mario Kart Wii*, *The Legend of Zelda: The Wind Waker HD* | Touch & Gamepad |
-| **Nintendo Switch** | Native Source Port | *The Legend of Zelda: Echoes of Wisdom*, *Pokémon: Let's Go, Eevee!*, *Diablo II: Resurrected*, *Breath of the Wild* | Touch & Gamepad |
+| **PlayStation 3 & 4** | Native ARM64 & Source Ports | *Dragon's Crown Pro* (OpenCrown), *God of War III Remastered*, *.hack//Versus*, *Bloodborne*, *Uncharted Collection*, *P.T.* | Gamepad / Turnip |
+| **Xbox 360** | ReXGlue Static Recomp | *Sonic Unleashed Recomp*, *Skate 3*, *Forza Horizon*, *GoldenEye 007 (XBLA)*, *Fable II*, *BioShock*, *Metal Gear Rising: Revengeance*, *Dragon Ball Z: Budokai 3 HD* | Gamepad / Turnip |
+| **Original Xbox** | Native Decomp & Recomp | *Halo: Combat Evolved*, *Ninja Gaiden Black*, *JSRF: Jet Set Radio Future*, *Soulcalibur II*, *Need for Speed: Most Wanted Black Edition*, *Black* | Gamepad / Turnip |
+| **GameCube, Wii & Wii U** | Native Decomp & Static Recomp | *Super Mario Sunshine*, *Metroid Prime 2: Echoes*, *Skies of Arcadia Legends*, *Super Mario Galaxy*, *Mario Kart Wii*, *Zelda: The Wind Waker HD*, *New Super Mario Bros. U* | Touch & Gamepad |
+| **Nintendo Switch** | Native ARM64 & Static Recomp | *Zelda: Tears of the Kingdom*, *Monster Hunter Rise*, *Monster Hunter Generations Ultimate*, *Dark Souls: Remastered*, *Super Mario Odyssey*, *Metroid Prime Remastered* | Touch & Gamepad |
+| **Nintendo 3DS & DS** | Decomp & Static Recomp | *Metroid: Samus Returns*, *Zelda: Ocarina of Time 3D*, *Monster Hunter 4 Ultimate*, *Metroid Prime: Hunters*, *Mario Kart DS*, *Zelda: Twilight Princess DS* | Touch & Gamepad |
+| **PSP & PS Vita** | Static Recomp & Source Ports | *Monster Hunter Portable 3rd HD*, *God of War Collection*, *Persona 4 Golden*, *Kingdom Hearts: Birth by Sleep* | Touch & Gamepad |
 | **Apple Arcade / iOS** | Mobile Native Port | *Rayman Mini*, *Sonic Dream Team* | Touch & Gamepad |
 | **Sega Genesis & Saturn** | C Engine Ports | *Sonic 3 & Knuckles* (Sonic 3 A.I.R.), *Sonic R* | Touch & Gamepad |
 | **Game Boy Family** | Native C Ports | *Pokémon Red/Blue* (Gen 1 Recomp), *Pokémon Gold/Silver* (Gen 2 Recomp), *Super Mario Land 2*, *Pokémon Emerald/FireRed* (pokeemerald), *AM2R* | Touch & Gamepad |
@@ -160,8 +162,8 @@ The compiled, tree-shaken APK will be output to `build/app/outputs/flutter-apk/a
 ├── index.html                     # Semantic responsive web application
 ├── styles.css                     # Neon cyan & dark midnight design system
 ├── app.js                         # Web router, launcher intent handler & submission wizard
-├── catalog.js / catalog.json      # 379 verified Android recompilations & source ports
-├── emulators.js / emulators.json  # Curated Android emulators & Turnip drivers
+├── catalog.js / catalog.json      # 500+ verified Android recompilations & source ports
+├── emulators.js / emulators.json  # 60 curated Android emulators & Turnip GPU driver suites
 ├── manifest.json                  # Progressive Web App (PWA) manifest
 ├── favicon.svg                    # Brand vector SVG favicon
 ├── DroidRecomp Logo.svg           # High-resolution vector brand logo

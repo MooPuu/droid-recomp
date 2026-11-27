@@ -53,7 +53,7 @@ jobs:
               
               # Normalize origin
               origin_id = 'pc_classic'
-              for k in ['n64', 'x360', 'xbox', 'gc', 'wii', 'ps1', 'ps2', 'psp', 'snes', 'gba', 'gbc', 'nds', 'switch', 'dreamcast']:
+              for k in ['n64', 'x360', 'xbox', 'gc', 'wiiu', 'wii', 'ps1', 'ps2', 'ps3', 'ps4', 'psp', 'vita', 'snes', 'gba', 'gbc', '3ds', 'nds', 'switch', 'dreamcast']:
                   if k in origin.lower():
                       origin_id = k
                       break
@@ -108,7 +108,7 @@ jobs:
               json.dump(cat, f, indent=2, ensure_ascii=False)
 
           with open('catalog.js', 'w', encoding='utf-8') as f:
-              f.write(f'window.RECOMPS_CATALOG = {json.dumps(cat, indent=2, ensure_ascii=False)};\\n')
+              f.write(f'window.RECOMP_CATALOG = {json.dumps(cat, indent=2, ensure_ascii=False)};\\n')
 
           with open('droid_recomp_app/assets/catalog.json', 'w', encoding='utf-8') as f:
               json.dump(cat, f, indent=2, ensure_ascii=False)

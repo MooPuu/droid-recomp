@@ -1,8 +1,8 @@
 // Auto-generated master catalog data for DroidRecomp
 window.RECOMP_CATALOG = {
-  "catalogVersion": "2.0.0",
+  "catalogVersion": "2.2.0",
   "platform": "android",
-  "updated": "2026-10-28T23:45:00Z",
+  "updated": "2026-11-27T18:45:00Z",
   "apps": [
     {
       "id": "banjo-kazooie-recomp",
@@ -63,7 +63,7 @@ window.RECOMP_CATALOG = {
       "game": "Crash Bandicoot",
       "origin": "ps1",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v2.4",
       "status": "Verified Playable",
       "author": "Community Porters",
       "repo": "Matteo842/CrashBandicoot-Launcher",
@@ -107,8 +107,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-10-08",
-      "release_date": "2026-10-08"
+      "updated_at": "2026-11-14",
+      "release_date": "2026-11-14"
     },
     {
       "id": "crash-team-racing",
@@ -213,8 +213,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-05-18",
-      "release_date": "2026-05-18"
+      "updated_at": "2026-11-10",
+      "release_date": "2026-11-10"
     },
     {
       "id": "harvest-moon-64",
@@ -531,8 +531,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-02-10",
-      "release_date": "2026-02-10"
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
     },
     {
       "id": "skate-3",
@@ -1176,7 +1176,7 @@ window.RECOMP_CATALOG = {
       "game": "The Elder Scrolls III: Morrowind",
       "origin": "pc_classic",
       "type": "Native Engine Port",
-      "version": "1.0.0",
+      "version": "0.51.0-13",
       "status": "Verified Playable",
       "author": "xyzz / OpenMW Team",
       "repo": "xyzz/openmw-android",
@@ -1220,8 +1220,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-11-19",
-      "release_date": "2025-11-19"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "simpsons-hit-and-run",
@@ -1285,10 +1285,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "AM2R Community",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://droidports.com/games/am2r/",
-      "obtainium_url": "",
+      "repo": "patchdev-am2arm/am2r-autopatcher-android",
+      "repo_url": "https://github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android",
+      "apk_url": "https://github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.another.metroid.2.remake.am2r%22%2C%22url%22%3A%22https%3A//github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android%22%2C%22author%22%3A%22AM2R%20Community%22%2C%22name%22%3A%22Another%20Metroid%202%20Remake%20%28AM2R%29%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1326,8 +1326,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-03",
-      "release_date": "2026-09-03"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "balatro",
@@ -1339,9 +1339,9 @@ window.RECOMP_CATALOG = {
       "status": "Verified Playable",
       "author": "blake502",
       "repo": "blake502/balatro-mobile-maker",
-      "repo_url": "",
-      "apk_url": "https://github.com/blake502/balatro-mobile-maker/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.balatro%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fblake502/balatro-mobile-maker%22%2C%22author%22%3A%22blake502%22%2C%22name%22%3A%22Balatro%22%7D",
+      "repo_url": "https://github.com/blake502/balatro-mobile-maker",
+      "apk_url": "https://github.com/blake502/balatro-mobile-maker/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.balatro%22%2C%22url%22%3A%22https%3A//github.com/blake502/balatro-mobile-maker%22%2C%22author%22%3A%22blake502%22%2C%22name%22%3A%22Balatro%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1444,10 +1444,10 @@ window.RECOMP_CATALOG = {
       "version": "v0.6.1",
       "status": "Verified Playable",
       "author": "arcanite24 (Pinyon Shift)",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://droidports.com/games/forza-horizon/",
-      "obtainium_url": "",
+      "repo": "arcanite24/pinyon-shift",
+      "repo_url": "https://github.com/arcanite24/pinyon-shift",
+      "apk_url": "https://github.com/arcanite24/pinyon-shift",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.forza.horizon%22%2C%22url%22%3A%22https%3A//github.com/arcanite24/pinyon-shift%22%2C%22author%22%3A%22arcanite24%20%28Pinyon%20Shift%29%22%2C%22name%22%3A%22Forza%20Horizon%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1485,8 +1485,8 @@ window.RECOMP_CATALOG = {
         "تعيين تلقائي كامل لأذرع التحكم الخارجية",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2025-11-27",
-      "release_date": "2025-11-27"
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
     },
     {
       "id": "god-of-war-iii-remastered",
@@ -1494,13 +1494,13 @@ window.RECOMP_CATALOG = {
       "game": "God of War III Remastered",
       "origin": "ps3",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v2.1.7-bionic-v4",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "zFitness",
+      "repo": "zFitness/gow3_android",
+      "repo_url": "https://github.com/zFitness/gow3_android",
+      "apk_url": "https://github.com/zFitness/gow3_android/releases/tag/v2.1.7-bionic-v4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.god.of.war.iii.remastered%22%2C%22url%22%3A%22https%3A//github.com/zFitness/gow3_android%22%2C%22author%22%3A%22zFitness%22%2C%22name%22%3A%22God%20of%20War%20III%20Remastered%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1538,8 +1538,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-10-27",
-      "release_date": "2026-10-27"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "half-life-amp-goldsrc-games",
@@ -1603,10 +1603,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Flying With GaRRs (FWGS)",
-      "repo": "FWGS/xash3d-fwgs",
-      "repo_url": "",
-      "apk_url": "https://github.com/FWGS/xash3d-fwgs/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.half.life.2.amp.portal%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFWGS/xash3d-fwgs%22%2C%22author%22%3A%22Flying With GaRRs (FWGS)%22%2C%22name%22%3A%22Half-Life 2 &amp; Portal%22%7D",
+      "repo": "nillerusr/srceng-android",
+      "repo_url": "https://github.com/nillerusr/srceng-android",
+      "apk_url": "https://github.com/nillerusr/srceng-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.half.life.2.amp.portal%22%2C%22url%22%3A%22https%3A//github.com/nillerusr/srceng-android%22%2C%22author%22%3A%22Flying%20With%20GaRRs%20%28FWGS%29%22%2C%22name%22%3A%22Half-Life%202%20%26%20Portal%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1653,13 +1653,13 @@ window.RECOMP_CATALOG = {
       "game": "Halo: Combat Evolved",
       "origin": "xbox",
       "type": "Decompilation",
-      "version": "v3.5",
+      "version": "build-276",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/action/halo-combat-evolved-134895/",
-      "obtainium_url": "",
+      "author": "bnunu",
+      "repo": "bnunu/halo-ce-universal",
+      "repo_url": "https://github.com/bnunu/halo-ce-universal",
+      "apk_url": "https://github.com/bnunu/halo-ce-universal",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.halo.combat.evolved%22%2C%22url%22%3A%22https%3A//github.com/bnunu/halo-ce-universal%22%2C%22author%22%3A%22bnunu%22%2C%22name%22%3A%22Halo%3A%20Combat%20Evolved%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1697,8 +1697,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-06-16",
-      "release_date": "2026-06-16"
+      "updated_at": "2026-11-16",
+      "release_date": "2026-11-16"
     },
     {
       "id": "mario-kart-wii",
@@ -1706,13 +1706,13 @@ window.RECOMP_CATALOG = {
       "game": "Mario Kart Wii",
       "origin": "wii",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v0.8.8",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "chrissotraidis",
+      "repo": "chrissotraidis/kartpad",
+      "repo_url": "https://github.com/chrissotraidis/kartpad",
+      "apk_url": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.8",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mario.kart.wii%22%2C%22url%22%3A%22https%3A//github.com/chrissotraidis/kartpad%22%2C%22author%22%3A%22chrissotraidis%22%2C%22name%22%3A%22Mario%20Kart%20Wii%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1750,8 +1750,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-04",
-      "release_date": "2026-09-04"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "need-for-speed-most-wanted-2005",
@@ -1762,10 +1762,10 @@ window.RECOMP_CATALOG = {
       "version": "v0.5.4",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/racing/nfd-most-wanted-port-134875/",
-      "obtainium_url": "",
+      "repo": "codepdbh/nfsmw-android",
+      "repo_url": "https://github.com/codepdbh/nfsmw-android",
+      "apk_url": "https://github.com/codepdbh/nfsmw-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.need.for.speed.most.wanted.2005%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/nfsmw-android%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Need%20for%20Speed%3A%20Most%20Wanted%20%282005%29%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1803,8 +1803,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-06-13",
-      "release_date": "2026-06-13"
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
     },
     {
       "id": "need-for-speed-underground-2",
@@ -1812,13 +1812,13 @@ window.RECOMP_CATALOG = {
       "game": "Need for Speed: Underground 2",
       "origin": "pc_classic",
       "type": "Static Recomp",
-      "version": "v0.1.1",
+      "version": "v0.14.10",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/need-for-speed-underground-134976/",
-      "obtainium_url": "",
+      "author": "codepdbh",
+      "repo": "codepdbh/nfsu2-recompiled",
+      "repo_url": "https://github.com/codepdbh/nfsu2-recompiled",
+      "apk_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/tag/v0.14.13",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.need.for.speed.underground.2%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/nfsu2-recompiled%22%2C%22author%22%3A%22codepdbh%22%2C%22name%22%3A%22Need%20for%20Speed%3A%20Underground%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1856,8 +1856,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-03-10",
-      "release_date": "2026-03-10"
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
     },
     {
       "id": "skies-of-arcadia-legends-recompiled",
@@ -1865,13 +1865,13 @@ window.RECOMP_CATALOG = {
       "game": "Skies of Arcadia Legends: iled",
       "origin": "gc",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "perftest1",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "ogdanimal/skiesofarcadialegends-recomp",
+      "repo_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp",
+      "apk_url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.skies.of.arcadia.legends.recompiled%22%2C%22url%22%3A%22https%3A//github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Skies%20of%20Arcadia%20Legends%3A%20Recompiled%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -1909,8 +1909,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-10-16",
-      "release_date": "2026-10-16"
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
     },
     {
       "id": "sonic-3-amp-knuckles",
@@ -1971,13 +1971,13 @@ window.RECOMP_CATALOG = {
       "game": "Super Mario Galaxy",
       "origin": "wii",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v0.7.8-mobile",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "sebsies",
+      "repo": "sebsies/GalaxyMobile",
+      "repo_url": "https://github.com/sebsies/GalaxyMobile",
+      "apk_url": "https://github.com/sebsies/GalaxyMobile/releases/tag/v0.7.5-mobile",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.galaxy%22%2C%22url%22%3A%22https%3A//github.com/sebsies/GalaxyMobile%22%2C%22author%22%3A%22sebsies%22%2C%22name%22%3A%22Super%20Mario%20Galaxy%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2015,8 +2015,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-09-12",
-      "release_date": "2025-09-12"
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
     },
     {
       "id": "super-mario-sunshine",
@@ -2024,13 +2024,13 @@ window.RECOMP_CATALOG = {
       "game": "Super Mario Sunshine",
       "origin": "gc",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v2.1.0-beta.2",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "them3dium",
+      "repo": "TheM3dium/mareshine",
+      "repo_url": "https://github.com/TheM3dium/mareshine",
+      "apk_url": "https://github.com/TheM3dium/mareshine/releases/tag/v2.1.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.sunshine%22%2C%22url%22%3A%22https%3A//github.com/TheM3dium/mareshine%22%2C%22author%22%3A%22them3dium%22%2C%22name%22%3A%22Super%20Mario%20Sunshine%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2068,22 +2068,22 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-19",
-      "release_date": "2026-01-19"
+      "updated_at": "2026-11-10",
+      "release_date": "2026-11-10"
     },
     {
       "id": "the-legend-of-zelda-the-wind-waker-hd",
       "name": "The Legend of Zelda: The Wind Waker HD",
       "game": "The Legend of Zelda: The Wind Waker HD",
-      "origin": "wii",
+      "origin": "wiiu",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v0.9.6",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "ZeldaWWHDRecomp",
+      "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+      "repo_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+      "apk_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.the.wind.waker.hd%22%2C%22url%22%3A%22https%3A//github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp%22%2C%22author%22%3A%22ZeldaWWHDRecomp%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20The%20Wind%20Waker%20HD%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2121,8 +2121,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-04-08",
-      "release_date": "2026-04-08"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "call-of-duty-4-modern-warfare",
@@ -2183,13 +2183,13 @@ window.RECOMP_CATALOG = {
       "game": "Call of Duty: Modern Warfare 2",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.1.0-alpha.13",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "OpenPort-Labs",
+      "repo": "CyberLifeYT/mw2-crossplay",
+      "repo_url": "https://github.com/CyberLifeYT/mw2-crossplay",
+      "apk_url": "https://github.com/CyberLifeYT/mw2-crossplay/releases/tag/v0.1.0-alpha.13",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.call.of.duty.modern.warfare.2%22%2C%22url%22%3A%22https%3A//github.com/CyberLifeYT/mw2-crossplay%22%2C%22author%22%3A%22OpenPort-Labs%22%2C%22name%22%3A%22Call%20of%20Duty%3A%20Modern%20Warfare%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2227,8 +2227,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-09-10",
-      "release_date": "2026-09-10"
+      "updated_at": "2026-10-14",
+      "release_date": "2026-10-14"
     },
     {
       "id": "grand-theft-auto-iv-liberty-recompiled",
@@ -2289,13 +2289,13 @@ window.RECOMP_CATALOG = {
       "game": "Ace Combat 3: Electrosphere",
       "origin": "ps1",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v1.13.2-alfa",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "vzepec",
+      "repo": "vzepec/ac3-decomp",
+      "repo_url": "https://github.com/vzepec/ac3-decomp",
+      "apk_url": "https://github.com/vzepec/ac3-decomp/releases/tag/v1.13.2-alfa",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ace.combat.3.electrosphere%22%2C%22url%22%3A%22https%3A//github.com/vzepec/ac3-decomp%22%2C%22author%22%3A%22vzepec%22%2C%22name%22%3A%22Ace%20Combat%203%3A%20Electrosphere%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2333,8 +2333,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-09",
-      "release_date": "2026-09-09"
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
     },
     {
       "id": "banjo-tooie",
@@ -2342,13 +2342,13 @@ window.RECOMP_CATALOG = {
       "game": "Banjo-Tooie",
       "origin": "n64",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v1.2.0",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "frostie77",
+      "repo": "Frostie77/Tooie-Recompiled",
+      "repo_url": "https://github.com/Frostie77/Tooie-Recompiled",
+      "apk_url": "https://github.com/Frostie77/Tooie-Recompiled/releases/tag/v1.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.banjo.tooie%22%2C%22url%22%3A%22https%3A//github.com/Frostie77/Tooie-Recompiled%22%2C%22author%22%3A%22frostie77%22%2C%22name%22%3A%22Banjo-Tooie%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -2386,8 +2386,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-06-18",
-      "release_date": "2026-06-18"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "battletanx-global-assault",
@@ -2395,13 +2395,13 @@ window.RECOMP_CATALOG = {
       "game": "BattleTanx: Global Assault",
       "origin": "n64",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "android-0.1.6",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "wootbeer",
+      "repo": "wootbeer/btgarecomp",
+      "repo_url": "https://github.com/wootbeer/btgarecomp",
+      "apk_url": "https://github.com/wootbeer/btgarecomp/releases/tag/android-0.1.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.battletanx.global.assault%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/btgarecomp%22%2C%22author%22%3A%22wootbeer%22%2C%22name%22%3A%22BattleTanx%3A%20Global%20Assault%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -2439,8 +2439,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-11-14",
-      "release_date": "2025-11-14"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "black",
@@ -2450,11 +2450,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v1.7.0",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/black-135072/",
-      "obtainium_url": "",
+      "author": "RanggaCasper",
+      "repo": "RanggaCasper/Black-Android",
+      "repo_url": "https://github.com/RanggaCasper/Black-Android",
+      "apk_url": "https://github.com/RanggaCasper/Black-Android/releases/tag/v1.8.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.black%22%2C%22url%22%3A%22https%3A//github.com/RanggaCasper/Black-Android%22%2C%22author%22%3A%22RanggaCasper%22%2C%22name%22%3A%22Black%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2492,8 +2492,8 @@ window.RECOMP_CATALOG = {
         "تعيين تلقائي كامل لأذرع التحكم الخارجية",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-09-08",
-      "release_date": "2025-09-08"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "buffy-the-vampire-slayer-chaos-bleeds",
@@ -2501,13 +2501,13 @@ window.RECOMP_CATALOG = {
       "game": "Buffy the Vampire Slayer: Chaos Bleeds",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "KaikoClanworth1",
+      "repo": "KaikoClanworth1/buffy-chaos-bleeds-pc",
+      "repo_url": "https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc",
+      "apk_url": "https://github.com/KaikoClanworth1/buffy-chaos-bleeds-pc/releases/tag/v1.0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.buffy.the.vampire.slayer.chaos.bleeds%22%2C%22url%22%3A%22https%3A//github.com/KaikoClanworth1/buffy-chaos-bleeds-pc%22%2C%22author%22%3A%22KaikoClanworth1%22%2C%22name%22%3A%22Buffy%20the%20Vampire%20Slayer%3A%20Chaos%20Bleeds%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2545,8 +2545,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-05-10",
-      "release_date": "2026-05-10"
+      "updated_at": "2026-11-16",
+      "release_date": "2026-11-16"
     },
     {
       "id": "bully-anniversary-edition",
@@ -2660,13 +2660,13 @@ window.RECOMP_CATALOG = {
       "game": "Diablo 1 & Hellfire",
       "origin": "switch",
       "type": "Native Engine Port",
-      "version": "1.0.0",
+      "version": "v2.3.0",
       "status": "Verified Playable",
       "author": "diasurgical",
-      "repo": "diasurgical/devilutionX",
-      "repo_url": "",
-      "apk_url": "https://github.com/diasurgical/devilutionX/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.diablo.ii.resurrected%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fdiasurgical/devilutionX%22%2C%22author%22%3A%22diasurgical%22%2C%22name%22%3A%22Diablo II: Resurrected%22%7D",
+      "repo": "jhaizhou-ops/d2r-mobile",
+      "repo_url": "https://github.com/jhaizhou-ops/d2r-mobile",
+      "apk_url": "https://github.com/jhaizhou-ops/d2r-mobile/releases/tag/v2.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.diablo.ii.resurrected%22%2C%22url%22%3A%22https%3A//github.com/jhaizhou-ops/d2r-mobile%22%2C%22author%22%3A%22diasurgical%22%2C%22name%22%3A%22Diablo%20II%3A%20Resurrected%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2704,8 +2704,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-10-06",
-      "release_date": "2026-10-06"
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
     },
     {
       "id": "doom-3-quake-4-amp-prey-2006",
@@ -2769,10 +2769,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "citrongames/dora64",
+      "repo_url": "https://github.com/citrongames/Dora64",
+      "apk_url": "https://github.com/citrongames/Dora64/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doraemon.n64.series%22%2C%22url%22%3A%22https%3A//github.com/citrongames/Dora64%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Doraemon%20N64%20Series%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -2821,11 +2821,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.1.0-dev-touchplay",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/dragon-ball-raging-blast-2-135037/",
-      "obtainium_url": "",
+      "author": "moddedrounds",
+      "repo": "moddedrounds/RB2-Android",
+      "repo_url": "https://github.com/moddedrounds/RB2-Android",
+      "apk_url": "https://github.com/moddedrounds/RB2-Android/releases/tag/v1.2.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dragon.ball.raging.blast.2%22%2C%22url%22%3A%22https%3A//github.com/moddedrounds/RB2-Android%22%2C%22author%22%3A%22moddedrounds%22%2C%22name%22%3A%22Dragon%20Ball%3A%20Raging%20Blast%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2863,8 +2863,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-09-23",
-      "release_date": "2026-09-23"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "fallout-1",
@@ -2925,13 +2925,13 @@ window.RECOMP_CATALOG = {
       "game": "Fallout 1 & 2 Community Edition",
       "origin": "pc_classic",
       "type": "Native Engine Port",
-      "version": "1.0.0",
+      "version": "v1.3.0",
       "status": "Verified Playable",
       "author": "alexbatalov",
-      "repo": "alexbatalov/fallout1-ce",
-      "repo_url": "",
-      "apk_url": "https://github.com/alexbatalov/fallout1-ce/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fallout.2%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Falexbatalov/fallout1-ce%22%2C%22author%22%3A%22alexbatalov%22%2C%22name%22%3A%22Fallout 2%22%7D",
+      "repo": "alexbatalov/fallout2-ce",
+      "repo_url": "https://github.com/alexbatalov/fallout2-ce",
+      "apk_url": "https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fallout.2%22%2C%22url%22%3A%22https%3A//github.com/alexbatalov/fallout2-ce%22%2C%22author%22%3A%22alexbatalov%22%2C%22name%22%3A%22Fallout%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -2978,13 +2978,13 @@ window.RECOMP_CATALOG = {
       "game": "Final Fantasy Tactics Advance",
       "origin": "gba",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v2.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "james2doyle",
+      "repo": "james2doyle/ffta-recomp",
+      "repo_url": "https://github.com/james2doyle/ffta-recomp",
+      "apk_url": "https://github.com/james2doyle/ffta-recomp/releases/tag/v2.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.final.fantasy.tactics.advance%22%2C%22url%22%3A%22https%3A//github.com/james2doyle/ffta-recomp%22%2C%22author%22%3A%22james2doyle%22%2C%22name%22%3A%22Final%20Fantasy%20Tactics%20Advance%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3022,8 +3022,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-07-27",
-      "release_date": "2026-07-27"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "fire-emblem-the-sacred-stones",
@@ -3031,13 +3031,13 @@ window.RECOMP_CATALOG = {
       "game": "Fire Emblem: The Sacred Stones",
       "origin": "gba",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v0.1.20",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "Lordingard",
+      "repo": "Lordingard/SacredStonesRecomp",
+      "repo_url": "https://github.com/Lordingard/SacredStonesRecomp",
+      "apk_url": "https://github.com/Lordingard/SacredStonesRecomp/releases/tag/v0.1.20",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fire.emblem.the.sacred.stones%22%2C%22url%22%3A%22https%3A//github.com/Lordingard/SacredStonesRecomp%22%2C%22author%22%3A%22Lordingard%22%2C%22name%22%3A%22Fire%20Emblem%3A%20The%20Sacred%20Stones%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3075,8 +3075,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-08-18",
-      "release_date": "2026-08-18"
+      "updated_at": "2026-10-17",
+      "release_date": "2026-10-17"
     },
     {
       "id": "golden-sun",
@@ -3084,13 +3084,13 @@ window.RECOMP_CATALOG = {
       "game": "Golden Sun",
       "origin": "gba",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.4.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "wootbeer",
+      "repo": "wootbeer/gsrandroid",
+      "repo_url": "https://github.com/wootbeer/gsrandroid",
+      "apk_url": "https://github.com/wootbeer/gsrandroid/releases/tag/0.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.golden.sun%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/gsrandroid%22%2C%22author%22%3A%22wootbeer%22%2C%22name%22%3A%22Golden%20Sun%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3128,8 +3128,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-09-17",
-      "release_date": "2025-09-17"
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
     },
     {
       "id": "mario-party-4",
@@ -3137,13 +3137,13 @@ window.RECOMP_CATALOG = {
       "game": "Mario Party 4",
       "origin": "gc",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v0.21.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "zeranemesis",
+      "repo": "zeranemesis/Marioparty4",
+      "repo_url": "https://github.com/zeranemesis/Marioparty4",
+      "apk_url": "https://github.com/zeranemesis/Marioparty4/releases/tag/v0.21.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mario.party.4%22%2C%22url%22%3A%22https%3A//github.com/zeranemesis/Marioparty4%22%2C%22author%22%3A%22zeranemesis%22%2C%22name%22%3A%22Mario%20Party%204%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3181,8 +3181,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-03-25",
-      "release_date": "2026-03-25"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "new-super-mario-bros-wii",
@@ -3190,13 +3190,13 @@ window.RECOMP_CATALOG = {
       "game": "New Super Mario Bros. Wii",
       "origin": "wii",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v0.3.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "WitherBlitz",
+      "repo": "WitherBlitz/NSMB-Wii-Multiplayer-Recompilation",
+      "repo_url": "https://github.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation",
+      "apk_url": "https://github.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation/releases/tag/v0.3.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.new.super.mario.bros.wii%22%2C%22url%22%3A%22https%3A//github.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation%22%2C%22author%22%3A%22WitherBlitz%22%2C%22name%22%3A%22New%20Super%20Mario%20Bros.%20Wii%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3234,8 +3234,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-10-07",
-      "release_date": "2026-10-07"
+      "updated_at": "2026-11-08",
+      "release_date": "2026-11-08"
     },
     {
       "id": "pikmin-1-amp-2",
@@ -3296,13 +3296,13 @@ window.RECOMP_CATALOG = {
       "game": "Pilotwings 64",
       "origin": "n64",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v1.5.2-pre1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "NoahVl",
+      "repo": "NoahVl/Birdman64",
+      "repo_url": "https://github.com/NoahVl/Birdman64",
+      "apk_url": "https://github.com/NoahVl/Birdman64/releases/tag/v1.5.2-pre1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pilotwings.64%22%2C%22url%22%3A%22https%3A//github.com/NoahVl/Birdman64%22%2C%22author%22%3A%22NoahVl%22%2C%22name%22%3A%22Pilotwings%2064%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -3340,8 +3340,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-04",
-      "release_date": "2026-09-04"
+      "updated_at": "2026-10-21",
+      "release_date": "2026-10-21"
     },
     {
       "id": "resident-evil-1996",
@@ -3352,10 +3352,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "re4leonmeow/residentevil1996android",
+      "repo_url": "https://github.com/RE4LeonMeow/ResidentEvil1996Android",
+      "apk_url": "https://github.com/RE4LeonMeow/ResidentEvil1996Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.resident.evil.1996%22%2C%22url%22%3A%22https%3A//github.com/RE4LeonMeow/ResidentEvil1996Android%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Resident%20Evil%20%281996%29%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3393,8 +3393,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-02-18",
-      "release_date": "2026-02-18"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "resident-evil-4",
@@ -3402,13 +3402,13 @@ window.RECOMP_CATALOG = {
       "game": "Resident Evil 4",
       "origin": "gc",
       "type": "Decompilation",
-      "version": "v0.44.0-alpha-core",
+      "version": "v0.95.2",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/action/resident-evil-4-apk-8371/",
-      "obtainium_url": "",
+      "author": "andiweli",
+      "repo": "Andiweli/CubeEvil4-Android",
+      "repo_url": "https://github.com/Andiweli/CubeEvil4-Android",
+      "apk_url": "https://github.com/Andiweli/CubeEvil4-Android/releases/tag/0.99.1-rc",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.resident.evil.4%22%2C%22url%22%3A%22https%3A//github.com/Andiweli/CubeEvil4-Android%22%2C%22author%22%3A%22andiweli%22%2C%22name%22%3A%22Resident%20Evil%204%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3446,8 +3446,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-11-01",
-      "release_date": "2025-11-01"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "sonic-1-amp-sonic-2-2013-decompilation",
@@ -3458,10 +3458,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "codenamegamma/sonic-1-2-2013-decompilation",
+      "repo_url": "https://github.com/CodenameGamma/Sonic-1-2-2013-Decompilation",
+      "apk_url": "https://github.com/CodenameGamma/Sonic-1-2-2013-Decompilation/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.1.amp.sonic.2.2013.decompilation%22%2C%22url%22%3A%22https%3A//github.com/CodenameGamma/Sonic-1-2-2013-Decompilation%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Sonic%201%20%26%20Sonic%202%20%282013%20Decompilation%29%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3508,13 +3508,13 @@ window.RECOMP_CATALOG = {
       "game": "Sonic Mania",
       "origin": "pc_classic",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v1.1.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "RSDKModding",
+      "repo": "RSDKModding/Sonic-Mania-Decompilation",
+      "repo_url": "https://github.com/RSDKModding/Sonic-Mania-Decompilation",
+      "apk_url": "https://github.com/rsdkmodding/sonic-mania-decompilation",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.mania%22%2C%22url%22%3A%22https%3A//github.com/RSDKModding/Sonic-Mania-Decompilation%22%2C%22author%22%3A%22RSDKModding%22%2C%22name%22%3A%22Sonic%20Mania%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3561,13 +3561,13 @@ window.RECOMP_CATALOG = {
       "game": "Sonic R",
       "origin": "saturn",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v1.3.1",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "ZinexDa",
+      "repo": "ZinexDa/sonic-r-android",
+      "repo_url": "https://github.com/ZinexDa/sonic-r-android",
+      "apk_url": "https://github.com/ZinexDa/sonic-r-android/releases/tag/v1.3.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.r%22%2C%22url%22%3A%22https%3A//github.com/ZinexDa/sonic-r-android%22%2C%22author%22%3A%22ZinexDa%22%2C%22name%22%3A%22Sonic%20R%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3605,8 +3605,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-10-28",
-      "release_date": "2026-10-28"
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
     },
     {
       "id": "sonic-robo-blast-2-amp-srb2kart",
@@ -3776,10 +3776,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "sirdankz/dino-block-stacker",
+      "repo_url": "https://github.com/sirdankz/Dino-Block-Stacker",
+      "apk_url": "https://github.com/sirdankz/Dino-Block-Stacker/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tetris.attack%22%2C%22url%22%3A%22https%3A//github.com/sirdankz/Dino-Block-Stacker%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Tetris%20Attack%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3817,8 +3817,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-04-25",
-      "release_date": "2026-04-25"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "the-legend-of-zelda-a-link-to-the-past",
@@ -3826,13 +3826,13 @@ window.RECOMP_CATALOG = {
       "game": "The Legend of Zelda: A Link to the Past",
       "origin": "snes",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v1.0.2",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "Waterdish",
+      "repo": "Waterdish/zelda3-android",
+      "repo_url": "https://github.com/Waterdish/zelda3-android",
+      "apk_url": "https://github.com/Waterdish/zelda3-android/releases/tag/v1.0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.a.link.to.the.past%22%2C%22url%22%3A%22https%3A//github.com/Waterdish/zelda3-android%22%2C%22author%22%3A%22Waterdish%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20A%20Link%20to%20the%20Past%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -3935,10 +3935,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Verified Playable",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "alexbeavs-ps1-ports/wipeout-recomp",
+      "repo_url": "https://github.com/alexbeavs-ps1-ports/wipeout-recomp",
+      "apk_url": "https://github.com/alexbeavs-ps1-ports/wipeout-recomp/releases/tag/v0.1.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wipeout%22%2C%22url%22%3A%22https%3A//github.com/alexbeavs-ps1-ports/wipeout-recomp%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22wipEout%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -3987,11 +3987,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v2.1.5",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/wwe-smackdown-vs-raw-2011-135008/",
-      "obtainium_url": "",
+      "author": "kaikoclanworth1",
+      "repo": "KaikoClanworth1/wwe-svr2011-pc",
+      "repo_url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc",
+      "apk_url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/tag/v2.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wwe.smackdown.vs.raw.2011%22%2C%22url%22%3A%22https%3A//github.com/KaikoClanworth1/wwe-svr2011-pc%22%2C%22author%22%3A%22kaikoclanworth1%22%2C%22name%22%3A%22WWE%20SmackDown%20vs.%20Raw%202011%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4029,8 +4029,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-08-02",
-      "release_date": "2026-08-02"
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
     },
     {
       "id": "zombies-ate-my-neighbors",
@@ -4038,13 +4038,13 @@ window.RECOMP_CATALOG = {
       "game": "Zombies Ate My Neighbors",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "DROID",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "sirdankz",
+      "repo": "sirdankz/Undead-Neighbor-Eaters-Droid",
+      "repo_url": "https://github.com/sirdankz/Undead-Neighbor-Eaters-Droid",
+      "apk_url": "https://github.com/sirdankz/Undead-Neighbor-Eaters-Droid/releases/tag/DROID",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.zombies.ate.my.neighbors%22%2C%22url%22%3A%22https%3A//github.com/sirdankz/Undead-Neighbor-Eaters-Droid%22%2C%22author%22%3A%22sirdankz%22%2C%22name%22%3A%22Zombies%20Ate%20My%20Neighbors%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4082,8 +4082,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-09-02",
-      "release_date": "2025-09-02"
+      "updated_at": "2026-10-16",
+      "release_date": "2026-10-16"
     },
     {
       "id": "animal-crossing",
@@ -4091,13 +4091,13 @@ window.RECOMP_CATALOG = {
       "game": "Animal Crossing",
       "origin": "gc",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v1.0.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "flyngmt",
+      "repo": "flyngmt/Nookery",
+      "repo_url": "https://github.com/flyngmt/Nookery",
+      "apk_url": "https://github.com/flyngmt/Nookery/releases/tag/v1.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.animal.crossing%22%2C%22url%22%3A%22https%3A//github.com/flyngmt/Nookery%22%2C%22author%22%3A%22flyngmt%22%2C%22name%22%3A%22Animal%20Crossing%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4135,8 +4135,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-16",
-      "release_date": "2026-01-16"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "blinx-2-masters-of-time-amp-space",
@@ -4144,13 +4144,13 @@ window.RECOMP_CATALOG = {
       "game": "Blinx 2: Masters of Time &amp; Space",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v2026.10.3",
       "status": "Active Alpha",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "repo": "apexjcl/blinx2-recomp",
+      "repo_url": "https://github.com/apexJCL/blinx2-recomp",
+      "apk_url": "https://github.com/apexJCL/blinx2-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.blinx.2.masters.of.time.amp.space%22%2C%22url%22%3A%22https%3A//github.com/apexJCL/blinx2-recomp%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Blinx%202%3A%20Masters%20of%20Time%20%26%20Space%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4188,8 +4188,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-09",
-      "release_date": "2026-01-09"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "blue-dragon",
@@ -4197,13 +4197,13 @@ window.RECOMP_CATALOG = {
       "game": "Blue Dragon",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "pre-release",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "RedZeroGotcha",
+      "repo": "RedZeroGotcha/BlueDroid",
+      "repo_url": "https://github.com/RedZeroGotcha/BlueDroid",
+      "apk_url": "https://github.com/RedZeroGotcha/BlueDroid/releases/tag/pre-release",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.blue.dragon%22%2C%22url%22%3A%22https%3A//github.com/RedZeroGotcha/BlueDroid%22%2C%22author%22%3A%22RedZeroGotcha%22%2C%22name%22%3A%22Blue%20Dragon%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4241,8 +4241,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2025-09-27",
-      "release_date": "2025-09-27"
+      "updated_at": "2026-09-24",
+      "release_date": "2026-09-24"
     },
     {
       "id": "call-of-duty-black-ops-ii",
@@ -4250,13 +4250,13 @@ window.RECOMP_CATALOG = {
       "game": "Call of Duty: Black Ops II",
       "origin": "x360",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v2.1.0-beta",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "SoldadoGhost",
+      "repo": "SoldadoGhost/T6Requiem-APK",
+      "repo_url": "https://github.com/SoldadoGhost/T6Requiem-APK",
+      "apk_url": "https://github.com/SoldadoGhost/T6Requiem-APK/releases/tag/v2.1.0-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.call.of.duty.black.ops.ii%22%2C%22url%22%3A%22https%3A//github.com/SoldadoGhost/T6Requiem-APK%22%2C%22author%22%3A%22SoldadoGhost%22%2C%22name%22%3A%22Call%20of%20Duty%3A%20Black%20Ops%20II%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4294,8 +4294,8 @@ window.RECOMP_CATALOG = {
         "تعيين تلقائي كامل لأذرع التحكم الخارجية",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-02-28",
-      "release_date": "2026-02-28"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "colin-mcrae-rally-2-0",
@@ -4303,13 +4303,13 @@ window.RECOMP_CATALOG = {
       "game": "Colin McRae Rally 2.0",
       "origin": "pc_classic",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "1.8.4",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "pablocpas",
+      "repo": "pablocpas/OpenCMR2",
+      "repo_url": "https://github.com/pablocpas/OpenCMR2",
+      "apk_url": "https://github.com/pablocpas/OpenCMR2/releases/tag/v1.8.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.colin.mcrae.rally.2.0%22%2C%22url%22%3A%22https%3A//github.com/pablocpas/OpenCMR2%22%2C%22author%22%3A%22pablocpas%22%2C%22name%22%3A%22Colin%20McRae%20Rally%202.0%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4347,8 +4347,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-07-12",
-      "release_date": "2026-07-12"
+      "updated_at": "2026-11-12",
+      "release_date": "2026-11-12"
     },
     {
       "id": "devil-may-cry-4",
@@ -4409,13 +4409,13 @@ window.RECOMP_CATALOG = {
       "game": "Dragon Ball Z: Budokai Tenkaichi 3",
       "origin": "ps2",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "android-v0.9.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "dfdx047",
+      "repo": "dfdx047/Tenkaichi3DecompAndroid",
+      "repo_url": "https://github.com/dfdx047/Tenkaichi3DecompAndroid",
+      "apk_url": "https://github.com/dfdx047/Tenkaichi3DecompAndroid/releases/tag/android-v0.9.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dragon.ball.z.budokai.tenkaichi.3%22%2C%22url%22%3A%22https%3A//github.com/dfdx047/Tenkaichi3DecompAndroid%22%2C%22author%22%3A%22dfdx047%22%2C%22name%22%3A%22Dragon%20Ball%20Z%3A%20Budokai%20Tenkaichi%203%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4453,8 +4453,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-02-06",
-      "release_date": "2026-02-06"
+      "updated_at": "2026-11-11",
+      "release_date": "2026-11-11"
     },
     {
       "id": "dusklight-twilight-princess",
@@ -4465,10 +4465,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "Active Alpha",
       "author": "TwilitRealm",
-      "repo": "TwilitRealm/dusklight",
-      "repo_url": "",
-      "apk_url": "https://github.com/TwilitRealm/dusklight/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dusklight.twilight.princess%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FTwilitRealm/dusklight%22%2C%22author%22%3A%22TwilitRealm%22%2C%22name%22%3A%22Dusklight: Twilight Princess%22%7D",
+      "repo": "twilitrealm/dusklight",
+      "repo_url": "https://github.com/TwilitRealm/dusklight",
+      "apk_url": "https://github.com/TwilitRealm/dusklight/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dusklight.twilight.princess%22%2C%22url%22%3A%22https%3A//github.com/TwilitRealm/dusklight%22%2C%22author%22%3A%22TwilitRealm%22%2C%22name%22%3A%22Dusklight%3A%20Twilight%20Princess%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4515,13 +4515,13 @@ window.RECOMP_CATALOG = {
       "game": "Dynasty Warriors 5",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v1.7",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "datfooldive",
+      "repo": "datfooldive/DW5-Android",
+      "repo_url": "https://github.com/datfooldive/DW5-Android",
+      "apk_url": "https://github.com/datfooldive/DW5-Android/releases/tag/v1.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dynasty.warriors.5%22%2C%22url%22%3A%22https%3A//github.com/datfooldive/DW5-Android%22%2C%22author%22%3A%22datfooldive%22%2C%22name%22%3A%22Dynasty%20Warriors%205%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4559,8 +4559,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-02-27",
-      "release_date": "2026-02-27"
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
     },
     {
       "id": "forza-horizon-2",
@@ -4568,13 +4568,13 @@ window.RECOMP_CATALOG = {
       "game": "Forza Horizon",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v0.4.1",
       "status": "Active Alpha",
       "author": "arcanite24 (Pinyon Shift)",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://droidports.com/games/forza-horizon/",
-      "obtainium_url": "",
+      "repo": "Gabrick75/fh2-recompiled",
+      "repo_url": "https://github.com/Gabrick75/fh2-recompiled",
+      "apk_url": "https://github.com/Gabrick75/fh2-recompiled/releases/tag/v0.4.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.forza.horizon.2%22%2C%22url%22%3A%22https%3A//github.com/Gabrick75/fh2-recompiled%22%2C%22author%22%3A%22arcanite24%20%28Pinyon%20Shift%29%22%2C%22name%22%3A%22Forza%20Horizon%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4612,8 +4612,8 @@ window.RECOMP_CATALOG = {
         "تعيين تلقائي كامل لأذرع التحكم الخارجية",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-01-10",
-      "release_date": "2026-01-10"
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
     },
     {
       "id": "hollow-knight",
@@ -4621,13 +4621,13 @@ window.RECOMP_CATALOG = {
       "game": "Hollow Knight",
       "origin": "pc_classic",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "1.0.3",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "igawa6",
+      "repo": "igawa6/dualsouls",
+      "repo_url": "https://github.com/igawa6/dualsouls",
+      "apk_url": "https://github.com/igawa6/dualsouls/releases/tag/1.0.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hollow.knight%22%2C%22url%22%3A%22https%3A//github.com/igawa6/dualsouls%22%2C%22author%22%3A%22igawa6%22%2C%22name%22%3A%22Hollow%20Knight%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4665,8 +4665,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-22",
-      "release_date": "2026-01-22"
+      "updated_at": "2026-08-23",
+      "release_date": "2026-08-23"
     },
     {
       "id": "jak-and-daxter-the-precursor-legacy",
@@ -4676,11 +4676,11 @@ window.RECOMP_CATALOG = {
       "type": "Decompilation",
       "version": "1.0.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "thebardockgames",
+      "repo": "thebardockgames/Precursor",
+      "repo_url": "https://github.com/thebardockgames/Precursor",
+      "apk_url": "https://github.com/thebardockgames/Precursor/releases/tag/v0.2.1-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.jak.and.daxter.the.precursor.legacy%22%2C%22url%22%3A%22https%3A//github.com/thebardockgames/Precursor%22%2C%22author%22%3A%22thebardockgames%22%2C%22name%22%3A%22Jak%20and%20Daxter%3A%20The%20Precursor%20Legacy%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4729,11 +4729,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.3.4",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/action/lego-marvel-super-heroes-pc-port-135254/",
-      "obtainium_url": "",
+      "author": "ttom795",
+      "repo": "ttom795/LMS_Android",
+      "repo_url": "https://github.com/ttom795/LMS_Android",
+      "apk_url": "https://github.com/ttom795/LMS_Android/releases/tag/0.3.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.lego.marvel.super.heroes%22%2C%22url%22%3A%22https%3A//github.com/ttom795/LMS_Android%22%2C%22author%22%3A%22ttom795%22%2C%22name%22%3A%22LEGO%20Marvel%20Super%20Heroes%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4771,8 +4771,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-09",
-      "release_date": "2026-01-09"
+      "updated_at": "2026-11-10",
+      "release_date": "2026-11-10"
     },
     {
       "id": "luigi-39-s-mansion",
@@ -4780,13 +4780,13 @@ window.RECOMP_CATALOG = {
       "game": "Luigi&#39;s Mansion",
       "origin": "gc",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "LuigiV2.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "jayeldragon",
+      "repo": "JayElDragon/luigis-mansion-android",
+      "repo_url": "https://github.com/JayElDragon/luigis-mansion-android",
+      "apk_url": "https://github.com/JayElDragon/luigis-mansion-android/releases/tag/LuigiV2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.luigi.39.s.mansion%22%2C%22url%22%3A%22https%3A//github.com/JayElDragon/luigis-mansion-android%22%2C%22author%22%3A%22jayeldragon%22%2C%22name%22%3A%22Luigi%27s%20Mansion%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4824,8 +4824,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-04",
-      "release_date": "2026-09-04"
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
     },
     {
       "id": "monster-hunter-tri",
@@ -4833,13 +4833,13 @@ window.RECOMP_CATALOG = {
       "game": "Monster Hunter Tri",
       "origin": "wii",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v1.5.5",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "kiridor123",
+      "repo": "Kiridor123/OceanTriRecomp-Android",
+      "repo_url": "https://github.com/Kiridor123/OceanTriRecomp-Android",
+      "apk_url": "https://github.com/Kiridor123/OceanTriRecomp-Android/releases/tag/v1.5.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.monster.hunter.tri%22%2C%22url%22%3A%22https%3A//github.com/Kiridor123/OceanTriRecomp-Android%22%2C%22author%22%3A%22kiridor123%22%2C%22name%22%3A%22Monster%20Hunter%20Tri%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4877,8 +4877,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-05-10",
-      "release_date": "2026-05-10"
+      "updated_at": "2026-11-08",
+      "release_date": "2026-11-08"
     },
     {
       "id": "mortal-kombat-shaolin-monks",
@@ -4886,13 +4886,13 @@ window.RECOMP_CATALOG = {
       "game": "Mortal Kombat: Shaolin Monks",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.2",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "RanggaCasper",
+      "repo": "RanggaCasper/ShaolinMonks-Android",
+      "repo_url": "https://github.com/RanggaCasper/ShaolinMonks-Android",
+      "apk_url": "https://github.com/RanggaCasper/ShaolinMonks-Android/releases/tag/v1.1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mortal.kombat.shaolin.monks%22%2C%22url%22%3A%22https%3A//github.com/RanggaCasper/ShaolinMonks-Android%22%2C%22author%22%3A%22RanggaCasper%22%2C%22name%22%3A%22Mortal%20Kombat%3A%20Shaolin%20Monks%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4930,8 +4930,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-10-19",
-      "release_date": "2026-10-19"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-3-full-burst",
@@ -4941,11 +4941,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.3.1",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/naruto-shippuden-ultimate-ninja-storm-3-full-burst-135009/",
-      "obtainium_url": "",
+      "author": "Masterllgod",
+      "repo": "Masterllgod/naruto-storm-3-full-burst-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/naruto-storm-3-full-burst-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/naruto-storm-3-full-burst-port-nativo/releases/tag/v0.6.16",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.shippuden.ultimate.ninja.storm.3.full.burst%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/naruto-storm-3-full-burst-port-nativo%22%2C%22author%22%3A%22Masterllgod%22%2C%22name%22%3A%22Naruto%20Shippuden%3A%20Ultimate%20Ninja%20Storm%203%20Full%20Burst%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -4983,8 +4983,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2025-09-15",
-      "release_date": "2025-09-15"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-generations",
@@ -4994,11 +4994,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.3.5",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/naruto-shippuden-ultimate-ninja-storm-generations-134985/",
-      "obtainium_url": "",
+      "author": "Masterllgod",
+      "repo": "Masterllgod/naruto-storm-generations-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.4.16",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.shippuden.ultimate.ninja.storm.generations%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/naruto-storm-generations-port-nativo%22%2C%22author%22%3A%22Masterllgod%22%2C%22name%22%3A%22Naruto%20Shippuden%3A%20Ultimate%20Ninja%20Storm%20Generations%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5036,8 +5036,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-09-16",
-      "release_date": "2026-09-16"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "need-for-speed-carbon",
@@ -5047,11 +5047,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.3.12",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/racing/need-for-speed-carbon-135082/",
-      "obtainium_url": "",
+      "author": "codepdbh",
+      "repo": "codepdbh/NFS-CARBON-360-ANDROID-RECOMP",
+      "repo_url": "https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP",
+      "apk_url": "https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP/releases/tag/v0.3.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.need.for.speed.carbon%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP%22%2C%22author%22%3A%22codepdbh%22%2C%22name%22%3A%22Need%20for%20Speed%3A%20Carbon%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5089,8 +5089,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-03-27",
-      "release_date": "2026-03-27"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "pok-mon-red-gold-amp-ruby-gen1recomp",
@@ -5151,13 +5151,13 @@ window.RECOMP_CATALOG = {
       "game": "Prince of Persia: The Sands of Time",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.5.1",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "dekamaru",
+      "repo": "dekamaru/openjade",
+      "repo_url": "https://github.com/dekamaru/openjade",
+      "apk_url": "https://github.com/dekamaru/openjade/releases/tag/0.5.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.prince.of.persia.the.sands.of.time%22%2C%22url%22%3A%22https%3A//github.com/dekamaru/openjade%22%2C%22author%22%3A%22dekamaru%22%2C%22name%22%3A%22Prince%20of%20Persia%3A%20The%20Sands%20of%20Time%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5195,8 +5195,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-03-13",
-      "release_date": "2026-03-13"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "rayman-legends",
@@ -5204,13 +5204,13 @@ window.RECOMP_CATALOG = {
       "game": "Rayman Legends",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.2.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "edeegg",
+      "repo": "edeegg/Legends-Recomp",
+      "repo_url": "https://github.com/edeegg/Legends-Recomp",
+      "apk_url": "https://github.com/edeegg/Legends-Recomp/releases/tag/0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rayman.legends%22%2C%22url%22%3A%22https%3A//github.com/edeegg/Legends-Recomp%22%2C%22author%22%3A%22edeegg%22%2C%22name%22%3A%22Rayman%20Legends%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5310,13 +5310,13 @@ window.RECOMP_CATALOG = {
       "game": "StarCraft 64",
       "origin": "n64",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "n0madic",
+      "repo": "n0madic/StarCraft64-recomp",
+      "repo_url": "https://github.com/n0madic/StarCraft64-recomp",
+      "apk_url": "https://github.com/n0madic/StarCraft64-recomp/releases/tag/v0.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.starcraft.64%22%2C%22url%22%3A%22https%3A//github.com/n0madic/StarCraft64-recomp%22%2C%22author%22%3A%22n0madic%22%2C%22name%22%3A%22StarCraft%2064%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -5354,8 +5354,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-16",
-      "release_date": "2026-09-16"
+      "updated_at": "2026-11-14",
+      "release_date": "2026-11-14"
     },
     {
       "id": "the-elder-scrolls-v-skyrim",
@@ -5365,11 +5365,11 @@ window.RECOMP_CATALOG = {
       "type": "Static Recomp",
       "version": "v0.25",
       "status": "Active Alpha",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/adventure/the-elder-scrolls-v-skyrim-135179/",
-      "obtainium_url": "",
+      "author": "ttom795",
+      "repo": "ttom795/Skyrim_Android",
+      "repo_url": "https://github.com/ttom795/Skyrim_Android",
+      "apk_url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.30.15",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.elder.scrolls.v.skyrim%22%2C%22url%22%3A%22https%3A//github.com/ttom795/Skyrim_Android%22%2C%22author%22%3A%22ttom795%22%2C%22name%22%3A%22The%20Elder%20Scrolls%20V%3A%20Skyrim%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5407,22 +5407,22 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-07-19",
-      "release_date": "2026-07-19"
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
     },
     {
       "id": "the-legend-of-zelda-ocarina-of-time-3d",
       "name": "The Legend of Zelda: Ocarina of Time 3D",
       "game": "The Legend of Zelda: Ocarina of Time",
-      "origin": "n64",
+      "origin": "3ds",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "v9.0.2P2",
       "status": "Active Alpha",
       "author": "HarbourMasters (Waterdish)",
-      "repo": "Waterdish/Shipwright-Android",
-      "repo_url": "",
-      "apk_url": "https://github.com/Waterdish/Shipwright-Android/releases/latest",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.ocarina.of.time.3d%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FWaterdish/Shipwright-Android%22%2C%22author%22%3A%22HarbourMasters (Waterdish)%22%2C%22name%22%3A%22The Legend of Zelda: Ocarina of Time 3D%22%7D",
+      "repo": "OTPR26/Ocarina-ReTuned",
+      "repo_url": "https://github.com/OTPR26/Ocarina-ReTuned",
+      "apk_url": "https://github.com/OTPR26/Ocarina-ReTuned/releases/tag/v0.6.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.ocarina.of.time.3d%22%2C%22url%22%3A%22https%3A//github.com/OTPR26/Ocarina-ReTuned%22%2C%22author%22%3A%22HarbourMasters%20%28Waterdish%29%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Ocarina%20of%20Time%203D%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5460,8 +5460,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-11-23",
-      "release_date": "2025-11-23"
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
     },
     {
       "id": "transformers-the-game",
@@ -5524,11 +5524,11 @@ window.RECOMP_CATALOG = {
       "type": "Decompilation",
       "version": "v0.31.1",
       "status": "In Development",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/action/metroid-prime-135027/",
-      "obtainium_url": "",
+      "author": "odrannnn",
+      "repo": "Odrannnn/MetroidPrimePort",
+      "repo_url": "https://github.com/Odrannnn/MetroidPrimePort",
+      "apk_url": "https://github.com/Odrannnn/MetroidPrimePort/releases/tag/v0.42.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.metroid.prime%22%2C%22url%22%3A%22https%3A//github.com/Odrannnn/MetroidPrimePort%22%2C%22author%22%3A%22odrannnn%22%2C%22name%22%3A%22Metroid%20Prime%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5566,8 +5566,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2025-09-11",
-      "release_date": "2025-09-11"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "midnight-club-los-angeles",
@@ -5575,13 +5575,13 @@ window.RECOMP_CATALOG = {
       "game": "Midnight Club: Los Angeles",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "open-beta-v0.1.2-20261023",
       "status": "In Development",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "gabrielbskk",
+      "repo": "gabrielbskk/mcla-recomp-android-g",
+      "repo_url": "https://github.com/gabrielbskk/mcla-recomp-android-g",
+      "apk_url": "https://github.com/gabrielbskk/mcla-recomp-android-g/releases/tag/open-beta-v0.1.2-20261023",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.midnight.club.los.angeles%22%2C%22url%22%3A%22https%3A//github.com/gabrielbskk/mcla-recomp-android-g%22%2C%22author%22%3A%22gabrielbskk%22%2C%22name%22%3A%22Midnight%20Club%3A%20Los%20Angeles%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5619,8 +5619,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-10-17",
-      "release_date": "2026-10-17"
+      "updated_at": "2026-10-23",
+      "release_date": "2026-10-23"
     },
     {
       "id": "paper-mario",
@@ -5628,13 +5628,13 @@ window.RECOMP_CATALOG = {
       "game": "Paper Mario",
       "origin": "n64",
       "type": "Decompilation",
-      "version": "1.0.0",
+      "version": "v1.1.0-airx.1",
       "status": "In Development",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "chris43123",
+      "repo": "chris43123/PaperBoat",
+      "repo_url": "https://github.com/chris43123/PaperBoat",
+      "apk_url": "https://github.com/chris43123/PaperBoat/releases/tag/v1.1.0-airx.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.paper.mario%22%2C%22url%22%3A%22https%3A//github.com/chris43123/PaperBoat%22%2C%22author%22%3A%22chris43123%22%2C%22name%22%3A%22Paper%20Mario%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -5672,8 +5672,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-08-12",
-      "release_date": "2026-08-12"
+      "updated_at": "2026-09-25",
+      "release_date": "2026-09-25"
     },
     {
       "id": "pok-mon-let-39-s-go-eevee",
@@ -5684,10 +5684,10 @@ window.RECOMP_CATALOG = {
       "version": "1.0.0",
       "status": "In Development",
       "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
+      "repo": "cowkillers/letsgo-recomp-android",
+      "repo_url": "https://github.com/CowKillers/letsgo-recomp-android",
       "apk_url": "",
-      "obtainium_url": "",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pok.mon.let.39.s.go.eevee%22%2C%22url%22%3A%22https%3A//github.com/CowKillers/letsgo-recomp-android%22%2C%22author%22%3A%22Community%20Porters%22%2C%22name%22%3A%22Pok%5Cu00e9mon%3A%20Let%27s%20Go%2C%20Eevee%21%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5725,8 +5725,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-09-11",
-      "release_date": "2026-09-11"
+      "updated_at": "2026-11-12",
+      "release_date": "2026-11-12"
     },
     {
       "id": "rampage-total-destruction",
@@ -5734,13 +5734,13 @@ window.RECOMP_CATALOG = {
       "game": "Rampage: Total Destruction",
       "origin": "gc",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "1.2.3",
       "status": "In Development",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "jjmhalew",
+      "repo": "jjmhalew/RampageRE",
+      "repo_url": "https://github.com/jjmhalew/RampageRE",
+      "apk_url": "https://github.com/jjmhalew/rampagere",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rampage.total.destruction%22%2C%22url%22%3A%22https%3A//github.com/jjmhalew/RampageRE%22%2C%22author%22%3A%22jjmhalew%22%2C%22name%22%3A%22Rampage%3A%20Total%20Destruction%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5778,8 +5778,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-01-16",
-      "release_date": "2026-01-16"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "the-legend-of-zelda-echoes-of-wisdom",
@@ -5787,13 +5787,13 @@ window.RECOMP_CATALOG = {
       "game": "The Legend of Zelda: Echoes of Wisdom",
       "origin": "switch",
       "type": "Static Recomp",
-      "version": "1.0.0",
+      "version": "alpha_1",
       "status": "In Development",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "",
-      "obtainium_url": "",
+      "author": "Nycolazs",
+      "repo": "Nycolazs/EoWRecomp",
+      "repo_url": "https://github.com/Nycolazs/EoWRecomp",
+      "apk_url": "https://github.com/Nycolazs/EoWRecomp/releases/tag/alpha_1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.echoes.of.wisdom%22%2C%22url%22%3A%22https%3A//github.com/Nycolazs/EoWRecomp%22%2C%22author%22%3A%22Nycolazs%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Echoes%20of%20Wisdom%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5831,8 +5831,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2025-11-11",
-      "release_date": "2025-11-11"
+      "updated_at": "2026-10-21",
+      "release_date": "2026-10-21"
     },
     {
       "id": "virtua-tennis-3",
@@ -5895,11 +5895,11 @@ window.RECOMP_CATALOG = {
       "type": "Native Engine Port",
       "version": "v1.1.0",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/role-playing/lost-odyssey-135269/",
-      "obtainium_url": "",
+      "author": "freefrank",
+      "repo": "freefrank/LostOdysseyRecomp",
+      "repo_url": "https://github.com/freefrank/LostOdysseyRecomp",
+      "apk_url": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.lost.odyssey%22%2C%22url%22%3A%22https%3A//github.com/freefrank/LostOdysseyRecomp%22%2C%22author%22%3A%22freefrank%22%2C%22name%22%3A%22Lost%20Odyssey%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -5937,8 +5937,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-07-02",
-      "release_date": "2026-07-02"
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
     },
     {
       "id": "sonic-dream-team",
@@ -5948,10 +5948,10 @@ window.RECOMP_CATALOG = {
       "type": "Native Engine Port",
       "version": "v1.10.0",
       "status": "Verified Playable",
-      "author": "Community Porters",
+      "author": "Beatz",
       "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/action/sonic-dream-team-135246/",
+      "repo_url": "https://gitlab.com/adokova1111/project-dream-release",
+      "apk_url": "https://gitlab.com/adokova1111/project-dream-release",
       "obtainium_url": "",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
@@ -5990,8 +5990,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-06-01",
-      "release_date": "2026-06-01"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "gears-of-war-2",
@@ -6001,11 +6001,11 @@ window.RECOMP_CATALOG = {
       "type": "Native Engine Port",
       "version": "v0.3.7",
       "status": "Verified Playable",
-      "author": "Community Porters",
-      "repo": "",
-      "repo_url": "",
-      "apk_url": "https://apkvision.org/games/gears-of-war-2-135221/",
-      "obtainium_url": "",
+      "author": "santiquiroz",
+      "repo": "santiquiroz/gears-of-war-2-pc-port",
+      "repo_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port",
+      "apk_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.3.14",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gears.of.war.2%22%2C%22url%22%3A%22https%3A//github.com/santiquiroz/gears-of-war-2-pc-port%22%2C%22author%22%3A%22santiquiroz%22%2C%22name%22%3A%22Gears%20of%20War%202%22%7D",
       "min_android": "Android 10.0+ (ARM64)",
       "architectures": [
         "arm64-v8a"
@@ -6043,8 +6043,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-04-13",
-      "release_date": "2026-04-13"
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
     },
     {
       "id": "sonic-and-the-secret-rings",
@@ -6267,10 +6267,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/0-a-d-para-android-arm64/",
-      "apk_url": "https://openportsgames.com/en/ports/0-a-d-para-android-arm64/",
-      "obtainium_url": "",
+      "repo": "Revers-BR/0ad-android-releases",
+      "repo_url": "https://github.com/Revers-BR/0ad-android-releases",
+      "apk_url": "https://github.com/Revers-BR/0ad-android-releases/releases/tag/0.28.0-android-2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.0.a.d.para.android.arm64%22%2C%22url%22%3A%22https%3A//github.com/Revers-BR/0ad-android-releases%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%220%20A.D.%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6308,8 +6308,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-22",
-      "release_date": "2026-04-22"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "2-ship-2-harkinian-2s2h",
@@ -6317,13 +6317,13 @@ window.RECOMP_CATALOG = {
       "game": "The Legend of Zelda: Majora's Mask",
       "origin": "n64",
       "type": "Native Source Port",
-      "version": "Latest Rolling",
+      "version": "v1.1.2P1",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/2-ship-2-harkinian-2s2h/",
-      "apk_url": "https://openportsgames.com/en/ports/2-ship-2-harkinian-2s2h/",
-      "obtainium_url": "",
+      "repo": "Waterdish/2ship2harkinian-Android",
+      "repo_url": "https://github.com/Waterdish/2ship2harkinian-Android",
+      "apk_url": "https://github.com/Waterdish/2ship2harkinian-Android/releases/tag/v1.1.2P1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.2.ship.2.harkinian.2s2h%22%2C%22url%22%3A%22https%3A//github.com/Waterdish/2ship2harkinian-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Majora%27s%20Mask%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6373,10 +6373,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/space-cadet-pinball-android/",
-      "apk_url": "https://openportsgames.com/en/ports/space-cadet-pinball-android/",
-      "obtainium_url": "",
+      "repo": "fexed/Pinball-on-Android",
+      "repo_url": "https://github.com/fexed/Pinball-on-Android",
+      "apk_url": "https://github.com/fexed/Pinball-on-Android/releases/tag/2.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.space.cadet.pinball.android%22%2C%22url%22%3A%22https%3A//github.com/fexed/Pinball-on-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%223D%20Pinball%20for%20Windows%3A%20Space%20Cadet%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6426,10 +6426,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/abuse-android/",
-      "apk_url": "https://openportsgames.com/en/ports/abuse-android/",
-      "obtainium_url": "",
+      "repo": "ShadowPilotX/Abuse-Android",
+      "repo_url": "https://github.com/ShadowPilotX/Abuse-Android",
+      "apk_url": "https://github.com/ShadowPilotX/Abuse-Android/releases/tag/v1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.abuse.android%22%2C%22url%22%3A%22https%3A//github.com/ShadowPilotX/Abuse-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Abuse%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6479,10 +6479,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/aerofoil-android/",
-      "apk_url": "https://openportsgames.com/en/ports/aerofoil-android/",
-      "obtainium_url": "",
+      "repo": "elasota/Aerofoil",
+      "repo_url": "https://github.com/elasota/Aerofoil",
+      "apk_url": "https://github.com/elasota/Aerofoil/releases/tag/1.1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.aerofoil.android%22%2C%22url%22%3A%22https%3A//github.com/elasota/Aerofoil%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Glider%20PRO%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6532,10 +6532,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/aerogauge-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/aerogauge-recomp/",
-      "obtainium_url": "",
+      "repo": "alondero/aerogauge-recomp",
+      "repo_url": "https://github.com/alondero/aerogauge-recomp",
+      "apk_url": "https://github.com/alondero/aerogauge-recomp/releases/tag/v0.7.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.aerogauge.recomp%22%2C%22url%22%3A%22https%3A//github.com/alondero/aerogauge-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22AeroGauge%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6573,8 +6573,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-22",
-      "release_date": "2026-09-22"
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
     },
     {
       "id": "alabaster-dawn-android",
@@ -6585,10 +6585,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/alabaster-dawn-android/",
-      "apk_url": "https://openportsgames.com/en/ports/alabaster-dawn-android/",
-      "obtainium_url": "",
+      "repo": "moronigranja/alabaster-android",
+      "repo_url": "https://github.com/moronigranja/alabaster-android",
+      "apk_url": "https://github.com/moronigranja/alabaster-android/releases/tag/v0.9.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.alabaster.dawn.android%22%2C%22url%22%3A%22https%3A//github.com/moronigranja/alabaster-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Alabaster%20Dawn%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6626,8 +6626,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-01",
-      "release_date": "2026-04-01"
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
     },
     {
       "id": "amphitere",
@@ -6638,10 +6638,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/amphitere/",
-      "apk_url": "https://openportsgames.com/en/ports/amphitere/",
-      "obtainium_url": "",
+      "repo": "gurrhack/NetHack-Android",
+      "repo_url": "https://github.com/gurrhack/NetHack-Android",
+      "apk_url": "https://github.com/gurrhack/NetHack-Android/releases/tag/v3.6.6-2-unstable",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.amphitere%22%2C%22url%22%3A%22https%3A//github.com/gurrhack/NetHack-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22NetHack%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6691,10 +6691,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/apotris-android/",
-      "apk_url": "https://openportsgames.com/en/ports/apotris-android/",
-      "obtainium_url": "",
+      "repo": "SanGraphic/Apotris-Android",
+      "repo_url": "https://github.com/SanGraphic/Apotris-Android",
+      "apk_url": "https://github.com/SanGraphic/Apotris-Android/releases/tag/nightly",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.apotris.android%22%2C%22url%22%3A%22https%3A//github.com/SanGraphic/Apotris-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Apotris%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6744,10 +6744,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/augustus/",
-      "apk_url": "https://openportsgames.com/en/ports/augustus/",
-      "obtainium_url": "",
+      "repo": "bvschaik/julius",
+      "repo_url": "https://github.com/bvschaik/julius",
+      "apk_url": "https://github.com/bvschaik/julius/releases/tag/v1.8.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.augustus%22%2C%22url%22%3A%22https%3A//github.com/bvschaik/julius%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Caesar%20III%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6785,8 +6785,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-14",
-      "release_date": "2026-02-14"
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
     },
     {
       "id": "automobili-lamborghini-recomp",
@@ -6797,10 +6797,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/automobili-lamborghini-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/automobili-lamborghini-recomp/",
-      "obtainium_url": "",
+      "repo": "alondero/automobililamborghini-recomp",
+      "repo_url": "https://github.com/alondero/automobililamborghini-recomp",
+      "apk_url": "https://github.com/alondero/automobililamborghini-recomp/releases/tag/v0.10.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.automobili.lamborghini.recomp%22%2C%22url%22%3A%22https%3A//github.com/alondero/automobililamborghini-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Automobili%20Lamborghini%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6838,8 +6838,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-02",
-      "release_date": "2026-08-02"
+      "updated_at": "2026-10-30",
+      "release_date": "2026-10-30"
     },
     {
       "id": "stellargames-bakagain",
@@ -6903,10 +6903,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/barony-android/",
-      "apk_url": "https://openportsgames.com/en/ports/barony-android/",
-      "obtainium_url": "",
+      "repo": "DifferentNet/barony-android-port",
+      "repo_url": "https://github.com/DifferentNet/barony-android-port",
+      "apk_url": "https://github.com/DifferentNet/barony-android-port/releases/tag/5.0.2-android-beta11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.barony.android%22%2C%22url%22%3A%22https%3A//github.com/DifferentNet/barony-android-port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Barony%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -6944,8 +6944,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-16",
-      "release_date": "2026-03-16"
+      "updated_at": "2026-10-16",
+      "release_date": "2026-10-16"
     },
     {
       "id": "bluewake",
@@ -6956,10 +6956,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/bluewake/",
-      "apk_url": "https://openportsgames.com/en/ports/bluewake/",
-      "obtainium_url": "",
+      "repo": "chrissotraidis/bluewake",
+      "repo_url": "https://github.com/chrissotraidis/bluewake",
+      "apk_url": "https://github.com/chrissotraidis/bluewake",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.bluewake%22%2C%22url%22%3A%22https%3A//github.com/chrissotraidis/bluewake%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20The%20Wind%20Waker%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7009,10 +7009,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/broforce-android/",
-      "apk_url": "https://openportsgames.com/en/ports/broforce-android/",
-      "obtainium_url": "",
+      "repo": "BelmanteGu/BroforceAndroid",
+      "repo_url": "https://github.com/BelmanteGu/BroforceAndroid",
+      "apk_url": "https://github.com/belmantegu/broforceandroid",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.broforce.android%22%2C%22url%22%3A%22https%3A//github.com/BelmanteGu/BroforceAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Broforce%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7050,8 +7050,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-03",
-      "release_date": "2026-05-03"
+      "updated_at": "2026-09-24",
+      "release_date": "2026-09-24"
     },
     {
       "id": "brogue-android",
@@ -7062,10 +7062,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/brogue-android/",
-      "apk_url": "https://openportsgames.com/en/ports/brogue-android/",
-      "obtainium_url": "",
+      "repo": "bilgincoskun/brogue-android-port",
+      "repo_url": "https://github.com/bilgincoskun/brogue-android-port",
+      "apk_url": "https://github.com/bilgincoskun/brogue-android-port/releases/tag/v0.12.5.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.brogue.android%22%2C%22url%22%3A%22https%3A//github.com/bilgincoskun/brogue-android-port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Brogue%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7115,10 +7115,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/buckshot-roulette-mobile/",
-      "apk_url": "https://openportsgames.com/en/ports/buckshot-roulette-mobile/",
-      "obtainium_url": "",
+      "repo": "officialmelon/Buckshot-Roulette-Mobile",
+      "repo_url": "https://github.com/officialmelon/Buckshot-Roulette-Mobile",
+      "apk_url": "https://github.com/officialmelon/Buckshot-Roulette-Mobile/releases/tag/v1.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.buckshot.roulette.mobile%22%2C%22url%22%3A%22https%3A//github.com/officialmelon/Buckshot-Roulette-Mobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Buckshot%20Roulette%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7168,10 +7168,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/call-of-duty-1-5-android/",
-      "apk_url": "https://openportsgames.com/en/ports/call-of-duty-1-5-android/",
-      "obtainium_url": "",
+      "repo": "Dr3amyBerry/callofrecomp",
+      "repo_url": "https://github.com/Dr3amyBerry/callofrecomp",
+      "apk_url": "https://github.com/Dr3amyBerry/callofrecomp/releases/tag/v0.2.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.call.of.duty.1.5.android%22%2C%22url%22%3A%22https%3A//github.com/Dr3amyBerry/callofrecomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Call%20of%20Duty%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7209,8 +7209,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-02",
-      "release_date": "2026-03-02"
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
     },
     {
       "id": "carmageddon-2-android",
@@ -7274,10 +7274,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/castlevania-revamped/",
-      "apk_url": "https://openportsgames.com/en/ports/castlevania-revamped/",
-      "obtainium_url": "",
+      "repo": "eboody/Castlevania-ReVamped-Open-Source-Edition",
+      "repo_url": "https://github.com/eboody/Castlevania-ReVamped-Open-Source-Edition",
+      "apk_url": "https://github.com/eboody/Castlevania-ReVamped-Open-Source-Edition/releases/tag/v0.1.16-verified-touch-gamepad",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.castlevania.revamped%22%2C%22url%22%3A%22https%3A//github.com/eboody/Castlevania-ReVamped-Open-Source-Edition%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Castlevania%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7327,10 +7327,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/castlevania-legacy-of-darkness-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/castlevania-legacy-of-darkness-recomp/",
-      "obtainium_url": "",
+      "repo": "sergiomanzur/cvlod_recomp",
+      "repo_url": "https://github.com/sergiomanzur/cvlod_recomp",
+      "apk_url": "https://github.com/sergiomanzur/cvlod_recomp/releases/tag/v0.2.31",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.castlevania.legacy.of.darkness.recomp%22%2C%22url%22%3A%22https%3A//github.com/sergiomanzur/cvlod_recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Castlevania%3A%20Legacy%20of%20Darkness%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7368,8 +7368,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-07",
-      "release_date": "2026-09-07"
+      "updated_at": "2026-09-29",
+      "release_date": "2026-09-29"
     },
     {
       "id": "cbfd-recompiled-android-evolved",
@@ -7380,10 +7380,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/cbfd-recompiled-android-evolved/",
-      "apk_url": "https://openportsgames.com/en/ports/cbfd-recompiled-android-evolved/",
-      "obtainium_url": "",
+      "repo": "codepdbh/CBFD-Recompiled-Android-Evolved",
+      "repo_url": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved",
+      "apk_url": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved/releases/tag/android-v0.2.16",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cbfd.recompiled.android.evolved%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/CBFD-Recompiled-Android-Evolved%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Conker%27s%20Bad%20Fur%20Day%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7421,8 +7421,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-13",
-      "release_date": "2026-01-13"
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
     },
     {
       "id": "celeste-android",
@@ -7433,10 +7433,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/celeste-android/",
-      "apk_url": "https://openportsgames.com/en/ports/celeste-android/",
-      "obtainium_url": "",
+      "repo": "FireworkSky/RotatingartLauncher",
+      "repo_url": "https://github.com/FireworkSky/RotatingartLauncher",
+      "apk_url": "https://github.com/FireworkSky/RotatingartLauncher/releases/tag/v2.1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.celeste.android%22%2C%22url%22%3A%22https%3A//github.com/FireworkSky/RotatingartLauncher%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Celeste%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7474,8 +7474,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-10",
-      "release_date": "2025-09-10"
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
     },
     {
       "id": "chex-quest-classic-core-engines",
@@ -7486,10 +7486,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/chex-quest-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/chex-quest-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.chex.quest.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Chex%20Quest%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7527,8 +7527,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-03",
-      "release_date": "2026-08-03"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "stardew-cinderbox",
@@ -7539,10 +7539,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/stardew-cinderbox/",
-      "apk_url": "https://openportsgames.com/en/ports/stardew-cinderbox/",
-      "obtainium_url": "",
+      "repo": "FireworkSky/RotatingartLauncher",
+      "repo_url": "https://github.com/FireworkSky/RotatingartLauncher",
+      "apk_url": "https://github.com/FireworkSky/RotatingartLauncher/releases/tag/v2.1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.stardew.cinderbox%22%2C%22url%22%3A%22https%3A//github.com/FireworkSky/RotatingartLauncher%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Stardew%20Valley%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7580,8 +7580,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-20",
-      "release_date": "2026-02-20"
+      "updated_at": "2026-04-28",
+      "release_date": "2026-04-28"
     },
     {
       "id": "cnc-generals-zero-hour-android",
@@ -7592,10 +7592,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/cnc-generals-zero-hour-android/",
-      "apk_url": "https://openportsgames.com/en/ports/cnc-generals-zero-hour-android/",
-      "obtainium_url": "",
+      "repo": "MYSOREZ/GeneralsZH-Android-Port",
+      "repo_url": "https://github.com/MYSOREZ/GeneralsZH-Android-Port",
+      "apk_url": "https://github.com/MYSOREZ/GeneralsZH-Android-Port/releases/tag/v1.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cnc.generals.zero.hour.android%22%2C%22url%22%3A%22https%3A//github.com/MYSOREZ/GeneralsZH-Android-Port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Command%20%26%20Conquer%3A%20Generals%20-%20Zero%20Hour%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7633,8 +7633,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-07",
-      "release_date": "2026-08-07"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "cnc-red-alert-android",
@@ -7645,10 +7645,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/cnc-red-alert-android/",
-      "apk_url": "https://openportsgames.com/en/ports/cnc-red-alert-android/",
-      "obtainium_url": "",
+      "repo": "dk8827/ra-port",
+      "repo_url": "https://github.com/dk8827/ra-port",
+      "apk_url": "https://github.com/dk8827/ra-port",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cnc.red.alert.android%22%2C%22url%22%3A%22https%3A//github.com/dk8827/ra-port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Command%20%26%20Conquer%3A%20Red%20Alert%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7698,10 +7698,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/cnc-tiberian-dawn-android/",
-      "apk_url": "https://openportsgames.com/en/ports/cnc-tiberian-dawn-android/",
-      "obtainium_url": "",
+      "repo": "Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest",
+      "repo_url": "https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest",
+      "apk_url": "https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest/releases/tag/v0.2.3-preview.20",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cnc.tiberian.dawn.android%22%2C%22url%22%3A%22https%3A//github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Command%20%26%20Conquer%3A%20Tiberian%20Dawn%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7739,8 +7739,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-07",
-      "release_date": "2025-11-07"
+      "updated_at": "2026-09-12",
+      "release_date": "2026-09-12"
     },
     {
       "id": "corsixth-android",
@@ -7751,10 +7751,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/corsixth-android/",
-      "apk_url": "https://openportsgames.com/en/ports/corsixth-android/",
-      "obtainium_url": "",
+      "repo": "alanwoolley/CorsixTH-Android",
+      "repo_url": "https://github.com/alanwoolley/CorsixTH-Android",
+      "apk_url": "https://github.com/alanwoolley/CorsixTH-Android/releases/tag/1.0.0-SNAPSHOT",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.corsixth.android%22%2C%22url%22%3A%22https%3A//github.com/alanwoolley/CorsixTH-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Theme%20Hospital%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7792,8 +7792,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-07",
-      "release_date": "2026-09-07"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "cs16-client",
@@ -7804,10 +7804,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/cs16-client/",
-      "apk_url": "https://openportsgames.com/en/ports/cs16-client/",
-      "obtainium_url": "",
+      "repo": "Velaron/cs16-client",
+      "repo_url": "https://github.com/Velaron/cs16-client",
+      "apk_url": "https://github.com/FWGS/cs16-client/releases/tag/continuous",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cs16.client%22%2C%22url%22%3A%22https%3A//github.com/Velaron/cs16-client%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Counter-Strike%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7845,8 +7845,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-02",
-      "release_date": "2026-04-02"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "daggerfall-unity-android",
@@ -7857,10 +7857,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/daggerfall-unity-android/",
-      "apk_url": "https://openportsgames.com/en/ports/daggerfall-unity-android/",
-      "obtainium_url": "",
+      "repo": "Vwing/daggerfall-unity-android",
+      "repo_url": "https://github.com/Vwing/daggerfall-unity-android",
+      "apk_url": "https://github.com/Vwing/daggerfall-unity-android/releases/tag/v1.1.1.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.daggerfall.unity.android%22%2C%22url%22%3A%22https%3A//github.com/Vwing/daggerfall-unity-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Elder%20Scrolls%20II%3A%20Daggerfall%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7910,10 +7910,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dantes-inferno-android/",
-      "apk_url": "https://openportsgames.com/en/ports/dantes-inferno-android/",
-      "obtainium_url": "",
+      "repo": "deivid22srk/hells-gate-recomp-android",
+      "repo_url": "https://github.com/deivid22srk/hells-gate-recomp-android",
+      "apk_url": "https://github.com/deivid22srk/hells-gate-recomp-android",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dantes.inferno.android%22%2C%22url%22%3A%22https%3A//github.com/deivid22srk/hells-gate-recomp-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Dante%27s%20Inferno%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -7963,10 +7963,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/daytona-usa-3ds-pc-android/",
-      "apk_url": "https://openportsgames.com/en/ports/daytona-usa-3ds-pc-android/",
-      "obtainium_url": "",
+      "repo": "jacquesdupontd/port0r",
+      "repo_url": "https://github.com/jacquesdupontd/port0r",
+      "apk_url": "https://github.com/jacquesdupontd/port0r/releases/tag/scud-v0.2.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.daytona.usa.3ds.pc.android%22%2C%22url%22%3A%22https%3A//github.com/jacquesdupontd/port0r%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Daytona%20USA%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8004,8 +8004,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-20",
-      "release_date": "2026-08-20"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "dbz-burst-limit-android",
@@ -8016,10 +8016,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dbz-burst-limit-android/",
-      "apk_url": "https://openportsgames.com/en/ports/dbz-burst-limit-android/",
-      "obtainium_url": "",
+      "repo": "dfdx047/Dragon-Burst",
+      "repo_url": "https://github.com/dfdx047/Dragon-Burst",
+      "apk_url": "https://github.com/dfdx047/Dragon-Burst/releases/tag/v0.2.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dbz.burst.limit.android%22%2C%22url%22%3A%22https%3A//github.com/dfdx047/Dragon-Burst%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Dragon%20Ball%20Z%3A%20Burst%20Limit%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8057,8 +8057,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-20",
-      "release_date": "2026-09-20"
+      "updated_at": "2026-10-17",
+      "release_date": "2026-10-17"
     },
     {
       "id": "dead-or-alive-xtreme-beach-volleyball-android",
@@ -8069,10 +8069,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dead-or-alive-xtreme-beach-volleyball-android/",
-      "apk_url": "https://openportsgames.com/en/ports/dead-or-alive-xtreme-beach-volleyball-android/",
-      "obtainium_url": "",
+      "repo": "Wannamingo/DoAXBV",
+      "repo_url": "https://github.com/Wannamingo/DoAXBV",
+      "apk_url": "https://github.com/Wannamingo/DoAXBV/releases/tag/v0.4.2-ru-USA6-Beach",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dead.or.alive.xtreme.beach.volleyball.android%22%2C%22url%22%3A%22https%3A//github.com/Wannamingo/DoAXBV%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Dead%20or%20Alive%3A%20Xtreme%20Beach%20Volleyball%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8110,8 +8110,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-12",
-      "release_date": "2026-07-12"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "descent-android",
@@ -8122,10 +8122,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/descent-android/",
-      "apk_url": "https://openportsgames.com/en/ports/descent-android/",
-      "obtainium_url": "",
+      "repo": "devint1/Descent-Mobile",
+      "repo_url": "https://github.com/devint1/Descent-Mobile",
+      "apk_url": "https://github.com/devint1/descent-mobile",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.descent.android%22%2C%22url%22%3A%22https%3A//github.com/devint1/Descent-Mobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Descent%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8163,8 +8163,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-17",
-      "release_date": "2026-08-17"
+      "updated_at": "2026-10-19",
+      "release_date": "2026-10-19"
     },
     {
       "id": "descent-2-mobile",
@@ -8175,10 +8175,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/descent-2-mobile/",
-      "apk_url": "https://openportsgames.com/en/ports/descent-2-mobile/",
-      "obtainium_url": "",
+      "repo": "wootbeer/Descent2-Android",
+      "repo_url": "https://github.com/wootbeer/Descent2-Android",
+      "apk_url": "https://github.com/wootbeer/Descent2-Android/releases/tag/v0.12",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.descent.2.mobile%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/Descent2-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Descent%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8216,8 +8216,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-13",
-      "release_date": "2026-10-13"
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
     },
     {
       "id": "devilutionx",
@@ -8228,10 +8228,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/devilutionx/",
-      "apk_url": "https://openportsgames.com/en/ports/devilutionx/",
-      "obtainium_url": "",
+      "repo": "diasurgical/DevilutionX",
+      "repo_url": "https://github.com/diasurgical/DevilutionX",
+      "apk_url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.devilutionx%22%2C%22url%22%3A%22https%3A//github.com/diasurgical/DevilutionX%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Diablo%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8281,10 +8281,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dishsoap/",
-      "apk_url": "https://openportsgames.com/en/ports/dishsoap/",
-      "obtainium_url": "",
+      "repo": "Hdmaniak/DishSoap",
+      "repo_url": "https://github.com/Hdmaniak/DishSoap",
+      "apk_url": "https://github.com/Hdmaniak/DishSoap/releases/tag/v1.0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dishsoap%22%2C%22url%22%3A%22https%3A//github.com/Hdmaniak/DishSoap%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Dishwasher%3A%20Dead%20Samurai%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8322,8 +8322,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-18",
-      "release_date": "2026-10-18"
+      "updated_at": "2026-10-21",
+      "release_date": "2026-10-21"
     },
     {
       "id": "dk64-recomp-android",
@@ -8334,10 +8334,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dk64-recomp-android/",
-      "apk_url": "https://openportsgames.com/en/ports/dk64-recomp-android/",
-      "obtainium_url": "",
+      "repo": "deivid22srk/dk64-recomp-android",
+      "repo_url": "https://github.com/deivid22srk/dk64-recomp-android",
+      "apk_url": "https://github.com/deivid22srk/dk64-recomp-android/releases/tag/v1.0.3-android-r7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dk64.recomp.android%22%2C%22url%22%3A%22https%3A//github.com/deivid22srk/dk64-recomp-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Donkey%20Kong%2064%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8387,10 +8387,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doom-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/doom-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "Team-Beef-Studios/QuestZDoom",
+      "repo_url": "https://github.com/Team-Beef-Studios/QuestZDoom",
+      "apk_url": "https://github.com/Team-Beef-Studios/QuestZDoom/releases/tag/1.6.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/Team-Beef-Studios/QuestZDoom%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8428,8 +8428,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-15",
-      "release_date": "2026-02-15"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "doom-playstation-classic-core-engines",
@@ -8440,10 +8440,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doom-playstation-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/doom-playstation-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "sandstranger/com.mobilerpgpack.phone",
+      "repo_url": "https://github.com/sandstranger/com.mobilerpgpack.phone",
+      "apk_url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/3.5.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.playstation.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/sandstranger/com.mobilerpgpack.phone%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%20%28Playstation%29%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8481,8 +8481,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-06",
-      "release_date": "2026-10-06"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "doom-3-bfg-edition-classic-core-engines",
@@ -8493,10 +8493,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doom-3-bfg-edition-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/doom-3-bfg-edition-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.3.bfg.edition.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%203%20BFG%20Edition%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8534,8 +8534,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-04",
-      "release_date": "2026-04-04"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "doom-64-remastered-classic-core-engines",
@@ -8546,10 +8546,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doom-64-remastered-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/doom-64-remastered-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "sandstranger/com.mobilerpgpack.phone",
+      "repo_url": "https://github.com/sandstranger/com.mobilerpgpack.phone",
+      "apk_url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/3.5.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.64.remastered.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/sandstranger/com.mobilerpgpack.phone%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%2064%20Remastered%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8587,8 +8587,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-09",
-      "release_date": "2026-07-09"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "doom-ii-classic-core-engines",
@@ -8599,10 +8599,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doom-ii-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/doom-ii-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.ii.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8640,8 +8640,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-08",
-      "release_date": "2026-05-08"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "andreyvelsk-com-mobilerpgpack-phone",
@@ -8652,10 +8652,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/andreyvelsk-com-mobilerpgpack-phone/",
-      "apk_url": "https://openportsgames.com/en/ports/andreyvelsk-com-mobilerpgpack-phone/",
-      "obtainium_url": "",
+      "repo": "andreyvelsk/com.mobilerpgpack.phone",
+      "repo_url": "https://github.com/andreyvelsk/com.mobilerpgpack.phone",
+      "apk_url": "https://github.com/andreyvelsk/com.mobilerpgpack.phone/releases/tag/2.9.1-ds.1.0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.andreyvelsk.com.mobilerpgpack.phone%22%2C%22url%22%3A%22https%3A//github.com/andreyvelsk/com.mobilerpgpack.phone%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doom%20RPG%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8693,8 +8693,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-27",
-      "release_date": "2026-04-27"
+      "updated_at": "2026-06-10",
+      "release_date": "2026-06-10"
     },
     {
       "id": "dora64-3",
@@ -8705,10 +8705,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dora64-3/",
-      "apk_url": "https://openportsgames.com/en/ports/dora64-3/",
-      "obtainium_url": "",
+      "repo": "citrongames/Dora64-3",
+      "repo_url": "https://github.com/citrongames/Dora64-3",
+      "apk_url": "https://github.com/citrongames/dora64-3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dora64.3%22%2C%22url%22%3A%22https%3A//github.com/citrongames/Dora64-3%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Doraemon%203%3A%20Nobita%20no%20Machi%20SOS%21%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8746,8 +8746,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-07",
-      "release_date": "2026-08-07"
+      "updated_at": "2026-10-13",
+      "release_date": "2026-10-13"
     },
     {
       "id": "doukutsu-rs",
@@ -8758,10 +8758,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/doukutsu-rs/",
-      "apk_url": "https://openportsgames.com/en/ports/doukutsu-rs/",
-      "obtainium_url": "",
+      "repo": "doukutsu-rs/doukutsu-rs",
+      "repo_url": "https://github.com/doukutsu-rs/doukutsu-rs",
+      "apk_url": "https://github.com/doukutsu-rs/doukutsu-rs/releases/tag/1.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doukutsu.rs%22%2C%22url%22%3A%22https%3A//github.com/doukutsu-rs/doukutsu-rs%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Cave%20Story%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8811,10 +8811,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ring-racers-android/",
-      "apk_url": "https://openportsgames.com/en/ports/ring-racers-android/",
-      "obtainium_url": "",
+      "repo": "bitten2up/RingRacers",
+      "repo_url": "https://github.com/bitten2up/RingRacers",
+      "apk_url": "https://github.com/bitten2up/RingRacers/releases/tag/2.4-android-patch1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ring.racers.android%22%2C%22url%22%3A%22https%3A//github.com/bitten2up/RingRacers%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Dr.%20Robotnik%27s%20Ring%20Racers%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8852,8 +8852,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-24",
-      "release_date": "2025-11-24"
+      "updated_at": "2026-09-18",
+      "release_date": "2026-09-18"
     },
     {
       "id": "dragon-ball-z-super-saiya-densetsu-snes-decomp",
@@ -8864,10 +8864,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dragon-ball-z-super-saiya-densetsu-snes-decomp/",
-      "apk_url": "https://openportsgames.com/en/ports/dragon-ball-z-super-saiya-densetsu-snes-decomp/",
-      "obtainium_url": "",
+      "repo": "JackRushante/DBZ-Super-Saiya-Densetsu-Rust",
+      "repo_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust",
+      "apk_url": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/tag/v0.3.13",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dragon.ball.z.super.saiya.densetsu.snes.decomp%22%2C%22url%22%3A%22https%3A//github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Dragon%20Ball%20Z%3A%20Super%20Saiya%20Densetsu%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8905,8 +8905,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-24",
-      "release_date": "2026-10-24"
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
     },
     {
       "id": "dw-2003-dual-screen",
@@ -8917,10 +8917,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/dw-2003-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/dw-2003-dual-screen/",
-      "obtainium_url": "",
+      "repo": "rsigristc/DW3-DS-Android",
+      "repo_url": "https://github.com/rsigristc/DW3-DS-Android",
+      "apk_url": "https://github.com/rsigristc/DW3-DS-Android/releases/tag/v1.4.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dw.2003.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/rsigristc/DW3-DS-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Digimon%20World%203%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -8970,10 +8970,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/chavo-kart-android/",
-      "apk_url": "https://openportsgames.com/en/ports/chavo-kart-android/",
-      "obtainium_url": "",
+      "repo": "codepdbh/el-chavo-kart-android",
+      "repo_url": "https://github.com/codepdbh/el-chavo-kart-android",
+      "apk_url": "https://github.com/codepdbh/el-chavo-kart-android",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.chavo.kart.android%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/el-chavo-kart-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22El%20Chavo%20Kart%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9023,10 +9023,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/elfen-lied-fighting-android/",
-      "apk_url": "https://openportsgames.com/en/ports/elfen-lied-fighting-android/",
-      "obtainium_url": "",
+      "repo": "yugenmagan/elfen-lied-fighting-android",
+      "repo_url": "https://github.com/yugenmagan/elfen-lied-fighting-android",
+      "apk_url": "https://github.com/yugenmagan/elfen-lied-fighting-android/releases/tag/v1.0.0-rc1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.elfen.lied.fighting.android%22%2C%22url%22%3A%22https%3A//github.com/yugenmagan/elfen-lied-fighting-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Elfen%20Lied%20Fighting%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9064,8 +9064,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-05",
-      "release_date": "2026-06-05"
+      "updated_at": "2026-10-04",
+      "release_date": "2026-10-04"
     },
     {
       "id": "endless-sky-android",
@@ -9076,10 +9076,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/endless-sky-android/",
-      "apk_url": "https://openportsgames.com/en/ports/endless-sky-android/",
-      "obtainium_url": "",
+      "repo": "thewierdnut/endless-mobile",
+      "repo_url": "https://github.com/thewierdnut/endless-mobile",
+      "apk_url": "https://github.com/thewierdnut/endless-mobile/releases/tag/63",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.endless.sky.android%22%2C%22url%22%3A%22https%3A//github.com/thewierdnut/endless-mobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Endless%20Sky%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9117,8 +9117,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-03",
-      "release_date": "2025-11-03"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "eternal-sonata-reprise",
@@ -9129,10 +9129,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/eternal-sonata-reprise/",
-      "apk_url": "https://openportsgames.com/en/ports/eternal-sonata-reprise/",
-      "obtainium_url": "",
+      "repo": "birabittoh/EternalSonataReprise",
+      "repo_url": "https://github.com/birabittoh/EternalSonataReprise",
+      "apk_url": "https://github.com/birabittoh/EternalSonataReprise/releases/tag/v1.3.8",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.eternal.sonata.reprise%22%2C%22url%22%3A%22https%3A//github.com/birabittoh/EternalSonataReprise%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Eternal%20Sonata%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9170,8 +9170,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-08",
-      "release_date": "2026-05-08"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "exult",
@@ -9182,10 +9182,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/exult/",
-      "apk_url": "https://openportsgames.com/en/ports/exult/",
-      "obtainium_url": "",
+      "repo": "exult/exult",
+      "repo_url": "https://github.com/exult/exult",
+      "apk_url": "https://github.com/exult/exult/releases/tag/snapshot-v1.13.1.20261105",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.exult%22%2C%22url%22%3A%22https%3A//github.com/exult/exult%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Ultima%20VII%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9223,8 +9223,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-07",
-      "release_date": "2026-06-07"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "fear-and-hunger-android",
@@ -9235,10 +9235,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/fear-and-hunger-android/",
-      "apk_url": "https://openportsgames.com/en/ports/fear-and-hunger-android/",
-      "obtainium_url": "",
+      "repo": "Chokage/Fear-And-Hunger-Android-Application",
+      "repo_url": "https://github.com/Chokage/Fear-And-Hunger-Android-Application",
+      "apk_url": "https://github.com/Chokage/Fear-And-Hunger-Android-Application/releases/tag/v1.0.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fear.and.hunger.android%22%2C%22url%22%3A%22https%3A//github.com/Chokage/Fear-And-Hunger-Android-Application%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Fear%20%26%20Hunger%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9341,10 +9341,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/fh2/",
-      "apk_url": "https://openportsgames.com/en/ports/fh2/",
-      "obtainium_url": "",
+      "repo": "ihhub/fheroes2",
+      "repo_url": "https://github.com/ihhub/fheroes2",
+      "apk_url": "https://github.com/ihhub/fheroes2/releases/tag/1.1.17",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fh2%22%2C%22url%22%3A%22https%3A//github.com/ihhub/fheroes2%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Heroes%20of%20Might%20and%20Magic%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9382,8 +9382,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-21",
-      "release_date": "2026-10-21"
+      "updated_at": "2026-11-08",
+      "release_date": "2026-11-08"
     },
     {
       "id": "final-doom-playstation-classic-core-engines",
@@ -9394,10 +9394,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/final-doom-playstation-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/final-doom-playstation-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "sandstranger/com.mobilerpgpack.phone",
+      "repo_url": "https://github.com/sandstranger/com.mobilerpgpack.phone",
+      "apk_url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/3.5.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.final.doom.playstation.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/sandstranger/com.mobilerpgpack.phone%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Final%20Doom%20%28Playstation%29%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9435,8 +9435,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-17",
-      "release_date": "2026-01-17"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "freespace",
@@ -9447,10 +9447,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/freespace/",
-      "apk_url": "https://openportsgames.com/en/ports/freespace/",
-      "obtainium_url": "",
+      "repo": "KnossosNET/Knossos.NET",
+      "repo_url": "https://github.com/KnossosNET/Knossos.NET",
+      "apk_url": "https://github.com/KnossosNET/Knossos.NET/releases/tag/v1.3.13",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.freespace%22%2C%22url%22%3A%22https%3A//github.com/KnossosNET/Knossos.NET%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Freespace%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9488,8 +9488,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-23",
-      "release_date": "2026-03-23"
+      "updated_at": "2026-10-19",
+      "release_date": "2026-10-19"
     },
     {
       "id": "galaxy-on-fire-2-unity-remake",
@@ -9500,10 +9500,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/galaxy-on-fire-2-unity-remake/",
-      "apk_url": "https://openportsgames.com/en/ports/galaxy-on-fire-2-unity-remake/",
-      "obtainium_url": "",
+      "repo": "JoppieToppie/Galaxy-on-Fire-2-Unity-Remake",
+      "repo_url": "https://github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake",
+      "apk_url": "https://github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake/releases/tag/2026.11.02",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.galaxy.on.fire.2.unity.remake%22%2C%22url%22%3A%22https%3A//github.com/JoppieToppie/Galaxy-on-Fire-2-Unity-Remake%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Galaxy%20on%20Fire%202%5Cu2122%20Full%20HD%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9541,8 +9541,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-07",
-      "release_date": "2026-10-07"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "gdroid",
@@ -9553,10 +9553,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gdroid/",
-      "apk_url": "https://openportsgames.com/en/ports/gdroid/",
-      "obtainium_url": "",
+      "repo": "tinsarfal/GDroid",
+      "repo_url": "https://github.com/tinsarfal/GDroid",
+      "apk_url": "https://github.com/tinsarfal/GDroid/releases/tag/0.1.30",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gdroid%22%2C%22url%22%3A%22https%3A//github.com/tinsarfal/GDroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Garry%27s%20Mod%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9594,8 +9594,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-16",
-      "release_date": "2025-11-16"
+      "updated_at": "2026-10-20",
+      "release_date": "2026-10-20"
     },
     {
       "id": "gen1recomp",
@@ -9606,10 +9606,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gen1recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/gen1recomp/",
-      "obtainium_url": "",
+      "repo": "bryanthaboi/gen1recomp",
+      "repo_url": "https://github.com/bryanthaboi/gen1recomp",
+      "apk_url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gen1recomp%22%2C%22url%22%3A%22https%3A//github.com/bryanthaboi/gen1recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pok%5Cu00e9mon%20Red%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9647,8 +9647,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-24",
-      "release_date": "2026-04-24"
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
     },
     {
       "id": "gen2recomp",
@@ -9712,10 +9712,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gish/",
-      "apk_url": "https://openportsgames.com/en/ports/gish/",
-      "obtainium_url": "",
+      "repo": "EXL/Gish",
+      "repo_url": "https://github.com/EXL/Gish",
+      "apk_url": "https://github.com/EXL/Gish/releases/tag/v1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gish%22%2C%22url%22%3A%22https%3A//github.com/EXL/Gish%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Gish%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9765,10 +9765,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/god-of-thunder-android/",
-      "apk_url": "https://openportsgames.com/en/ports/god-of-thunder-android/",
-      "obtainium_url": "",
+      "repo": "wootbeer/gotandroid",
+      "repo_url": "https://github.com/wootbeer/gotandroid",
+      "apk_url": "https://github.com/wootbeer/gotandroid/releases/tag/v0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.god.of.thunder.android%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/gotandroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22God%20of%20Thunder%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9818,10 +9818,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/goemon-64-recompiled-android/",
-      "apk_url": "https://openportsgames.com/en/ports/goemon-64-recompiled-android/",
-      "obtainium_url": "",
+      "repo": "ogdanimal/Goemon64Recomp-Android",
+      "repo_url": "https://github.com/ogdanimal/Goemon64Recomp-Android",
+      "apk_url": "https://github.com/ogdanimal/Goemon64Recomp-Android/releases/tag/v1.0.8",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.goemon.64.recompiled.android%22%2C%22url%22%3A%22https%3A//github.com/ogdanimal/Goemon64Recomp-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Mystical%20Ninja%20Starring%20Goemon%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9859,8 +9859,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-06",
-      "release_date": "2025-09-06"
+      "updated_at": "2026-10-04",
+      "release_date": "2026-10-04"
     },
     {
       "id": "golden-eye-recomp-dual-screen",
@@ -9871,10 +9871,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/golden-eye-recomp-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/golden-eye-recomp-dual-screen/",
-      "obtainium_url": "",
+      "repo": "jeffory/GoldenEye-Recomp",
+      "repo_url": "https://github.com/jeffory/GoldenEye-Recomp",
+      "apk_url": "https://github.com/jeffory/GoldenEye-Recomp/releases/tag/v1.7.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.golden.eye.recomp.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/jeffory/GoldenEye-Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22GoldenEye%20007%3A%20Reloaded%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9912,8 +9912,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-11",
-      "release_date": "2025-11-11"
+      "updated_at": "2026-08-28",
+      "release_date": "2026-08-28"
     },
     {
       "id": "gzselaco-android-dual-screen",
@@ -9924,10 +9924,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gzselaco-android-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/gzselaco-android-dual-screen/",
-      "obtainium_url": "",
+      "repo": "danillogical/GZSelaco-android",
+      "repo_url": "https://github.com/danillogical/GZSelaco-android",
+      "apk_url": "https://github.com/danillogical/GZSelaco-android/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gzselaco.android.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/danillogical/GZSelaco-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Selaco%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -9965,8 +9965,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-17",
-      "release_date": "2026-03-17"
+      "updated_at": "2026-09-26",
+      "release_date": "2026-09-26"
     },
     {
       "id": "hacx-classic-core-engines",
@@ -9977,10 +9977,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hacx-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/hacx-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hacx.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22HacX%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10018,8 +10018,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-06",
-      "release_date": "2025-09-06"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "heart-of-darkness-port",
@@ -10030,10 +10030,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/heart-of-darkness-port/",
-      "apk_url": "https://openportsgames.com/en/ports/heart-of-darkness-port/",
-      "obtainium_url": "",
+      "repo": "MaximLopez/HeartOfDarkness-SDL",
+      "repo_url": "https://github.com/MaximLopez/HeartOfDarkness-SDL",
+      "apk_url": "https://github.com/MaximLopez/HeartOfDarkness-SDL/releases/tag/0.2.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.heart.of.darkness.port%22%2C%22url%22%3A%22https%3A//github.com/MaximLopez/HeartOfDarkness-SDL%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Heart%20of%20Darkness%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10083,10 +10083,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/heretic-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/heretic-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.heretic.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Heretic%3A%20Shadow%20of%20the%20Serpent%20Riders%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10136,10 +10136,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hexen-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/hexen-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hexen.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Hexen%3A%20Beyond%20Heretic%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10177,8 +10177,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-22",
-      "release_date": "2025-09-22"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "hexen-ii-classic-core-engines",
@@ -10189,10 +10189,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hexen-ii-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/hexen-ii-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hexen.ii.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Hexen%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10230,8 +10230,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-07",
-      "release_date": "2025-11-07"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "hexen-ii-portal-of-praevus-classic-core-engines",
@@ -10242,10 +10242,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hexen-ii-portal-of-praevus-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/hexen-ii-portal-of-praevus-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hexen.ii.portal.of.praevus.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Hexen%20II%3A%20Mission%20Pack%20%5Cu2013%20Portal%20of%20Praevus%5Cu2060%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10283,8 +10283,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-03",
-      "release_date": "2026-08-03"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "hunters-recomp-dual-screen",
@@ -10295,10 +10295,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hunters-recomp-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/hunters-recomp-dual-screen/",
-      "obtainium_url": "",
+      "repo": "aabrole/HuntersRecomp",
+      "repo_url": "https://github.com/aabrole/HuntersRecomp",
+      "apk_url": "https://github.com/aabrole/HuntersRecomp/releases/tag/v0.2.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hunters.recomp.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/aabrole/HuntersRecomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Metroid%20Prime%3A%20Hunters%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10336,8 +10336,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-25",
-      "release_date": "2026-04-25"
+      "updated_at": "2026-11-13",
+      "release_date": "2026-11-13"
     },
     {
       "id": "hybrid-heaven-recompiled",
@@ -10348,10 +10348,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/hybrid-heaven-recompiled/",
-      "apk_url": "https://openportsgames.com/en/ports/hybrid-heaven-recompiled/",
-      "obtainium_url": "",
+      "repo": "ogdanimal/HybridHeaven-Recomp",
+      "repo_url": "https://github.com/ogdanimal/HybridHeaven-Recomp",
+      "apk_url": "https://github.com/ogdanimal/HybridHeaven-Recomp/releases/tag/v1.0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.hybrid.heaven.recompiled%22%2C%22url%22%3A%22https%3A//github.com/ogdanimal/HybridHeaven-Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Hybrid%20Heaven%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10398,13 +10398,13 @@ window.RECOMP_CATALOG = {
       "game": "Ico",
       "origin": "ps2",
       "type": "Native Source Port",
-      "version": "Latest Rolling",
+      "version": "v0.9.0",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ico-pc/",
-      "apk_url": "https://openportsgames.com/en/ports/ico-pc/",
-      "obtainium_url": "",
+      "repo": "nathanialf/ico-pc",
+      "repo_url": "https://github.com/nathanialf/ico-pc",
+      "apk_url": "https://github.com/nathanialf/ico-pc/releases/tag/v0.10.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ico.pc%22%2C%22url%22%3A%22https%3A//github.com/nathanialf/ico-pc%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Ico%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10442,8 +10442,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-14",
-      "release_date": "2026-10-14"
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
     },
     {
       "id": "illusion-of-gaia-pc",
@@ -10454,10 +10454,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/illusion-of-gaia-pc/",
-      "apk_url": "https://openportsgames.com/en/ports/illusion-of-gaia-pc/",
-      "obtainium_url": "",
+      "repo": "mrOt4/babel-recomp",
+      "repo_url": "https://github.com/mrOt4/babel-recomp",
+      "apk_url": "https://github.com/mrOt4/babel-recomp/releases/tag/v1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.illusion.of.gaia.pc%22%2C%22url%22%3A%22https%3A//github.com/mrOt4/babel-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Illusion%20of%20Gaia%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10495,8 +10495,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-13",
-      "release_date": "2025-09-13"
+      "updated_at": "2026-10-16",
+      "release_date": "2026-10-16"
     },
     {
       "id": "infinite-blade-2-android",
@@ -10507,10 +10507,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/infinite-blade-2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/infinite-blade-2-android/",
-      "obtainium_url": "",
+      "repo": "jelqedagain/ib-2-3-android",
+      "repo_url": "https://github.com/jelqedagain/ib-2-3-android",
+      "apk_url": "https://github.com/jelqedagain/ib-2-3-android/releases/tag/ib3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.infinite.blade.2.android%22%2C%22url%22%3A%22https%3A//github.com/jelqedagain/ib-2-3-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Infinite%20Blade%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10548,8 +10548,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-15",
-      "release_date": "2026-03-15"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "isle-portable",
@@ -10560,10 +10560,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/isle-portable/",
-      "apk_url": "https://openportsgames.com/en/ports/isle-portable/",
-      "obtainium_url": "",
+      "repo": "isledecomp/isle-portable",
+      "repo_url": "https://github.com/isledecomp/isle-portable",
+      "apk_url": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.isle.portable%22%2C%22url%22%3A%22https%3A//github.com/isledecomp/isle-portable%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22LEGO%20Island%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10601,8 +10601,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-04",
-      "release_date": "2025-09-04"
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
     },
     {
       "id": "issd-native",
@@ -10613,10 +10613,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/issd-native/",
-      "apk_url": "https://openportsgames.com/en/ports/issd-native/",
-      "obtainium_url": "",
+      "repo": "sergiomanzur/issd-native",
+      "repo_url": "https://github.com/sergiomanzur/issd-native",
+      "apk_url": "https://github.com/sergiomanzur/issd-native/releases/tag/v0.6.0-beta.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.issd.native%22%2C%22url%22%3A%22https%3A//github.com/sergiomanzur/issd-native%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22International%20Superstar%20Soccer%20Deluxe%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10654,8 +10654,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-14",
-      "release_date": "2026-04-14"
+      "updated_at": "2026-10-22",
+      "release_date": "2026-10-22"
     },
     {
       "id": "ja2-stracciatella",
@@ -10666,10 +10666,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ja2-stracciatella/",
-      "apk_url": "https://openportsgames.com/en/ports/ja2-stracciatella/",
-      "obtainium_url": "",
+      "repo": "ja2-stracciatella/ja2-stracciatella",
+      "repo_url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
+      "apk_url": "https://github.com/ja2-stracciatella/ja2-stracciatella/releases/tag/v0.22.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ja2.stracciatella%22%2C%22url%22%3A%22https%3A//github.com/ja2-stracciatella/ja2-stracciatella%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Jagged%20Alliance%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10719,10 +10719,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/jazz-2-ressurection/",
-      "apk_url": "https://openportsgames.com/en/ports/jazz-2-ressurection/",
-      "obtainium_url": "",
+      "repo": "deathkiller/jazz2",
+      "repo_url": "https://github.com/deathkiller/jazz2",
+      "apk_url": "https://github.com/deathkiller/jazz2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.jazz.2.ressurection%22%2C%22url%22%3A%22https%3A//github.com/deathkiller/jazz2%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Jazz%20Jackrabbit%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10760,8 +10760,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-02",
-      "release_date": "2026-02-02"
+      "updated_at": "2026-10-17",
+      "release_date": "2026-10-17"
     },
     {
       "id": "jet-set-radio-future-unleashed",
@@ -10772,10 +10772,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/jet-set-radio-future-unleashed/",
-      "apk_url": "https://openportsgames.com/en/ports/jet-set-radio-future-unleashed/",
-      "obtainium_url": "",
+      "repo": "JuMatt/JetSetRadioFuture-Unleashed",
+      "repo_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed",
+      "apk_url": "https://github.com/JuMatt/JetSetRadioFuture-Unleashed/releases/tag/v0.6.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.jet.set.radio.future.unleashed%22%2C%22url%22%3A%22https%3A//github.com/JuMatt/JetSetRadioFuture-Unleashed%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Jet%20Set%20Radio%20Future%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10825,10 +10825,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/jill-of-the-jungle-android/",
-      "apk_url": "https://openportsgames.com/en/ports/jill-of-the-jungle-android/",
-      "obtainium_url": "",
+      "repo": "wootbeer/jillandroid",
+      "repo_url": "https://github.com/wootbeer/jillandroid",
+      "apk_url": "https://github.com/wootbeer/jillandroid/releases/tag/0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.jill.of.the.jungle.android%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/jillandroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Jill%20of%20the%20Jungle%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10866,8 +10866,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-12",
-      "release_date": "2026-04-12"
+      "updated_at": "2026-09-25",
+      "release_date": "2026-09-25"
     },
     {
       "id": "kens-labyrinth-android",
@@ -10878,10 +10878,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/kens-labyrinth-android/",
-      "apk_url": "https://openportsgames.com/en/ports/kens-labyrinth-android/",
-      "obtainium_url": "",
+      "repo": "EXL/KenLab3d",
+      "repo_url": "https://github.com/EXL/KenLab3d",
+      "apk_url": "https://github.com/EXL/KenLab3d/releases/tag/v1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kens.labyrinth.android%22%2C%22url%22%3A%22https%3A//github.com/EXL/KenLab3d%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Ken%27s%20Labyrinth%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10931,10 +10931,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/kingdom-hearts-com-android/",
-      "apk_url": "https://openportsgames.com/en/ports/kingdom-hearts-com-android/",
-      "obtainium_url": "",
+      "repo": "MatyMeatBoy/ReKHCoM",
+      "repo_url": "https://github.com/MatyMeatBoy/ReKHCoM",
+      "apk_url": "https://github.com/MatyMeatBoy/ReKHCoM/releases/tag/v2.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kingdom.hearts.com.android%22%2C%22url%22%3A%22https%3A//github.com/MatyMeatBoy/ReKHCoM%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Kingdom%20Hearts%3A%20Chain%20of%20Memories%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -10972,8 +10972,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-08",
-      "release_date": "2026-04-08"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "chaotix-recompiled",
@@ -10984,10 +10984,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/chaotix-recompiled/",
-      "apk_url": "https://openportsgames.com/en/ports/chaotix-recompiled/",
-      "obtainium_url": "",
+      "repo": "YuutaTsubasa/ChaotixRecompiled",
+      "repo_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled",
+      "apk_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.15.19",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.chaotix.recompiled%22%2C%22url%22%3A%22https%3A//github.com/YuutaTsubasa/ChaotixRecompiled%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Knuckles%27%20Chaotix%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11025,8 +11025,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-18",
-      "release_date": "2026-06-18"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "knytt-stories-android",
@@ -11037,10 +11037,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/knytt-stories-android/",
-      "apk_url": "https://openportsgames.com/en/ports/knytt-stories-android/",
-      "obtainium_url": "",
+      "repo": "youkaicountry/yknytt",
+      "repo_url": "https://github.com/youkaicountry/yknytt",
+      "apk_url": "https://github.com/youkaicountry/yknytt/releases/tag/0.7.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.knytt.stories.android%22%2C%22url%22%3A%22https%3A//github.com/youkaicountry/yknytt%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Knytt%20Stories%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11090,10 +11090,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/kokororecomp/",
-      "apk_url": "https://openportsgames.com/en/ports/kokororecomp/",
-      "obtainium_url": "",
+      "repo": "elprogramadorloco-arch/korokoro-recomp",
+      "repo_url": "https://github.com/elprogramadorloco-arch/korokoro-recomp",
+      "apk_url": "https://github.com/elprogramadorloco-arch/korokoro-recomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kokororecomp%22%2C%22url%22%3A%22https%3A//github.com/elprogramadorloco-arch/korokoro-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22KoroKoro%20Postnin%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11131,8 +11131,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-16",
-      "release_date": "2025-11-16"
+      "updated_at": "2026-10-01",
+      "release_date": "2026-10-01"
     },
     {
       "id": "gta-iv-liberty-recomp",
@@ -11143,10 +11143,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gta-iv-liberty-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/gta-iv-liberty-recomp/",
-      "obtainium_url": "",
+      "repo": "vaduur/LibertyRecompAndroid",
+      "repo_url": "https://github.com/vaduur/LibertyRecompAndroid",
+      "apk_url": "https://github.com/vaduur/LibertyRecompAndroid/releases/tag/v0.5.9.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gta.iv.liberty.recomp%22%2C%22url%22%3A%22https%3A//github.com/vaduur/LibertyRecompAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Grand%20Theft%20Auto%20IV%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11184,8 +11184,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-08",
-      "release_date": "2026-10-08"
+      "updated_at": "2026-10-14",
+      "release_date": "2026-10-14"
     },
     {
       "id": "links-awakening-android-plus",
@@ -11196,10 +11196,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/links-awakening-android-plus/",
-      "apk_url": "https://openportsgames.com/en/ports/links-awakening-android-plus/",
-      "obtainium_url": "",
+      "repo": "Nycolazs/LASRecomp-Android-Plus",
+      "repo_url": "https://github.com/Nycolazs/LASRecomp-Android-Plus",
+      "apk_url": "https://github.com/Nycolazs/LASRecomp-Android-Plus/releases/tag/android-v1.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.links.awakening.android.plus%22%2C%22url%22%3A%22https%3A//github.com/Nycolazs/LASRecomp-Android-Plus%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Link%27s%20Awakening%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11237,8 +11237,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-13",
-      "release_date": "2026-03-13"
+      "updated_at": "2026-10-23",
+      "release_date": "2026-10-23"
     },
     {
       "id": "look-outside-android",
@@ -11249,10 +11249,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/look-outside-android/",
-      "apk_url": "https://openportsgames.com/en/ports/look-outside-android/",
-      "obtainium_url": "",
+      "repo": "Guixs232/Look-Outside-Recomp",
+      "repo_url": "https://github.com/Guixs232/Look-Outside-Recomp",
+      "apk_url": "https://github.com/Guixs232/Look-Outside-Recomp/releases/tag/v0.12.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.look.outside.android%22%2C%22url%22%3A%22https%3A//github.com/Guixs232/Look-Outside-Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Look%20Outside%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11290,8 +11290,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-26",
-      "release_date": "2026-06-26"
+      "updated_at": "2026-09-29",
+      "release_date": "2026-09-29"
     },
     {
       "id": "looking-glass",
@@ -11302,10 +11302,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/looking-glass/",
-      "apk_url": "https://openportsgames.com/en/ports/looking-glass/",
-      "obtainium_url": "",
+      "repo": "Player124413/Looking-Glass-android-edition",
+      "repo_url": "https://github.com/Player124413/Looking-Glass-android-edition",
+      "apk_url": "https://github.com/Player124413/Looking-Glass-android-edition/releases/tag/Four",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.looking.glass%22%2C%22url%22%3A%22https%3A//github.com/Player124413/Looking-Glass-android-edition%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22American%20McGee%27s%20Alice%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11343,8 +11343,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-11",
-      "release_date": "2026-01-11"
+      "updated_at": "2026-10-16",
+      "release_date": "2026-10-16"
     },
     {
       "id": "marathon-android",
@@ -11355,10 +11355,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/marathon-android/",
-      "apk_url": "https://openportsgames.com/en/ports/marathon-android/",
-      "obtainium_url": "",
+      "repo": "daniele-rapagnani/alephone-android",
+      "repo_url": "https://github.com/daniele-rapagnani/alephone-android",
+      "apk_url": "https://github.com/daniele-rapagnani/alephone-android/releases/tag/v0.3.0-alpha",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.marathon.android%22%2C%22url%22%3A%22https%3A//github.com/daniele-rapagnani/alephone-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Marathon%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11408,10 +11408,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mario-party-6-native/",
-      "apk_url": "https://openportsgames.com/en/ports/mario-party-6-native/",
-      "obtainium_url": "",
+      "repo": "iirg4x/mp6-native-port",
+      "repo_url": "https://github.com/iirg4x/mp6-native-port",
+      "apk_url": "https://github.com/iirg4x/mp6-native-port/releases/tag/v0.5.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mario.party.6.native%22%2C%22url%22%3A%22https%3A//github.com/iirg4x/mp6-native-port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Mario%20Party%206%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11449,8 +11449,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-19",
-      "release_date": "2026-01-19"
+      "updated_at": "2026-10-23",
+      "release_date": "2026-10-23"
     },
     {
       "id": "mbhaxe",
@@ -11461,10 +11461,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mbhaxe/",
-      "apk_url": "https://openportsgames.com/en/ports/mbhaxe/",
-      "obtainium_url": "",
+      "repo": "RandomityGuy/MBHaxe",
+      "repo_url": "https://github.com/RandomityGuy/MBHaxe",
+      "apk_url": "https://github.com/RandomityGuy/MBHaxe/releases/tag/1.3.2-mbu",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mbhaxe%22%2C%22url%22%3A%22https%3A//github.com/RandomityGuy/MBHaxe%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Marble%20Blast%20Gold%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11514,10 +11514,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mdk-android/",
-      "apk_url": "https://openportsgames.com/en/ports/mdk-android/",
-      "obtainium_url": "",
+      "repo": "nautilusbits/mdk-sdl",
+      "repo_url": "https://github.com/nautilusbits/mdk-sdl",
+      "apk_url": "https://github.com/nautilusbits/mdk-sdl/releases/tag/v1.2.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mdk.android%22%2C%22url%22%3A%22https%3A//github.com/nautilusbits/mdk-sdl%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22MDK%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11555,8 +11555,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-03",
-      "release_date": "2025-09-03"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "megaman-64-recomp-mobile",
@@ -11567,10 +11567,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/megaman-64-recomp-mobile/",
-      "apk_url": "https://openportsgames.com/en/ports/megaman-64-recomp-mobile/",
-      "obtainium_url": "",
+      "repo": "DevZer0D4Y/MegaMan64Recompiled-Mobile",
+      "repo_url": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile",
+      "apk_url": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile/releases/tag/v0.9.1-quest-preview.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.megaman.64.recomp.mobile%22%2C%22url%22%3A%22https%3A//github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Mega%20Man%2064%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11608,8 +11608,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-22",
-      "release_date": "2026-01-22"
+      "updated_at": "2026-10-16",
+      "release_date": "2026-10-16"
     },
     {
       "id": "micropolis-android",
@@ -11620,10 +11620,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/micropolis-android/",
-      "apk_url": "https://openportsgames.com/en/ports/micropolis-android/",
-      "obtainium_url": "",
+      "repo": "ds17f/andropolis",
+      "repo_url": "https://github.com/ds17f/andropolis",
+      "apk_url": "https://github.com/ds17f/andropolis/releases/tag/v0.1.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.micropolis.android%22%2C%22url%22%3A%22https%3A//github.com/ds17f/andropolis%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Micropolis%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11661,8 +11661,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-14",
-      "release_date": "2026-01-14"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "minish-cap-android",
@@ -11673,10 +11673,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/minish-cap-android/",
-      "apk_url": "https://openportsgames.com/en/ports/minish-cap-android/",
-      "obtainium_url": "",
+      "repo": "samyost1/tmc-android",
+      "repo_url": "https://github.com/samyost1/tmc-android",
+      "apk_url": "https://github.com/samyost1/tmc-android/releases/tag/v1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.minish.cap.android%22%2C%22url%22%3A%22https%3A//github.com/samyost1/tmc-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20The%20Minish%20Cap%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11726,10 +11726,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mirror-s-edge-android/",
-      "apk_url": "https://openportsgames.com/en/ports/mirror-s-edge-android/",
-      "obtainium_url": "",
+      "repo": "MoonCellar-Team/Glassline",
+      "repo_url": "https://github.com/MoonCellar-Team/Glassline",
+      "apk_url": "https://github.com/MoonCellar-Team/Glassline/releases/tag/v1.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mirror.s.edge.android%22%2C%22url%22%3A%22https%3A//github.com/MoonCellar-Team/Glassline%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Mirror%27s%20Edge%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11767,8 +11767,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-04",
-      "release_date": "2026-09-04"
+      "updated_at": "2026-10-30",
+      "release_date": "2026-10-30"
     },
     {
       "id": "mkvdcu-android",
@@ -11779,10 +11779,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mkvdcu-android/",
-      "apk_url": "https://openportsgames.com/en/ports/mkvdcu-android/",
-      "obtainium_url": "",
+      "repo": "lemooz/MKVDCU-Android",
+      "repo_url": "https://github.com/lemooz/MKVDCU-Android",
+      "apk_url": "https://github.com/lemooz/MKVDCU-Android/releases/tag/v0.1.21",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mkvdcu.android%22%2C%22url%22%3A%22https%3A//github.com/lemooz/MKVDCU-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Mortal%20Kombat%20vs.%20DC%20Universe%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11820,8 +11820,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-21",
-      "release_date": "2026-05-21"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "jessicanataliagta-androidrecomp",
@@ -11885,10 +11885,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/mother-3-recomp-android/",
-      "apk_url": "https://openportsgames.com/en/ports/mother-3-recomp-android/",
-      "obtainium_url": "",
+      "repo": "josiahg2502-glitch/Mother3Recomp",
+      "repo_url": "https://github.com/josiahg2502-glitch/Mother3Recomp",
+      "apk_url": "https://github.com/josiahg2502-glitch/Mother3Recomp/releases/tag/v1.0.8",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mother.3.recomp.android%22%2C%22url%22%3A%22https%3A//github.com/josiahg2502-glitch/Mother3Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22MOTHER%203%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11926,8 +11926,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-05",
-      "release_date": "2025-09-05"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "naruto-ultimate-ninja-storm-2-recomp",
@@ -11938,10 +11938,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/naruto-ultimate-ninja-storm-2-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/naruto-ultimate-ninja-storm-2-recomp/",
-      "obtainium_url": "",
+      "repo": "Masterllgod/naruto-storm-2-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/naruto-storm-2-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/naruto-storm-2-port-nativo/releases/tag/v0.5.43",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.ultimate.ninja.storm.2.recomp%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/naruto-storm-2-port-nativo%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Naruto%20Shippuden%3A%20Ultimate%20Ninja%20Storm%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -11979,8 +11979,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-13",
-      "release_date": "2026-10-13"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "naruto-ultimate-ninja-storm-revolution-recomp",
@@ -11991,10 +11991,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/naruto-ultimate-ninja-storm-revolution-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/naruto-ultimate-ninja-storm-revolution-recomp/",
-      "obtainium_url": "",
+      "repo": "Masterllgod/naruto-storm-revolution-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/naruto-storm-revolution-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/naruto-storm-revolution-port-nativo/releases/tag/v1.1.11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.ultimate.ninja.storm.revolution.recomp%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/naruto-storm-revolution-port-nativo%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Naruto%20Shippuden%3A%20Ultimate%20Ninja%20Storm%20Revolution%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12032,8 +12032,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-08",
-      "release_date": "2026-03-08"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "naruto-rise-of-a-ninja-recomp",
@@ -12044,10 +12044,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/naruto-rise-of-a-ninja-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/naruto-rise-of-a-ninja-recomp/",
-      "obtainium_url": "",
+      "repo": "Masterllgod/naruto-rise-of-a-ninja-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo/releases/tag/v0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.rise.of.a.ninja.recomp%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Naruto%3A%20Rise%20of%20a%20Ninja%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12085,8 +12085,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-18",
-      "release_date": "2026-01-18"
+      "updated_at": "2026-10-14",
+      "release_date": "2026-10-14"
     },
     {
       "id": "naruto-the-broken-bond-recomp",
@@ -12097,10 +12097,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/naruto-the-broken-bond-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/naruto-the-broken-bond-recomp/",
-      "obtainium_url": "",
+      "repo": "1nsec/Naruto-The-Broken-Bond-Android-Port",
+      "repo_url": "https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port",
+      "apk_url": "https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port/releases/tag/v2.5-android-beta.34",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naruto.the.broken.bond.recomp%22%2C%22url%22%3A%22https%3A//github.com/1nsec/Naruto-The-Broken-Bond-Android-Port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Naruto%3A%20The%20Broken%20Bond%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12138,8 +12138,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-21",
-      "release_date": "2026-10-21"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "naughty-bear-restuff-android-port",
@@ -12150,10 +12150,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/naughty-bear-restuff-android-port/",
-      "apk_url": "https://openportsgames.com/en/ports/naughty-bear-restuff-android-port/",
-      "obtainium_url": "",
+      "repo": "deivid22srk/naughtybear-restuff-android",
+      "repo_url": "https://github.com/deivid22srk/naughtybear-restuff-android",
+      "apk_url": "https://github.com/deivid22srk/naughtybear-restuff-android/releases/tag/v1.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.naughty.bear.restuff.android.port%22%2C%22url%22%3A%22https%3A//github.com/deivid22srk/naughtybear-restuff-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Naughty%20Bear%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12256,10 +12256,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/nfs3-hot-pursuit-android-evolved/",
-      "apk_url": "https://openportsgames.com/en/ports/nfs3-hot-pursuit-android-evolved/",
-      "obtainium_url": "",
+      "repo": "ZloiKILLER/nfs3recompiled-android",
+      "repo_url": "https://github.com/ZloiKILLER/nfs3recompiled-android",
+      "apk_url": "https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.78",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.nfs3.hot.pursuit.android.evolved%22%2C%22url%22%3A%22https%3A//github.com/ZloiKILLER/nfs3recompiled-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Need%20for%20Speed%20III%3A%20Hot%20Pursuit%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12297,8 +12297,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-24",
-      "release_date": "2026-09-24"
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
     },
     {
       "id": "nfs-underground-android",
@@ -12306,13 +12306,13 @@ window.RECOMP_CATALOG = {
       "game": "Need for Speed: Underground",
       "origin": "ps2",
       "type": "Native Source Port",
-      "version": "Latest Rolling",
+      "version": "v1.0.3",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/nfs-underground-android/",
-      "apk_url": "https://openportsgames.com/en/ports/nfs-underground-android/",
-      "obtainium_url": "",
+      "repo": "codepdbh/nfsu1-recompiled",
+      "repo_url": "https://github.com/codepdbh/nfsu1-recompiled",
+      "apk_url": "https://github.com/codepdbh/nfsu1-recompiled/releases/tag/v0.2.11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.nfs.underground.android%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/nfsu1-recompiled%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Need%20for%20Speed%3A%20Underground%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12350,8 +12350,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-16",
-      "release_date": "2026-10-16"
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
     },
     {
       "id": "nfsiise",
@@ -12362,10 +12362,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/nfsiise/",
-      "apk_url": "https://openportsgames.com/en/ports/nfsiise/",
-      "obtainium_url": "",
+      "repo": "zaps166/NFSIISE",
+      "repo_url": "https://github.com/zaps166/NFSIISE",
+      "apk_url": "https://github.com/zaps166/nfsiise",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.nfsiise%22%2C%22url%22%3A%22https%3A//github.com/zaps166/NFSIISE%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Need%20for%20Speed%20II%20SE%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12415,10 +12415,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/open-nectar/",
-      "apk_url": "https://openportsgames.com/en/ports/open-nectar/",
-      "obtainium_url": "",
+      "repo": "SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port",
+      "repo_url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port",
+      "apk_url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/tag/1.1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.open.nectar%22%2C%22url%22%3A%22https%3A//github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pikmin%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12468,10 +12468,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/open-wheels/",
-      "apk_url": "https://openportsgames.com/en/ports/open-wheels/",
-      "obtainium_url": "",
+      "repo": "officialmelon/OpenWheels",
+      "repo_url": "https://github.com/officialmelon/OpenWheels",
+      "apk_url": "https://github.com/officialmelon/OpenWheels/releases/tag/v0.4.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.open.wheels%22%2C%22url%22%3A%22https%3A//github.com/officialmelon/OpenWheels%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Happy%20Wheels%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12521,10 +12521,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/open-xcom-android/",
-      "apk_url": "https://openportsgames.com/en/ports/open-xcom-android/",
-      "obtainium_url": "",
+      "repo": "sfalexrog/openxcom-android",
+      "repo_url": "https://github.com/sfalexrog/openxcom-android",
+      "apk_url": "https://github.com/sfalexrog/openxcom-android/releases/tag/v0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.open.xcom.android%22%2C%22url%22%3A%22https%3A//github.com/sfalexrog/openxcom-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22XCom%3A%20UFO%20Defense%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12574,10 +12574,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/openarena-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/openarena-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.openarena.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22OpenArena%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12615,8 +12615,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-19",
-      "release_date": "2026-09-19"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "open-enroth",
@@ -12627,10 +12627,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/open-enroth/",
-      "apk_url": "https://openportsgames.com/en/ports/open-enroth/",
-      "obtainium_url": "",
+      "repo": "OpenEnroth/OpenEnroth",
+      "repo_url": "https://github.com/OpenEnroth/OpenEnroth",
+      "apk_url": "https://github.com/OpenEnroth/OpenEnroth/releases/tag/nightly",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.open.enroth%22%2C%22url%22%3A%22https%3A//github.com/OpenEnroth/OpenEnroth%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Might%20and%20Magic%20VI-VIII%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12668,8 +12668,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-12",
-      "release_date": "2026-06-12"
+      "updated_at": "2026-09-28",
+      "release_date": "2026-09-28"
     },
     {
       "id": "openjkdf2",
@@ -12680,10 +12680,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/openjkdf2/",
-      "apk_url": "https://openportsgames.com/en/ports/openjkdf2/",
-      "obtainium_url": "",
+      "repo": "shinyquagsire23/OpenJKDF2",
+      "repo_url": "https://github.com/shinyquagsire23/OpenJKDF2",
+      "apk_url": "https://github.com/shinyquagsire23/OpenJKDF2/releases/tag/v0.9.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.openjkdf2%22%2C%22url%22%3A%22https%3A//github.com/shinyquagsire23/OpenJKDF2%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Wars%20Jedi%20Knight%3A%20Dark%20Forces%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12721,8 +12721,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-06",
-      "release_date": "2026-09-06"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "open-lara",
@@ -12733,10 +12733,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/open-lara/",
-      "apk_url": "https://openportsgames.com/en/ports/open-lara/",
-      "obtainium_url": "",
+      "repo": "XProger/OpenLara",
+      "repo_url": "https://github.com/XProger/OpenLara",
+      "apk_url": "https://github.com/XProger/OpenLara/releases/tag/latest",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.open.lara%22%2C%22url%22%3A%22https%3A//github.com/XProger/OpenLara%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tomb%20Raider%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12774,8 +12774,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-20",
-      "release_date": "2025-09-20"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "opennevada",
@@ -12786,10 +12786,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/opennevada/",
-      "apk_url": "https://openportsgames.com/en/ports/opennevada/",
-      "obtainium_url": "",
+      "repo": "RedZeroGotcha/OpenNevada-Android",
+      "repo_url": "https://github.com/RedZeroGotcha/OpenNevada-Android",
+      "apk_url": "https://github.com/RedZeroGotcha/OpenNevada-Android/releases/tag/Beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.opennevada%22%2C%22url%22%3A%22https%3A//github.com/RedZeroGotcha/OpenNevada-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Fallout%20New%20Vegas%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12839,10 +12839,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/starbound-android/",
-      "apk_url": "https://openportsgames.com/en/ports/starbound-android/",
-      "obtainium_url": "",
+      "repo": "RohanBhattacharyya/oSBM",
+      "repo_url": "https://github.com/RohanBhattacharyya/oSBM",
+      "apk_url": "https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.starbound.android%22%2C%22url%22%3A%22https%3A//github.com/RohanBhattacharyya/oSBM%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Starbound%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12889,13 +12889,13 @@ window.RECOMP_CATALOG = {
       "game": "Transport Tycoon Deluxe",
       "origin": "pc_classic",
       "type": "Native Source Port",
-      "version": "Latest Rolling",
+      "version": "16.0-beta5",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/openttd-android/",
-      "apk_url": "https://openportsgames.com/en/ports/openttd-android/",
-      "obtainium_url": "",
+      "repo": "pelya/openttd-android",
+      "repo_url": "https://github.com/pelya/openttd-android",
+      "apk_url": "https://github.com/pelya/openttd-android/releases/tag/1.9.1.77",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.openttd.android%22%2C%22url%22%3A%22https%3A//github.com/pelya/openttd-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Transport%20Tycoon%20Deluxe%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12933,8 +12933,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-09",
-      "release_date": "2026-10-09"
+      "updated_at": "2026-10-31",
+      "release_date": "2026-10-31"
     },
     {
       "id": "oracle-of-ages-godot",
@@ -12945,10 +12945,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/oracle-of-ages-godot/",
-      "apk_url": "https://openportsgames.com/en/ports/oracle-of-ages-godot/",
-      "obtainium_url": "",
+      "repo": "thibautbus/top",
+      "repo_url": "https://github.com/thibautbus/top",
+      "apk_url": "https://github.com/thibautbus/top/releases/tag/v1.4.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.oracle.of.ages.godot%22%2C%22url%22%3A%22https%3A//github.com/thibautbus/top%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Oracle%20of%20Ages%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -12986,8 +12986,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-10",
-      "release_date": "2026-05-10"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "p-t-for-android-dual-screen",
@@ -12998,10 +12998,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/p-t-for-android-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/p-t-for-android-dual-screen/",
-      "obtainium_url": "",
+      "repo": "StoneColdOS/pt-pc",
+      "repo_url": "https://github.com/StoneColdOS/pt-pc",
+      "apk_url": "https://github.com/StoneColdOS/pt-pc/releases/tag/android-v0.2.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.p.t.for.android.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/StoneColdOS/pt-pc%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22P.T.%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13039,8 +13039,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-18",
-      "release_date": "2026-06-18"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "phantom-hourglass-recomp",
@@ -13051,10 +13051,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/phantom-hourglass-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/phantom-hourglass-recomp/",
-      "obtainium_url": "",
+      "repo": "dguillot-gh/phantom-hourglass-recomp",
+      "repo_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp",
+      "apk_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.phantom.hourglass.recomp%22%2C%22url%22%3A%22https%3A//github.com/dguillot-gh/phantom-hourglass-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Phantom%20Hourglass%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13104,10 +13104,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pinball-fantasies-android/",
-      "apk_url": "https://openportsgames.com/en/ports/pinball-fantasies-android/",
-      "obtainium_url": "",
+      "repo": "wootbeer/pbfandroid",
+      "repo_url": "https://github.com/wootbeer/pbfandroid",
+      "apk_url": "https://github.com/wootbeer/pbfandroid/releases/tag/0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pinball.fantasies.android%22%2C%22url%22%3A%22https%3A//github.com/wootbeer/pbfandroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pinball%20Fantasies%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13145,8 +13145,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-24",
-      "release_date": "2026-09-24"
+      "updated_at": "2026-09-26",
+      "release_date": "2026-09-26"
     },
     {
       "id": "pvz-fusion-android",
@@ -13157,10 +13157,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pvz-fusion-android/",
-      "apk_url": "https://openportsgames.com/en/ports/pvz-fusion-android/",
-      "obtainium_url": "",
+      "repo": "wszqkzqk/PvZ-Portable",
+      "repo_url": "https://github.com/wszqkzqk/PvZ-Portable",
+      "apk_url": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.2.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pvz.fusion.android%22%2C%22url%22%3A%22https%3A//github.com/wszqkzqk/PvZ-Portable%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Plants%20vs.%20Zombies%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13198,8 +13198,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-26",
-      "release_date": "2026-07-26"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "ftl-pocket-wormhole",
@@ -13210,10 +13210,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ftl-pocket-wormhole/",
-      "apk_url": "https://openportsgames.com/en/ports/ftl-pocket-wormhole/",
-      "obtainium_url": "",
+      "repo": "adamkulik/pocket-wormhole",
+      "repo_url": "https://github.com/adamkulik/pocket-wormhole",
+      "apk_url": "https://github.com/adamkulik/pocket-wormhole/releases/tag/v0.2.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ftl.pocket.wormhole%22%2C%22url%22%3A%22https%3A//github.com/adamkulik/pocket-wormhole%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22FTL%3A%20Faster%20Than%20Light%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13251,8 +13251,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-26",
-      "release_date": "2026-06-26"
+      "updated_at": "2026-10-11",
+      "release_date": "2026-10-11"
     },
     {
       "id": "pokemon-emerald-dual-screen",
@@ -13263,10 +13263,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pokemon-emerald-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/pokemon-emerald-dual-screen/",
-      "obtainium_url": "",
+      "repo": "Goldoire/pokeemerald-dualscreen",
+      "repo_url": "https://github.com/Goldoire/pokeemerald-dualscreen",
+      "apk_url": "https://github.com/Goldoire/pokeemerald-dualscreen/releases/tag/v0.6.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokemon.emerald.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/Goldoire/pokeemerald-dualscreen%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pok%5Cu00e9mon%20Emerald%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13304,8 +13304,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-23",
-      "release_date": "2025-11-23"
+      "updated_at": "2026-10-13",
+      "release_date": "2026-10-13"
     },
     {
       "id": "pokemon-reloaded-en-android",
@@ -13316,10 +13316,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pokemon-reloaded-en-android/",
-      "apk_url": "https://openportsgames.com/en/ports/pokemon-reloaded-en-android/",
-      "obtainium_url": "",
+      "repo": "Klisee/pokemon-reloaded-android",
+      "repo_url": "https://github.com/Klisee/pokemon-reloaded-android",
+      "apk_url": "https://github.com/Klisee/pokemon-reloaded-android/releases/tag/v0.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokemon.reloaded.en.android%22%2C%22url%22%3A%22https%3A//github.com/Klisee/pokemon-reloaded-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pokemon%20Reloaded%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13357,8 +13357,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-23",
-      "release_date": "2026-10-23"
+      "updated_at": "2026-10-31",
+      "release_date": "2026-10-31"
     },
     {
       "id": "pokemon-survivor-burst-android",
@@ -13369,10 +13369,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pokemon-survivor-burst-android/",
-      "apk_url": "https://openportsgames.com/en/ports/pokemon-survivor-burst-android/",
-      "obtainium_url": "",
+      "repo": "TryTheSauceBoss/Pokemon-Survivorburst-Android",
+      "repo_url": "https://github.com/TryTheSauceBoss/Pokemon-Survivorburst-Android",
+      "apk_url": "https://github.com/TryTheSauceBoss/Pokemon-Survivorburst-Android/releases/tag/v9.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokemon.survivor.burst.android%22%2C%22url%22%3A%22https%3A//github.com/TryTheSauceBoss/Pokemon-Survivorburst-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pok%5Cu00e9mon%20Survivor%20Burst%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13422,10 +13422,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pokerogue-app/",
-      "apk_url": "https://openportsgames.com/en/ports/pokerogue-app/",
-      "obtainium_url": "",
+      "repo": "Admiral-Billy/Pokerogue-App",
+      "repo_url": "https://github.com/Admiral-Billy/Pokerogue-App",
+      "apk_url": "https://github.com/Admiral-Billy/Pokerogue-App/releases/tag/v2.4.6f",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokerogue.app%22%2C%22url%22%3A%22https%3A//github.com/Admiral-Billy/Pokerogue-App%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22PokeRogue%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13463,8 +13463,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-18",
-      "release_date": "2026-06-18"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "pokewilds-android",
@@ -13475,10 +13475,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/pokewilds-android/",
-      "apk_url": "https://openportsgames.com/en/ports/pokewilds-android/",
-      "obtainium_url": "",
+      "repo": "TryTheSauceBoss/Pokewilds-Android",
+      "repo_url": "https://github.com/TryTheSauceBoss/Pokewilds-Android",
+      "apk_url": "https://github.com/TryTheSauceBoss/Pokewilds-Godot/releases/tag/vFinal",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokewilds.android%22%2C%22url%22%3A%22https%3A//github.com/TryTheSauceBoss/Pokewilds-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22PokeWilds%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13516,8 +13516,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-19",
-      "release_date": "2026-01-19"
+      "updated_at": "2026-10-17",
+      "release_date": "2026-10-17"
     },
     {
       "id": "post-void-mobile",
@@ -13528,10 +13528,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/post-void-mobile/",
-      "apk_url": "https://openportsgames.com/en/ports/post-void-mobile/",
-      "obtainium_url": "",
+      "repo": "SanGraphic/PostVoidMobile",
+      "repo_url": "https://github.com/SanGraphic/PostVoidMobile",
+      "apk_url": "https://github.com/SanGraphic/PostVoidMobile/releases/tag/nightly",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.post.void.mobile%22%2C%22url%22%3A%22https%3A//github.com/SanGraphic/PostVoidMobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Post%20Void%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13569,8 +13569,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-07",
-      "release_date": "2026-08-07"
+      "updated_at": "2026-09-16",
+      "release_date": "2026-09-16"
     },
     {
       "id": "prehistorik-2-android",
@@ -13581,10 +13581,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/prehistorik-2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/prehistorik-2-android/",
-      "obtainium_url": "",
+      "repo": "missingno7/pre2_port",
+      "repo_url": "https://github.com/missingno7/pre2_port",
+      "apk_url": "https://github.com/missingno7/pre2_port/releases/tag/v0.4.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.prehistorik.2.android%22%2C%22url%22%3A%22https%3A//github.com/missingno7/pre2_port%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Prehistorik%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13634,10 +13634,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/prison-architect-android/",
-      "apk_url": "https://openportsgames.com/en/ports/prison-architect-android/",
-      "obtainium_url": "",
+      "repo": "udarmolota/pridroid",
+      "repo_url": "https://github.com/udarmolota/pridroid",
+      "apk_url": "https://github.com/udarmolota/pridroid/releases/tag/v0.1.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.prison.architect.android%22%2C%22url%22%3A%22https%3A//github.com/udarmolota/pridroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Prison%20Architect%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13687,10 +13687,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/project-zomboid-android/",
-      "apk_url": "https://openportsgames.com/en/ports/project-zomboid-android/",
-      "obtainium_url": "",
+      "repo": "liamelui/zomdroid",
+      "repo_url": "https://github.com/liamelui/zomdroid",
+      "apk_url": "https://github.com/liamelui/zomdroid/releases/tag/v1.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.project.zomboid.android%22%2C%22url%22%3A%22https%3A//github.com/liamelui/zomdroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Project%20Zomboid%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13740,10 +13740,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/project8recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/project8recomp/",
-      "obtainium_url": "",
+      "repo": "moddedrounds/THP8-Android",
+      "repo_url": "https://github.com/moddedrounds/THP8-Android",
+      "apk_url": "https://github.com/moddedrounds/THP8-Android/releases/tag/v1.2.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.project8recomp%22%2C%22url%22%3A%22https%3A//github.com/moddedrounds/THP8-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tony%20Hawk%27s%20Project%208%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13781,8 +13781,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-18",
-      "release_date": "2026-02-18"
+      "updated_at": "2026-10-12",
+      "release_date": "2026-10-12"
     },
     {
       "id": "psp-recomp-msae",
@@ -13793,10 +13793,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/psp-recomp-msae/",
-      "apk_url": "https://openportsgames.com/en/ports/psp-recomp-msae/",
-      "obtainium_url": "",
+      "repo": "coole42-pixel/PSPRecomp-MSAE",
+      "repo_url": "https://github.com/coole42-pixel/PSPRecomp-MSAE",
+      "apk_url": "https://github.com/coole42-pixel/PSPRecomp-MSAE/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.psp.recomp.msae%22%2C%22url%22%3A%22https%3A//github.com/coole42-pixel/PSPRecomp-MSAE%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22MotorStorm%3A%20Arctic%20Edge%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13834,8 +13834,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-28",
-      "release_date": "2026-03-28"
+      "updated_at": "2026-10-09",
+      "release_date": "2026-10-09"
     },
     {
       "id": "psprecomp-liberty-city-stories",
@@ -13846,10 +13846,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/psprecomp-liberty-city-stories/",
-      "apk_url": "https://openportsgames.com/en/ports/psprecomp-liberty-city-stories/",
-      "obtainium_url": "",
+      "repo": "codepdbh/PSPRecomp-LCS-Android",
+      "repo_url": "https://github.com/codepdbh/PSPRecomp-LCS-Android",
+      "apk_url": "https://github.com/codepdbh/PSPRecomp-LCS-Android/releases/tag/v0.1.2-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.psprecomp.liberty.city.stories%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/PSPRecomp-LCS-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Grand%20Theft%20Auto%3A%20Liberty%20City%20Stories%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13887,8 +13887,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-22",
-      "release_date": "2026-02-22"
+      "updated_at": "2026-10-22",
+      "release_date": "2026-10-22"
     },
     {
       "id": "psprecomp-vice-city-stories",
@@ -13899,10 +13899,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/psprecomp-vice-city-stories/",
-      "apk_url": "https://openportsgames.com/en/ports/psprecomp-vice-city-stories/",
-      "obtainium_url": "",
+      "repo": "codepdbh/PSPRecomp-VCS-Android",
+      "repo_url": "https://github.com/codepdbh/PSPRecomp-VCS-Android",
+      "apk_url": "https://github.com/codepdbh/PSPRecomp-VCS-Android/releases/tag/v0.3.0-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.psprecomp.vice.city.stories%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/PSPRecomp-VCS-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Grand%20Theft%20Auto%3A%20Vice%20City%20Stories%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13940,8 +13940,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-10",
-      "release_date": "2026-02-10"
+      "updated_at": "2026-10-22",
+      "release_date": "2026-10-22"
     },
     {
       "id": "quake-classic-core-engines",
@@ -13952,10 +13952,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/quake-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/quake-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "Team-Beef-Studios/QuakeQuest",
+      "repo_url": "https://github.com/Team-Beef-Studios/QuakeQuest",
+      "apk_url": "https://github.com/Team-Beef-Studios/QuakeQuest/releases/tag/v1.6.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.quake.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/Team-Beef-Studios/QuakeQuest%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Quake%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -13993,8 +13993,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-05",
-      "release_date": "2026-09-05"
+      "updated_at": "2026-09-29",
+      "release_date": "2026-09-29"
     },
     {
       "id": "quake-ii-classic-core-engines",
@@ -14005,10 +14005,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/quake-ii-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/quake-ii-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.quake.ii.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Quake%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14046,8 +14046,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-06",
-      "release_date": "2026-04-06"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "quake-iii-arena-classic-core-engines",
@@ -14058,10 +14058,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/quake-iii-arena-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/quake-iii-arena-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.quake.iii.arena.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Quake%20III%20Arena%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14099,8 +14099,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-03",
-      "release_date": "2025-09-03"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "quake-dissolution-of-eternity-classic-core-engines",
@@ -14111,10 +14111,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/quake-dissolution-of-eternity-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/quake-dissolution-of-eternity-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.quake.dissolution.of.eternity.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22QUAKE%20Mission%20Pack%202%3A%20Dissolution%20of%20Eternity%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14152,8 +14152,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-22",
-      "release_date": "2025-09-22"
+      "updated_at": "2026-09-30",
+      "release_date": "2026-09-30"
     },
     {
       "id": "quake-scourge-of-armagon-classic-core-engines",
@@ -14164,10 +14164,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/quake-scourge-of-armagon-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/quake-scourge-of-armagon-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "glKarin/com.n0n3m4.diii4a",
+      "repo_url": "https://github.com/glKarin/com.n0n3m4.diii4a",
+      "apk_url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.quake.scourge.of.armagon.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/glKarin/com.n0n3m4.diii4a%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22QUAKE%20Mission%20Pack%201%3A%20Scourge%20of%20Armagon%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14217,10 +14217,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/repo-ev-r/",
-      "apk_url": "https://openportsgames.com/en/ports/repo-ev-r/",
-      "obtainium_url": "",
+      "repo": "Zhes-20/R.E.P.O.E.V.R",
+      "repo_url": "https://github.com/Zhes-20/R.E.P.O.E.V.R",
+      "apk_url": "https://github.com/Zhes-20/R.E.P.O.E.V.R/releases/tag/R.E.P.O.E.V.R.-1.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.repo.ev.r%22%2C%22url%22%3A%22https%3A//github.com/Zhes-20/R.E.P.O.E.V.R%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22R.E.P.O.%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14258,8 +14258,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-20",
-      "release_date": "2026-05-20"
+      "updated_at": "2026-06-03",
+      "release_date": "2026-06-03"
     },
     {
       "id": "raptor-android",
@@ -14270,10 +14270,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/raptor-android/",
-      "apk_url": "https://openportsgames.com/en/ports/raptor-android/",
-      "obtainium_url": "",
+      "repo": "skynettx/raptor",
+      "repo_url": "https://github.com/skynettx/raptor",
+      "apk_url": "https://github.com/skynettx/raptor/releases/tag/v0.8.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.raptor.android%22%2C%22url%22%3A%22https%3A//github.com/skynettx/raptor%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Raptor%3A%20Call%20of%20the%20Shadows%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14311,8 +14311,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-13",
-      "release_date": "2026-07-13"
+      "updated_at": "2026-09-28",
+      "release_date": "2026-09-28"
     },
     {
       "id": "re3-android-evolved",
@@ -14323,10 +14323,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/re3-android-evolved/",
-      "apk_url": "https://openportsgames.com/en/ports/re3-android-evolved/",
-      "obtainium_url": "",
+      "repo": "codepdbh/re3-android-port-evolved",
+      "repo_url": "https://github.com/codepdbh/re3-android-port-evolved",
+      "apk_url": "https://github.com/codepdbh/re3-android-port-evolved/releases/tag/v1.0.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.re3.android.evolved%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/re3-android-port-evolved%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Grand%20Theft%20Auto%20III%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14364,8 +14364,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-01",
-      "release_date": "2026-09-01"
+      "updated_at": "2026-09-15",
+      "release_date": "2026-09-15"
     },
     {
       "id": "rechan",
@@ -14376,10 +14376,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/rechan/",
-      "apk_url": "https://openportsgames.com/en/ports/rechan/",
-      "obtainium_url": "",
+      "repo": "deivid22srk/ReChan-Android",
+      "repo_url": "https://github.com/deivid22srk/ReChan-Android",
+      "apk_url": "https://github.com/deivid22srk/ReChan-Android/releases/tag/build-44",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rechan%22%2C%22url%22%3A%22https%3A//github.com/deivid22srk/ReChan-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Jackie%20Chan%3A%20Stuntmaster%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14417,8 +14417,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-12",
-      "release_date": "2026-07-12"
+      "updated_at": "2026-08-27",
+      "release_date": "2026-08-27"
     },
     {
       "id": "recompiled-steel",
@@ -14429,10 +14429,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/recompiled-steel/",
-      "apk_url": "https://openportsgames.com/en/ports/recompiled-steel/",
-      "obtainium_url": "",
+      "repo": "tokeneffortports/ReCompiledSteel",
+      "repo_url": "https://github.com/tokeneffortports/ReCompiledSteel",
+      "apk_url": "https://github.com/tokeneffortports/ReCompiledSteel/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.recompiled.steel%22%2C%22url%22%3A%22https%3A//github.com/tokeneffortports/ReCompiledSteel%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Real%20Steel%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14470,8 +14470,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-19",
-      "release_date": "2026-01-19"
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
     },
     {
       "id": "renut-android",
@@ -14482,10 +14482,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/renut-android/",
-      "apk_url": "https://openportsgames.com/en/ports/renut-android/",
-      "obtainium_url": "",
+      "repo": "Innersargento/Renut-Android",
+      "repo_url": "https://github.com/Innersargento/Renut-Android",
+      "apk_url": "https://github.com/Innersargento/Renut-Android/releases/tag/0.5.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.renut.android%22%2C%22url%22%3A%22https%3A//github.com/Innersargento/Renut-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Banjo-Kazooie%3A%20Nuts%20%26%20Bolts%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14523,8 +14523,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-13",
-      "release_date": "2026-07-13"
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
     },
     {
       "id": "regaiden-recomp",
@@ -14535,10 +14535,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/regaiden-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/regaiden-recomp/",
-      "obtainium_url": "",
+      "repo": "sergiomanzur/regaiden-recomp",
+      "repo_url": "https://github.com/sergiomanzur/regaiden-recomp",
+      "apk_url": "https://github.com/sergiomanzur/regaiden-recomp/releases/tag/v0.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.regaiden.recomp%22%2C%22url%22%3A%22https%3A//github.com/sergiomanzur/regaiden-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Resident%20Evil%20Gaiden%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14576,8 +14576,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-15",
-      "release_date": "2026-06-15"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "revc-android-evolved",
@@ -14588,10 +14588,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/revc-android-evolved/",
-      "apk_url": "https://openportsgames.com/en/ports/revc-android-evolved/",
-      "obtainium_url": "",
+      "repo": "codepdbh/revc-android-port-evolved",
+      "repo_url": "https://github.com/codepdbh/revc-android-port-evolved",
+      "apk_url": "https://github.com/codepdbh/revc-android-port-evolved/releases/tag/v1.0.11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.revc.android.evolved%22%2C%22url%22%3A%22https%3A//github.com/codepdbh/revc-android-port-evolved%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Grand%20Theft%20Auto%3A%20Vice%20City%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14629,8 +14629,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-05-13",
-      "release_date": "2026-05-13"
+      "updated_at": "2026-09-16",
+      "release_date": "2026-09-16"
     },
     {
       "id": "richman-4-android",
@@ -14641,10 +14641,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/richman-4-android/",
-      "apk_url": "https://openportsgames.com/en/ports/richman-4-android/",
-      "obtainium_url": "",
+      "repo": "lhr0909/richman4-remastered",
+      "repo_url": "https://github.com/lhr0909/richman4-remastered",
+      "apk_url": "https://github.com/lhr0909/richman4-remastered",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.richman.4.android%22%2C%22url%22%3A%22https%3A//github.com/lhr0909/richman4-remastered%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Richman%204%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14694,10 +14694,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/rimworld-android/",
-      "apk_url": "https://openportsgames.com/en/ports/rimworld-android/",
-      "obtainium_url": "",
+      "repo": "udarmolota/rimdroid",
+      "repo_url": "https://github.com/udarmolota/rimdroid",
+      "apk_url": "https://github.com/udarmolota/RimDroid/releases/tag/0.3.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rimworld.android%22%2C%22url%22%3A%22https%3A//github.com/udarmolota/rimdroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22RimWorld%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14735,8 +14735,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-11",
-      "release_date": "2026-04-11"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "road-rash-native",
@@ -14747,10 +14747,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/road-rash-native/",
-      "apk_url": "https://openportsgames.com/en/ports/road-rash-native/",
-      "obtainium_url": "",
+      "repo": "arkits/road-rash",
+      "repo_url": "https://github.com/arkits/road-rash",
+      "apk_url": "https://github.com/arkits/road-rash",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.road.rash.native%22%2C%22url%22%3A%22https%3A//github.com/arkits/road-rash%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Road%20Rash%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14800,10 +14800,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/road-trip-android/",
-      "apk_url": "https://openportsgames.com/en/ports/road-trip-android/",
-      "obtainium_url": "",
+      "repo": "silentsudin/RoadTripAdventure-recomp",
+      "repo_url": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+      "apk_url": "https://github.com/silentsudin/RoadTripAdventure-recomp/releases/tag/v0.2.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.road.trip.android%22%2C%22url%22%3A%22https%3A//github.com/silentsudin/RoadTripAdventure-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Road%20Trip%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14841,8 +14841,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-05",
-      "release_date": "2026-06-05"
+      "updated_at": "2026-10-11",
+      "release_date": "2026-10-11"
     },
     {
       "id": "rott94",
@@ -14853,10 +14853,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/rott94/",
-      "apk_url": "https://openportsgames.com/en/ports/rott94/",
-      "obtainium_url": "",
+      "repo": "h4mu/rott94",
+      "repo_url": "https://github.com/h4mu/rott94",
+      "apk_url": "https://github.com/h4mu/rott94/releases/tag/v0.88-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rott94%22%2C%22url%22%3A%22https%3A//github.com/h4mu/rott94%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Rise%20of%20the%20Triad%3A%20Dark%20War%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14894,8 +14894,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-08-17",
-      "release_date": "2026-08-17"
+      "updated_at": "2026-09-20",
+      "release_date": "2026-09-20"
     },
     {
       "id": "sdlpal",
@@ -14906,10 +14906,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sdlpal/",
-      "apk_url": "https://openportsgames.com/en/ports/sdlpal/",
-      "obtainium_url": "",
+      "repo": "sdlpal/sdlpal",
+      "repo_url": "https://github.com/sdlpal/sdlpal",
+      "apk_url": "https://github.com/sdlpal/sdlpal/releases/tag/v3.0.2025.0616",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sdlpal%22%2C%22url%22%3A%22https%3A//github.com/sdlpal/sdlpal%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Sword%20and%20Fairy%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -14959,10 +14959,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sega-rally-port0r/",
-      "apk_url": "https://openportsgames.com/en/ports/sega-rally-port0r/",
-      "obtainium_url": "",
+      "repo": "jacquesdupontd/port0r",
+      "repo_url": "https://github.com/jacquesdupontd/port0r",
+      "apk_url": "https://github.com/jacquesdupontd/port0r/releases/tag/scud-v0.2.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sega.rally.port0r%22%2C%22url%22%3A%22https%3A//github.com/jacquesdupontd/port0r%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sega%20Rally%20Championship%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15000,8 +15000,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-26",
-      "release_date": "2025-09-26"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "serious-sam-android",
@@ -15012,10 +15012,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/serious-sam-android/",
-      "apk_url": "https://openportsgames.com/en/ports/serious-sam-android/",
-      "obtainium_url": "",
+      "repo": "Skyrimus/Serious-Sam-Android",
+      "repo_url": "https://github.com/Skyrimus/Serious-Sam-Android",
+      "apk_url": "https://github.com/Skyrimus/Serious-Sam-Android/releases/tag/v1.05.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.serious.sam.android%22%2C%22url%22%3A%22https%3A//github.com/Skyrimus/Serious-Sam-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Serious%20Sam%3A%20The%20First%20Encounter%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15065,10 +15065,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/serious-sam-second-encounter-android/",
-      "apk_url": "https://openportsgames.com/en/ports/serious-sam-second-encounter-android/",
-      "obtainium_url": "",
+      "repo": "aarcangeli/Serious-Sam-Android",
+      "repo_url": "https://github.com/aarcangeli/Serious-Sam-Android",
+      "apk_url": "https://github.com/aarcangeli/Serious-Sam-Android/releases/tag/v1.04.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.serious.sam.second.encounter.android%22%2C%22url%22%3A%22https%3A//github.com/aarcangeli/Serious-Sam-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Serious%20Sam%3A%20The%20Second%20Encounter%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15118,10 +15118,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/showdown-ds-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/showdown-ds-dual-screen/",
-      "obtainium_url": "",
+      "repo": "castdrian/showdown-ds",
+      "repo_url": "https://github.com/castdrian/showdown-ds",
+      "apk_url": "https://github.com/castdrian/showdown-ds/releases/tag/v0.1.2-alpha.41",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.showdown.ds.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/castdrian/showdown-ds%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Pok%5Cu00e9mon%20Showdown%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15159,8 +15159,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-08",
-      "release_date": "2026-10-08"
+      "updated_at": "2026-10-25",
+      "release_date": "2026-10-25"
     },
     {
       "id": "silksongandroid-dual-scren",
@@ -15171,10 +15171,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/silksongandroid-dual-scren/",
-      "apk_url": "https://openportsgames.com/en/ports/silksongandroid-dual-scren/",
-      "obtainium_url": "",
+      "repo": "jakobkhansen/SilksongAndroid",
+      "repo_url": "https://github.com/jakobkhansen/SilksongAndroid",
+      "apk_url": "https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.silksongandroid.dual.scren%22%2C%22url%22%3A%22https%3A//github.com/jakobkhansen/SilksongAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Hollow%20Knight%3A%20Silksong%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15212,8 +15212,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-07",
-      "release_date": "2026-09-07"
+      "updated_at": "2026-11-09",
+      "release_date": "2026-11-09"
     },
     {
       "id": "slashem-android",
@@ -15224,10 +15224,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/slashem-android/",
-      "apk_url": "https://openportsgames.com/en/ports/slashem-android/",
-      "obtainium_url": "",
+      "repo": "gurrhack/SlashEM-Android",
+      "repo_url": "https://github.com/gurrhack/SlashEM-Android",
+      "apk_url": "https://github.com/gurrhack/SlashEM-Android/releases/tag/v2.6.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.slashem.android%22%2C%22url%22%3A%22https%3A//github.com/gurrhack/SlashEM-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22SLASH%27EM%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15277,10 +15277,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/slay-the-spire-2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/slay-the-spire-2-android/",
-      "obtainium_url": "",
+      "repo": "ModinMobileSTS/Sts2MobileLauncher",
+      "repo_url": "https://github.com/ModinMobileSTS/Sts2MobileLauncher",
+      "apk_url": "https://github.com/ModinMobileSTS/Sts2MobileLauncher/releases/tag/v0.1.11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.slay.the.spire.2.android%22%2C%22url%22%3A%22https%3A//github.com/ModinMobileSTS/Sts2MobileLauncher%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Slay%20the%20Spire%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15330,10 +15330,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/slaytheamethyst/",
-      "apk_url": "https://openportsgames.com/en/ports/slaytheamethyst/",
-      "obtainium_url": "",
+      "repo": "ModinMobileSTS/SlayTheAmethystModded",
+      "repo_url": "https://github.com/ModinMobileSTS/SlayTheAmethystModded",
+      "apk_url": "https://github.com/ModinMobileSTS/SlayTheAmethystModded/releases/tag/v1.6.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.slaytheamethyst%22%2C%22url%22%3A%22https%3A//github.com/ModinMobileSTS/SlayTheAmethystModded%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Slay%20the%20Spire%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15371,8 +15371,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-06",
-      "release_date": "2026-09-06"
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
     },
     {
       "id": "sma3-recomp-android",
@@ -15383,10 +15383,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sma3-recomp-android/",
-      "apk_url": "https://openportsgames.com/en/ports/sma3-recomp-android/",
-      "obtainium_url": "",
+      "repo": "Edwin2929/sma3-recomp-android.",
+      "repo_url": "https://github.com/Edwin2929/sma3-recomp-android.",
+      "apk_url": "https://github.com/Edwin2929/sma3-recomp-android./releases/tag/Descarga",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sma3.recomp.android%22%2C%22url%22%3A%22https%3A//github.com/Edwin2929/sma3-recomp-android.%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Super%20Mario%20Advance%203%3A%20Yoshi%27s%20Island%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15424,8 +15424,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-04",
-      "release_date": "2026-10-04"
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
     },
     {
       "id": "sonic-1-forever",
@@ -15489,10 +15489,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sonic-3-air/",
-      "apk_url": "https://openportsgames.com/en/ports/sonic-3-air/",
-      "obtainium_url": "",
+      "repo": "Eukaryot/sonic3air",
+      "repo_url": "https://github.com/Eukaryot/sonic3air",
+      "apk_url": "https://github.com/Eukaryot/sonic3air/releases/tag/v26.03.28.0-stable",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.3.air%22%2C%22url%22%3A%22https%3A//github.com/Eukaryot/sonic3air%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20the%20Hedgehog%203%20%26%20Knuckles%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15542,10 +15542,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sonic-adventure-2-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/sonic-adventure-2-recomp/",
-      "obtainium_url": "",
+      "repo": "kittycache9/OpenSA2",
+      "repo_url": "https://github.com/kittycache9/OpenSA2",
+      "apk_url": "https://github.com/kittycache9/OpenSA2/releases/tag/v0.1.0-alpha.6.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.adventure.2.recomp%22%2C%22url%22%3A%22https%3A//github.com/kittycache9/OpenSA2%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20Adventure%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15583,8 +15583,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-12",
-      "release_date": "2026-06-12"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "rsdkv3-decompilation",
@@ -15595,10 +15595,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/rsdkv3-decompilation/",
-      "apk_url": "https://openportsgames.com/en/ports/rsdkv3-decompilation/",
-      "obtainium_url": "",
+      "repo": "RSDKModding/RSDKv3-Decompilation",
+      "repo_url": "https://github.com/RSDKModding/RSDKv3-Decompilation",
+      "apk_url": "https://github.com/RSDKModding/RSDKv3-Decompilation/releases/tag/1.3.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rsdkv3.decompilation%22%2C%22url%22%3A%22https%3A//github.com/RSDKModding/RSDKv3-Decompilation%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20CD%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15648,10 +15648,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sonic-generations-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/sonic-generations-recomp/",
-      "obtainium_url": "",
+      "repo": "Player124413/Sonic-Generations-recomp-android-and-pc-edition",
+      "repo_url": "https://github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition",
+      "apk_url": "https://github.com/player124413/sonic-generations-recomp-android-and-pc-edition",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.generations.recomp%22%2C%22url%22%3A%22https%3A//github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20Generations%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15689,8 +15689,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-06",
-      "release_date": "2026-09-06"
+      "updated_at": "2026-09-14",
+      "release_date": "2026-09-14"
     },
     {
       "id": "sonic-mania-decompilation-android",
@@ -15701,10 +15701,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/sonic-mania-decompilation-android/",
-      "apk_url": "https://openportsgames.com/en/ports/sonic-mania-decompilation-android/",
-      "obtainium_url": "",
+      "repo": "RSDKModding/RSDKv5-Decompilation",
+      "repo_url": "https://github.com/RSDKModding/RSDKv5-Decompilation",
+      "apk_url": "https://github.com/rsdkmodding/rsdkv5-decompilation",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.mania.decompilation.android%22%2C%22url%22%3A%22https%3A//github.com/RSDKModding/RSDKv5-Decompilation%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20Mania%20Plus%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15754,10 +15754,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/srb2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/srb2-android/",
-      "obtainium_url": "",
+      "repo": "bitten2up/SRB2-Android",
+      "repo_url": "https://github.com/bitten2up/SRB2-Android",
+      "apk_url": "https://github.com/bitten2up/SRB2-Android/releases/tag/bitten_master_2.2.15p1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.srb2.android%22%2C%22url%22%3A%22https%3A//github.com/bitten2up/SRB2-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Sonic%20Robo%20Blast%202%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15807,10 +15807,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/space-rangers-hd-android/",
-      "apk_url": "https://openportsgames.com/en/ports/space-rangers-hd-android/",
-      "obtainium_url": "",
+      "repo": "pakompom/SpaceRangersHD_FPC",
+      "repo_url": "https://github.com/pakompom/SpaceRangersHD_FPC",
+      "apk_url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/tag/build-20261015-163828-1d1835a1e6b3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.space.rangers.hd.android%22%2C%22url%22%3A%22https%3A//github.com/pakompom/SpaceRangersHD_FPC%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Space%20Rangers%20HD%3A%20A%20War%20Apart%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15848,8 +15848,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-01",
-      "release_date": "2025-09-01"
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
     },
     {
       "id": "space-station-14-mobile",
@@ -15860,10 +15860,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/space-station-14-mobile/",
-      "apk_url": "https://openportsgames.com/en/ports/space-station-14-mobile/",
-      "obtainium_url": "",
+      "repo": "SolomonNumb1/space-station-14-mobile",
+      "repo_url": "https://github.com/SolomonNumb1/space-station-14-mobile",
+      "apk_url": "https://github.com/SolomonNumb1/space-station-14-mobile/releases/tag/v1.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.space.station.14.mobile%22%2C%22url%22%3A%22https%3A//github.com/SolomonNumb1/space-station-14-mobile%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Space%20Station%2014%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15913,10 +15913,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/spelunky-classic-hd-android/",
-      "apk_url": "https://openportsgames.com/en/ports/spelunky-classic-hd-android/",
-      "obtainium_url": "",
+      "repo": "yancharkin/SpelunkyClassicHD",
+      "repo_url": "https://github.com/yancharkin/SpelunkyClassicHD",
+      "apk_url": "https://github.com/yancharkin/SpelunkyClassicHD/releases/tag/1.2.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.spelunky.classic.hd.android%22%2C%22url%22%3A%22https%3A//github.com/yancharkin/SpelunkyClassicHD%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Spelunky%20Classic%20HD%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -15966,10 +15966,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/spout-android/",
-      "apk_url": "https://openportsgames.com/en/ports/spout-android/",
-      "obtainium_url": "",
+      "repo": "EXL/Spout",
+      "repo_url": "https://github.com/EXL/Spout",
+      "apk_url": "https://github.com/EXL/Spout/releases/tag/v1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.spout.android%22%2C%22url%22%3A%22https%3A//github.com/EXL/Spout%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Spout%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16019,10 +16019,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/starfox-enhanced/",
-      "apk_url": "https://openportsgames.com/en/ports/starfox-enhanced/",
-      "obtainium_url": "",
+      "repo": "kandowontu2/starfox-enhanced",
+      "repo_url": "https://github.com/kandowontu2/starfox-enhanced",
+      "apk_url": "https://github.com/kandowontu2/starfox-enhanced/releases/tag/v0.0.8.8.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.starfox.enhanced%22%2C%22url%22%3A%22https%3A//github.com/kandowontu2/starfox-enhanced%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Fox%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16060,8 +16060,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-06-15",
-      "release_date": "2026-06-15"
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
     },
     {
       "id": "voyager-elite-force-android",
@@ -16072,10 +16072,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/voyager-elite-force-android/",
-      "apk_url": "https://openportsgames.com/en/ports/voyager-elite-force-android/",
-      "obtainium_url": "",
+      "repo": "imjustadudegamer/VoyagerSP-Android",
+      "repo_url": "https://github.com/imjustadudegamer/VoyagerSP-Android",
+      "apk_url": "https://github.com/imjustadudegamer/VoyagerSP-Android/releases/tag/v1.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.voyager.elite.force.android%22%2C%22url%22%3A%22https%3A//github.com/imjustadudegamer/VoyagerSP-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Trek%3A%20Voyager%20-%20Elite%20Force%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16113,8 +16113,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-24",
-      "release_date": "2026-02-24"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "star-wars-racer-android",
@@ -16125,10 +16125,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/star-wars-racer-android/",
-      "apk_url": "https://openportsgames.com/en/ports/star-wars-racer-android/",
-      "obtainium_url": "",
+      "repo": "dguillot-gh/star-wars-racer-recomp",
+      "repo_url": "https://github.com/dguillot-gh/star-wars-racer-recomp",
+      "apk_url": "https://github.com/dguillot-gh/star-wars-racer-recomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.star.wars.racer.android%22%2C%22url%22%3A%22https%3A//github.com/dguillot-gh/star-wars-racer-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Wars%20Episode%20I%3A%20Racer%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16178,10 +16178,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/rogue-squadron-64-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/rogue-squadron-64-recomp/",
-      "obtainium_url": "",
+      "repo": "MikeSemicolonD/RogueSquadron64Recomp",
+      "repo_url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp",
+      "apk_url": "https://github.com/mikesemicolond/roguesquadron64recomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rogue.squadron.64.recomp%22%2C%22url%22%3A%22https%3A//github.com/MikeSemicolonD/RogueSquadron64Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Wars%3A%20Rogue%20Squadron%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16231,10 +16231,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/warcraft-orcs-and-humans-android/",
-      "apk_url": "https://openportsgames.com/en/ports/warcraft-orcs-and-humans-android/",
-      "obtainium_url": "",
+      "repo": "drodin/Stratagus",
+      "repo_url": "https://github.com/drodin/Stratagus",
+      "apk_url": "https://github.com/drodin/Stratagus/releases/tag/v3.3.2-dev1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.warcraft.orcs.and.humans.android%22%2C%22url%22%3A%22https%3A//github.com/drodin/Stratagus%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Warcraft%3A%20Orcs%20%26%20Humans%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16284,10 +16284,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/super-mario-bros-remastered-android/",
-      "apk_url": "https://openportsgames.com/en/ports/super-mario-bros-remastered-android/",
-      "obtainium_url": "",
+      "repo": "mircey/super-mario-bros.-remastered-android",
+      "repo_url": "https://github.com/mircey/super-mario-bros.-remastered-android",
+      "apk_url": "https://github.com/mircowuffwuff/super-mario-bros.-remastered-android/releases/tag/9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.bros.remastered.android%22%2C%22url%22%3A%22https%3A//github.com/mircey/super-mario-bros.-remastered-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Super%20Mario%20Bros.%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16325,8 +16325,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-05",
-      "release_date": "2025-09-05"
+      "updated_at": "2026-07-23",
+      "release_date": "2026-07-23"
     },
     {
       "id": "super-mario-bros-wonder-recomp",
@@ -16337,10 +16337,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/super-mario-bros-wonder-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/super-mario-bros-wonder-recomp/",
-      "obtainium_url": "",
+      "repo": "BluetufieBugado/SuperMarioWonderRecomp",
+      "repo_url": "https://github.com/BluetufieBugado/SuperMarioWonderRecomp",
+      "apk_url": "https://github.com/bluetufiebugado/supermariowonderrecomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.bros.wonder.recomp%22%2C%22url%22%3A%22https%3A//github.com/BluetufieBugado/SuperMarioWonderRecomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Super%20Mario%20Bros.%20Wonder%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16390,10 +16390,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/super-mario-land-2-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/super-mario-land-2-recomp/",
-      "obtainium_url": "",
+      "repo": "mstan/SuperMarioLand2Recomp",
+      "repo_url": "https://github.com/mstan/SuperMarioLand2Recomp",
+      "apk_url": "https://github.com/mstan/SuperMarioLand2Recomp/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.land.2.recomp%22%2C%22url%22%3A%22https%3A//github.com/mstan/SuperMarioLand2Recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Super%20Mario%20Land%202%3A%206%20Golden%20Coins%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16431,8 +16431,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-05",
-      "release_date": "2026-09-05"
+      "updated_at": "2026-10-19",
+      "release_date": "2026-10-19"
     },
     {
       "id": "strikers-android",
@@ -16443,10 +16443,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/strikers-android/",
-      "apk_url": "https://openportsgames.com/en/ports/strikers-android/",
-      "obtainium_url": "",
+      "repo": "LanceSweatpants/Strikers-Quest-MR",
+      "repo_url": "https://github.com/LanceSweatpants/Strikers-Quest-MR",
+      "apk_url": "https://github.com/LanceSweatpants/Strikers-Quest-MR/releases/tag/v0.1.17-alpha1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.strikers.android%22%2C%22url%22%3A%22https%3A//github.com/LanceSweatpants/Strikers-Quest-MR%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Super%20Mario%20Strikers%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16484,8 +16484,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-04",
-      "release_date": "2026-09-04"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "castlevania-sotn-recomp-sergiomanzur",
@@ -16496,10 +16496,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/castlevania-sotn-recomp-sergiomanzur/",
-      "apk_url": "https://openportsgames.com/en/ports/castlevania-sotn-recomp-sergiomanzur/",
-      "obtainium_url": "",
+      "repo": "birabittoh/NocturneRecomp",
+      "repo_url": "https://github.com/birabittoh/NocturneRecomp",
+      "apk_url": "https://github.com/birabittoh/NocturneRecomp/releases/tag/v1.5.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.castlevania.sotn.recomp.sergiomanzur%22%2C%22url%22%3A%22https%3A//github.com/birabittoh/NocturneRecomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Castlevania%3A%20Symphony%20of%20the%20Night%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16537,8 +16537,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-25",
-      "release_date": "2026-09-25"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "system-shock-android",
@@ -16549,10 +16549,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/system-shock-android/",
-      "apk_url": "https://openportsgames.com/en/ports/system-shock-android/",
-      "obtainium_url": "",
+      "repo": "raposomiguel50/system-shock-android",
+      "repo_url": "https://github.com/raposomiguel50/system-shock-android",
+      "apk_url": "https://github.com/raposomiguel50/system-shock-android/releases/tag/v1.0.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.system.shock.android%22%2C%22url%22%3A%22https%3A//github.com/raposomiguel50/system-shock-android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22System%20Shock%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16602,10 +16602,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/tekken-3-expanded/",
-      "apk_url": "https://openportsgames.com/en/ports/tekken-3-expanded/",
-      "obtainium_url": "",
+      "repo": "omarma/tekken3-expanded",
+      "repo_url": "https://github.com/omarma/tekken3-expanded",
+      "apk_url": "https://github.com/omarma/tekken3-expanded",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tekken.3.expanded%22%2C%22url%22%3A%22https%3A//github.com/omarma/tekken3-expanded%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tekken%203%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16643,8 +16643,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-03",
-      "release_date": "2026-09-03"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "tekken-6-android",
@@ -16655,10 +16655,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/tekken-6-android/",
-      "apk_url": "https://openportsgames.com/en/ports/tekken-6-android/",
-      "obtainium_url": "",
+      "repo": "zxyandreay/azazel6",
+      "repo_url": "https://github.com/zxyandreay/azazel6",
+      "apk_url": "https://github.com/zxyandreay/azazel6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tekken.6.android%22%2C%22url%22%3A%22https%3A//github.com/zxyandreay/azazel6%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tekken%206%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16708,10 +16708,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/tf15-client/",
-      "apk_url": "https://openportsgames.com/en/ports/tf15-client/",
-      "obtainium_url": "",
+      "repo": "Velaron/tf15-client",
+      "repo_url": "https://github.com/Velaron/tf15-client",
+      "apk_url": "https://github.com/FWGS/tf15-client/releases/tag/continuous",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tf15.client%22%2C%22url%22%3A%22https%3A//github.com/Velaron/tf15-client%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Team%20Fortress%20Classic%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16749,8 +16749,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-15",
-      "release_date": "2026-10-15"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "isaac-rebirth-android",
@@ -16761,10 +16761,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/isaac-rebirth-android/",
-      "apk_url": "https://openportsgames.com/en/ports/isaac-rebirth-android/",
-      "obtainium_url": "",
+      "repo": "caos-obliquo/tboi-recomp",
+      "repo_url": "https://github.com/caos-obliquo/tboi-recomp",
+      "apk_url": "https://github.com/caos-obliquo/tboi-recomp",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.isaac.rebirth.android%22%2C%22url%22%3A%22https%3A//github.com/caos-obliquo/tboi-recomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Binding%20of%20Isaac%3A%20Rebirth%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16814,10 +16814,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/the-force-engine-vr/",
-      "apk_url": "https://openportsgames.com/en/ports/the-force-engine-vr/",
-      "obtainium_url": "",
+      "repo": "SoVRHere/TheForceEngineVR",
+      "repo_url": "https://github.com/SoVRHere/TheForceEngineVR",
+      "apk_url": "https://github.com/SoVRHere/TheForceEngineVR/releases/tag/v0.9.57-quest",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.force.engine.vr%22%2C%22url%22%3A%22https%3A//github.com/SoVRHere/TheForceEngineVR%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Wars%3A%20Dark%20Forces%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16855,8 +16855,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-26",
-      "release_date": "2026-01-26"
+      "updated_at": "2026-10-11",
+      "release_date": "2026-10-11"
     },
     {
       "id": "botw-android",
@@ -16867,10 +16867,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/botw-android/",
-      "apk_url": "https://openportsgames.com/en/ports/botw-android/",
-      "obtainium_url": "",
+      "repo": "mamcjr/BOTWRecompAndroid",
+      "repo_url": "https://github.com/mamcjr/BOTWRecompAndroid",
+      "apk_url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.3.1-beta",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.botw.android%22%2C%22url%22%3A%22https%3A//github.com/mamcjr/BOTWRecompAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Breath%20of%20the%20Wild%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16908,8 +16908,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-23",
-      "release_date": "2025-11-23"
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
     },
     {
       "id": "the-simpsons-hit-and-run-android",
@@ -16920,10 +16920,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/the-simpsons-hit-and-run-android/",
-      "apk_url": "https://openportsgames.com/en/ports/the-simpsons-hit-and-run-android/",
-      "obtainium_url": "",
+      "repo": "Carlox33/The-Simpsons-Hit-and-Run-Android",
+      "repo_url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android",
+      "apk_url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/tag/v0.93",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.simpsons.hit.and.run.android%22%2C%22url%22%3A%22https%3A//github.com/Carlox33/The-Simpsons-Hit-and-Run-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22The%20Simpsons%3A%20Hit%20%26%20Run%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -16961,8 +16961,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-03",
-      "release_date": "2025-11-03"
+      "updated_at": "2026-07-24",
+      "release_date": "2026-07-24"
     },
     {
       "id": "therapy-with-dr-albert-krueger-android",
@@ -16973,10 +16973,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/therapy-with-dr-albert-krueger-android/",
-      "apk_url": "https://openportsgames.com/en/ports/therapy-with-dr-albert-krueger-android/",
-      "obtainium_url": "",
+      "repo": "Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort",
+      "repo_url": "https://github.com/Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort",
+      "apk_url": "https://github.com/Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort/releases/tag/1.0.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.therapy.with.dr.albert.krueger.android%22%2C%22url%22%3A%22https%3A//github.com/Unkzittys/TherapyWithDrAlbertKrueger_AndroidPort%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Therapy%20With%20Dr.%20Albert%20Krueger%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17026,10 +17026,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/titanic-godot-30th-anniversary-edition/",
-      "apk_url": "https://openportsgames.com/en/ports/titanic-godot-30th-anniversary-edition/",
-      "obtainium_url": "",
+      "repo": "itskenny0/titanic-godot",
+      "repo_url": "https://github.com/itskenny0/titanic-godot",
+      "apk_url": "https://github.com/itskenny0/titanic-godot/releases/tag/v0.6.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.titanic.godot.30th.anniversary.edition%22%2C%22url%22%3A%22https%3A//github.com/itskenny0/titanic-godot%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Titanic%3A%20Adventure%20Out%20of%20Time%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17067,8 +17067,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-13",
-      "release_date": "2026-01-13"
+      "updated_at": "2026-10-09",
+      "release_date": "2026-10-09"
     },
     {
       "id": "tomba-recomp-ds-dual-screen",
@@ -17079,10 +17079,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/tomba-recomp-ds-dual-screen/",
-      "apk_url": "https://openportsgames.com/en/ports/tomba-recomp-ds-dual-screen/",
-      "obtainium_url": "",
+      "repo": "igawa6/Tomba2RecompDS",
+      "repo_url": "https://github.com/igawa6/Tomba2RecompDS",
+      "apk_url": "https://github.com/igawa6/Tomba2RecompDS/releases/tag/v0.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tomba.recomp.ds.dual.screen%22%2C%22url%22%3A%22https%3A//github.com/igawa6/Tomba2RecompDS%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tomba%21%202%3A%20The%20Evil%20Swine%20Return%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17132,10 +17132,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/touhou-6-android/",
-      "apk_url": "https://openportsgames.com/en/ports/touhou-6-android/",
-      "obtainium_url": "",
+      "repo": "cardanawandra/th06",
+      "repo_url": "https://github.com/cardanawandra/th06",
+      "apk_url": "https://github.com/cardanawandra/th06/releases/tag/android-b6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.touhou.6.android%22%2C%22url%22%3A%22https%3A//github.com/cardanawandra/th06%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Touhou%206%3A%20The%20Embodiment%20of%20Scarlet%20Devil%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17173,8 +17173,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-09-10",
-      "release_date": "2026-09-10"
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
     },
     {
       "id": "tyrian-2000-android",
@@ -17185,10 +17185,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/tyrian-2000-android/",
-      "apk_url": "https://openportsgames.com/en/ports/tyrian-2000-android/",
-      "obtainium_url": "",
+      "repo": "andyvand/opentyrian2000",
+      "repo_url": "https://github.com/andyvand/opentyrian2000",
+      "apk_url": "https://github.com/andyvand/opentyrian2000/releases/tag/3.0.0-SDL3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tyrian.2000.android%22%2C%22url%22%3A%22https%3A//github.com/andyvand/opentyrian2000%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Tyrian%202000%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17226,8 +17226,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-02-21",
-      "release_date": "2026-02-21"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "ufo50-android",
@@ -17238,10 +17238,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ufo50-android/",
-      "apk_url": "https://openportsgames.com/en/ports/ufo50-android/",
-      "obtainium_url": "",
+      "repo": "Skyline969/UFO50AndroidUnofficial",
+      "repo_url": "https://github.com/Skyline969/UFO50AndroidUnofficial",
+      "apk_url": "https://github.com/skyline969/ufo50androidunofficial",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ufo50.android%22%2C%22url%22%3A%22https%3A//github.com/Skyline969/UFO50AndroidUnofficial%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22UFO%2050%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17291,10 +17291,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/ultima-5-android/",
-      "apk_url": "https://openportsgames.com/en/ports/ultima-5-android/",
-      "obtainium_url": "",
+      "repo": "synthwave-pixel/ultima5",
+      "repo_url": "https://github.com/synthwave-pixel/ultima5",
+      "apk_url": "https://github.com/synthwave-pixel/ultima5/releases/tag/v1.1.194",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ultima.5.android%22%2C%22url%22%3A%22https%3A//github.com/synthwave-pixel/ultima5%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Ultima%20V%3A%20Warriors%20of%20Destiny%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17332,8 +17332,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-23",
-      "release_date": "2026-10-23"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "unciv",
@@ -17344,10 +17344,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/unciv/",
-      "apk_url": "https://openportsgames.com/en/ports/unciv/",
-      "obtainium_url": "",
+      "repo": "yairm210/Unciv",
+      "repo_url": "https://github.com/yairm210/Unciv",
+      "apk_url": "https://github.com/yairm210/Unciv/releases/tag/4.22.17",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.unciv%22%2C%22url%22%3A%22https%3A//github.com/yairm210/Unciv%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Civilization%20V%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17385,8 +17385,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-04-24",
-      "release_date": "2026-04-24"
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
     },
     {
       "id": "unnethack-android",
@@ -17397,10 +17397,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/unnethack-android/",
-      "apk_url": "https://openportsgames.com/en/ports/unnethack-android/",
-      "obtainium_url": "",
+      "repo": "gurrhack/UnNetHack-Android",
+      "repo_url": "https://github.com/gurrhack/UnNetHack-Android",
+      "apk_url": "https://github.com/gurrhack/UnNetHack-Android/releases/tag/v5.1.0-6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.unnethack.android%22%2C%22url%22%3A%22https%3A//github.com/gurrhack/UnNetHack-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22UnNetHack%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17450,10 +17450,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/unreal-android/",
-      "apk_url": "https://openportsgames.com/en/ports/unreal-android/",
-      "obtainium_url": "",
+      "repo": "Andiweli/Unreal-Android",
+      "repo_url": "https://github.com/Andiweli/Unreal-Android",
+      "apk_url": "https://github.com/Andiweli/Unreal-Android/releases/tag/v2.3.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.unreal.android%22%2C%22url%22%3A%22https%3A//github.com/Andiweli/Unreal-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Unreal%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17491,8 +17491,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-10",
-      "release_date": "2026-10-10"
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
     },
     {
       "id": "unreal-tournament-android",
@@ -17503,10 +17503,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/unreal-tournament-android/",
-      "apk_url": "https://openportsgames.com/en/ports/unreal-tournament-android/",
-      "obtainium_url": "",
+      "repo": "Andiweli/UT99-Android",
+      "repo_url": "https://github.com/Andiweli/UT99-Android",
+      "apk_url": "https://github.com/Andiweli/UT99-Android/releases/tag/v2.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.unreal.tournament.android%22%2C%22url%22%3A%22https%3A//github.com/Andiweli/UT99-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Unreal%20Tournament%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17556,10 +17556,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/uqm-megamod/",
-      "apk_url": "https://openportsgames.com/en/ports/uqm-megamod/",
-      "obtainium_url": "",
+      "repo": "JHGuitarFreak/UQM-MegaMod-Archived",
+      "repo_url": "https://github.com/JHGuitarFreak/UQM-MegaMod-Archived",
+      "apk_url": "https://github.com/JHGuitarFreak/UQM-MegaMod-Archived/releases/tag/0.8.0.84",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.uqm.megamod%22%2C%22url%22%3A%22https%3A//github.com/JHGuitarFreak/UQM-MegaMod-Archived%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Star%20Control%20II%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17609,10 +17609,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/valdroid/",
-      "apk_url": "https://openportsgames.com/en/ports/valdroid/",
-      "obtainium_url": "",
+      "repo": "udarmolota/ValDroid",
+      "repo_url": "https://github.com/udarmolota/ValDroid",
+      "apk_url": "https://github.com/udarmolota/ValDroid/releases/tag/0.1.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.valdroid%22%2C%22url%22%3A%22https%3A//github.com/udarmolota/ValDroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Valheim%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17650,8 +17650,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-26",
-      "release_date": "2025-09-26"
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
     },
     {
       "id": "warcraft-2-android",
@@ -17662,10 +17662,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/warcraft-2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/warcraft-2-android/",
-      "obtainium_url": "",
+      "repo": "blairisme/warcraft",
+      "repo_url": "https://github.com/blairisme/warcraft",
+      "apk_url": "https://github.com/blairisme/warcraft/releases/tag/v0.2.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.warcraft.2.android%22%2C%22url%22%3A%22https%3A//github.com/blairisme/warcraft%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Warcraft%20II%3A%20Tides%20of%20Darkness%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17715,10 +17715,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/wario-land-3-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/wario-land-3-recomp/",
-      "obtainium_url": "",
+      "repo": "GABRIELNNK/Bigodao",
+      "repo_url": "https://github.com/GABRIELNNK/Bigodao",
+      "apk_url": "https://github.com/GABRIELNNK/Bigodao/releases/tag/1.7.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wario.land.3.recomp%22%2C%22url%22%3A%22https%3A//github.com/GABRIELNNK/Bigodao%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Wario%20Land%203%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17768,10 +17768,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/warioware-twisted-recomp/",
-      "apk_url": "https://openportsgames.com/en/ports/warioware-twisted-recomp/",
-      "obtainium_url": "",
+      "repo": "mstan/WarioWareTwistedRecomp",
+      "repo_url": "https://github.com/mstan/WarioWareTwistedRecomp",
+      "apk_url": "https://github.com/mstan/WarioWareTwistedRecomp/releases/tag/android-v0.0.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.warioware.twisted.recomp%22%2C%22url%22%3A%22https%3A//github.com/mstan/WarioWareTwistedRecomp%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22WarioWare%3A%20Twisted%21%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17809,8 +17809,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-01-18",
-      "release_date": "2026-01-18"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "wave-racer-64-recomp-for-android",
@@ -17821,10 +17821,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/wave-racer-64-recomp-for-android/",
-      "apk_url": "https://openportsgames.com/en/ports/wave-racer-64-recomp-for-android/",
-      "obtainium_url": "",
+      "repo": "HLLArtyParty/WaveRace64RecompForAndroid",
+      "repo_url": "https://github.com/HLLArtyParty/WaveRace64RecompForAndroid",
+      "apk_url": "https://github.com/HLLArtyParty/WaveRace64RecompForAndroid/releases/tag/v0.1.0-alpha.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wave.racer.64.recomp.for.android%22%2C%22url%22%3A%22https%3A//github.com/HLLArtyParty/WaveRace64RecompForAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Wave%20Race%2064%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17862,8 +17862,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-16",
-      "release_date": "2026-03-16"
+      "updated_at": "2026-09-20",
+      "release_date": "2026-09-20"
     },
     {
       "id": "white-album-2-android",
@@ -17874,10 +17874,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/white-album-2-android/",
-      "apk_url": "https://openportsgames.com/en/ports/white-album-2-android/",
-      "obtainium_url": "",
+      "repo": "dorakyuraduang/whitealbum2-Android",
+      "repo_url": "https://github.com/dorakyuraduang/whitealbum2-Android",
+      "apk_url": "https://github.com/dorakyuraduang/whitealbum2-Android/releases/tag/r0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.white.album.2.android%22%2C%22url%22%3A%22https%3A//github.com/dorakyuraduang/whitealbum2-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22WHITE%20ALBUM2%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17915,8 +17915,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-09-03",
-      "release_date": "2025-09-03"
+      "updated_at": "2026-08-31",
+      "release_date": "2026-08-31"
     },
     {
       "id": "wolfenstein-rpg-classic-core-engines",
@@ -17927,10 +17927,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/wolfenstein-rpg-classic-core-engines/",
-      "apk_url": "https://openportsgames.com/en/ports/wolfenstein-rpg-classic-core-engines/",
-      "obtainium_url": "",
+      "repo": "sandstranger/com.mobilerpgpack.phone",
+      "repo_url": "https://github.com/sandstranger/com.mobilerpgpack.phone",
+      "apk_url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/3.5.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wolfenstein.rpg.classic.core.engines%22%2C%22url%22%3A%22https%3A//github.com/sandstranger/com.mobilerpgpack.phone%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Wolfenstein%20RPG%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -17968,8 +17968,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-06",
-      "release_date": "2026-03-06"
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
     },
     {
       "id": "woodyre",
@@ -17980,10 +17980,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/woodyre/",
-      "apk_url": "https://openportsgames.com/en/ports/woodyre/",
-      "obtainium_url": "",
+      "repo": "jjmhalew/WoodyRE",
+      "repo_url": "https://github.com/jjmhalew/WoodyRE",
+      "apk_url": "https://github.com/jjmhalew/WoodyRE/releases/tag/v1.0.12",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.woodyre%22%2C%22url%22%3A%22https%3A//github.com/jjmhalew/WoodyRE%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Woody%20Woodpecker%3A%20Escape%20from%20Buzz%20Buzzard%20Park%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18021,8 +18021,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-10-08",
-      "release_date": "2026-10-08"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "xash3d-fwgs",
@@ -18033,10 +18033,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/xash3d-fwgs/",
-      "apk_url": "https://openportsgames.com/en/ports/xash3d-fwgs/",
-      "obtainium_url": "",
+      "repo": "fwgs/xash3d-fwgs",
+      "repo_url": "https://github.com/fwgs/xash3d-fwgs",
+      "apk_url": "https://github.com/FWGS/xash3d-fwgs/releases/tag/continuous",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.xash3d.fwgs%22%2C%22url%22%3A%22https%3A//github.com/fwgs/xash3d-fwgs%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Half-Life%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18074,8 +18074,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-03-12",
-      "release_date": "2026-03-12"
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
     },
     {
       "id": "yakumo",
@@ -18139,10 +18139,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/zelda-ii-2p-splitscreen-android/",
-      "apk_url": "https://openportsgames.com/en/ports/zelda-ii-2p-splitscreen-android/",
-      "obtainium_url": "",
+      "repo": "troyedwardsjr/z2rs",
+      "repo_url": "https://github.com/troyedwardsjr/z2rs",
+      "apk_url": "https://github.com/troyedwardsjr/z2rs/releases/tag/v0.6.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.zelda.ii.2p.splitscreen.android%22%2C%22url%22%3A%22https%3A//github.com/troyedwardsjr/z2rs%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Zelda%20II%3A%20The%20Adventure%20of%20Link%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18180,8 +18180,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2025-11-22",
-      "release_date": "2025-11-22"
+      "updated_at": "2026-10-22",
+      "release_date": "2026-10-22"
     },
     {
       "id": "gloom-android",
@@ -18192,10 +18192,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/gloom-android/",
-      "apk_url": "https://openportsgames.com/en/ports/gloom-android/",
-      "obtainium_url": "",
+      "repo": "Andiweli/ZGloom-Android",
+      "repo_url": "https://github.com/Andiweli/ZGloom-Android",
+      "apk_url": "https://github.com/Andiweli/ZGloom-Android/releases/tag/v09.2026",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gloom.android%22%2C%22url%22%3A%22https%3A//github.com/Andiweli/ZGloom-Android%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Gloom%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18233,8 +18233,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: High Efficiency Shader & Memory Footprint",
         "ميزة محسنة: Open Source & Legal BYOR Asset Loader"
       ],
-      "updated_at": "2026-07-03",
-      "release_date": "2026-07-03"
+      "updated_at": "2026-08-28",
+      "release_date": "2026-08-28"
     },
     {
       "id": "zuma-deluxe-android",
@@ -18245,10 +18245,10 @@ window.RECOMP_CATALOG = {
       "version": "Latest Rolling",
       "status": "Verified Playable",
       "author": "Community / OpenPorts",
-      "repo": "",
-      "repo_url": "https://openportsgames.com/en/ports/zuma-deluxe-android/",
-      "apk_url": "https://openportsgames.com/en/ports/zuma-deluxe-android/",
-      "obtainium_url": "",
+      "repo": "astola-studio/ZumaDeluxeAndroid",
+      "repo_url": "https://github.com/astola-studio/ZumaDeluxeAndroid",
+      "apk_url": "https://github.com/astola-studio/ZumaDeluxeAndroid/releases/tag/english-v3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.zuma.deluxe.android%22%2C%22url%22%3A%22https%3A//github.com/astola-studio/ZumaDeluxeAndroid%22%2C%22author%22%3A%22Community%20/%20OpenPorts%22%2C%22name%22%3A%22Zuma%20Deluxe%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18601,13 +18601,13 @@ window.RECOMP_CATALOG = {
       "game": "WWE 2K14",
       "origin": "x360",
       "type": "Static Recomp",
-      "version": "v1.0.0",
+      "version": "v0.2.19",
       "status": "Verified Playable",
       "author": "Yuke's / Community Port",
-      "repo": "recomp/wwe2k14",
-      "repo_url": "https://apkvision.org/games/wwe-2k14-134912/",
-      "apk_url": "https://apkvision.org/games/wwe-2k14-134912/",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wwe2k14%22%2C%22url%22%3A%22https%3A%2F%2Fapkvision.org%2Fgames%2Fwwe-2k14-134912%2F%22%2C%22author%22%3A%22Yukes%22%2C%22name%22%3A%22WWE%202K14%22%7D",
+      "repo": "Jarrodfeng/wwe2k14-recomp",
+      "repo_url": "https://github.com/Jarrodfeng/wwe2k14-recomp",
+      "apk_url": "https://github.com/Jarrodfeng/wwe2k14-recomp/releases/tag/android-v0.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wwe.2k14.port%22%2C%22url%22%3A%22https%3A//github.com/Jarrodfeng/wwe2k14-recomp%22%2C%22author%22%3A%22Yuke%27s%20/%20Community%20Port%22%2C%22name%22%3A%22WWE%202K14%22%7D",
       "min_android": "Android 9.0+",
       "architectures": [
         "arm64-v8a"
@@ -18643,8 +18643,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: Full Universe Mode & Custom Creations",
         "ميزة محسنة: Native Physical Gamepad Mapping"
       ],
-      "updated_at": "2026-02-07",
-      "release_date": "2026-02-07"
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
     },
     {
       "id": "madness-project-nexus-port",
@@ -18706,10 +18706,10 @@ window.RECOMP_CATALOG = {
       "version": "v3369",
       "status": "Verified Playable",
       "author": "Epic Games / OldUnreal",
-      "repo": "OldUnreal/UT2004-Android",
-      "repo_url": "https://apkvision.org/games/unreal-tournament-2004-128795/",
-      "apk_url": "https://apkvision.org/games/unreal-tournament-2004-128795/",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22org.oldunreal.ut2004%22%2C%22url%22%3A%22https%3A%2F%2Fapkvision.org%2Fgames%2Funreal-tournament-2004-128795%2F%22%2C%22author%22%3A%22OldUnreal%22%2C%22name%22%3A%22UT2004%22%7D",
+      "repo": "10-p/engine-ut2004",
+      "repo_url": "https://github.com/10-p/engine-ut2004",
+      "apk_url": "https://github.com/10-p/engine-ut2004/releases/tag/v1.3.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.unreal.tournament.2004.port%22%2C%22url%22%3A%22https%3A//github.com/10-p/engine-ut2004%22%2C%22author%22%3A%22Epic%20Games%20/%20OldUnreal%22%2C%22name%22%3A%22Unreal%20Tournament%202004%22%7D",
       "min_android": "Android 8.0+",
       "architectures": [
         "arm64-v8a"
@@ -18745,8 +18745,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: Cross-Platform Multiplayer & LAN Support",
         "ميزة محسنة: Gyroscope Aiming & Gamepad Controls"
       ],
-      "updated_at": "2026-05-23",
-      "release_date": "2026-05-23"
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     },
     {
       "id": "midnight-club-3-dub-edition-remix",
@@ -18757,10 +18757,10 @@ window.RECOMP_CATALOG = {
       "version": "v1.1.0",
       "status": "Verified Playable",
       "author": "Rockstar Games / Community Port",
-      "repo": "recomp/mc3remix",
-      "repo_url": "https://apkvision.org/games/midnight-club-3-dub-edition-remix-134905/",
-      "apk_url": "https://apkvision.org/games/midnight-club-3-dub-edition-remix-134905/",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.rockstargames.mc3remix%22%2C%22url%22%3A%22https%3A%2F%2Fapkvision.org%2Fgames%2Fmidnight-club-3-dub-edition-remix-134905%2F%22%2C%22author%22%3A%22Rockstar%22%2C%22name%22%3A%22Midnight%20Club%203%20Remix%22%7D",
+      "repo": "Masterllgod/midnight-club-3-dub-edition-remix-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/midnight-club-3-dub-edition-remix-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/midnight-club-3-dub-edition-remix-port-nativo/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.midnight.club.3.dub.edition.remix%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/midnight-club-3-dub-edition-remix-port-nativo%22%2C%22author%22%3A%22Rockstar%20Games%20/%20Community%20Port%22%2C%22name%22%3A%22Midnight%20Club%203%3A%20DUB%20Edition%20Remix%22%7D",
       "min_android": "Android 9.0+",
       "architectures": [
         "arm64-v8a"
@@ -18796,8 +18796,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: Special Driving Moves: Agro, Roar & Zone",
         "ميزة محسنة: Over 124 Licensed Cars, Choppers & Sportbikes"
       ],
-      "updated_at": "2026-07-23",
-      "release_date": "2026-07-23"
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
     },
     {
       "id": "mortal-kombat-armageddon-port",
@@ -18808,10 +18808,10 @@ window.RECOMP_CATALOG = {
       "version": "v1.0.2",
       "status": "Verified Playable",
       "author": "Midway / Community Port",
-      "repo": "recomp/mkarmageddon",
-      "repo_url": "https://apkvision.org/games/mortal-kombat-armageddon-134898/",
-      "apk_url": "https://apkvision.org/games/mortal-kombat-armageddon-134898/",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mkarmageddon%22%2C%22url%22%3A%22https%3A%2F%2Fapkvision.org%2Fgames%2Fmortal-kombat-armageddon-134898%2F%22%2C%22author%22%3A%22Midway%22%2C%22name%22%3A%22MK%20Armageddon%22%7D",
+      "repo": "Masterllgod/mortal-kombat-armageddon-port-nativo",
+      "repo_url": "https://github.com/Masterllgod/mortal-kombat-armageddon-port-nativo",
+      "apk_url": "https://github.com/Masterllgod/mortal-kombat-armageddon-port-nativo/releases/tag/v0.2.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mortal.kombat.armageddon.port%22%2C%22url%22%3A%22https%3A//github.com/Masterllgod/mortal-kombat-armageddon-port-nativo%22%2C%22author%22%3A%22Midway%20/%20Community%20Port%22%2C%22name%22%3A%22Mortal%20Kombat%3A%20Armageddon%22%7D",
       "min_android": "Android 9.0+",
       "architectures": [
         "arm64-v8a"
@@ -18847,8 +18847,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: Konquest Mode Adventure with Taven",
         "ميزة محسنة: Motor Kombat Mario-Kart style minigame"
       ],
-      "updated_at": "2026-03-22",
-      "release_date": "2026-03-22"
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
     },
     {
       "id": "cuphead-mobile",
@@ -19626,10 +19626,10 @@ window.RECOMP_CATALOG = {
       "version": "v1.0.0-recomp",
       "status": "Verified Playable",
       "author": "Radical Entertainment / DroidPorts",
-      "repo": "recomp/prototype",
-      "repo_url": "https://apkvision.org/games/prototype-128790/",
-      "apk_url": "https://apkvision.org/games/prototype-128790/",
-      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.prototype%22%2C%22url%22%3A%22https%3A%2F%2Fapkvision.org%2Fgames%2Fprototype-128790%2F%22%2C%22author%22%3A%22Radical%22%2C%22name%22%3A%22Prototype%22%7D",
+      "repo": "VinTeRuS/proto-re",
+      "repo_url": "https://github.com/VinTeRuS/proto-re",
+      "apk_url": "https://github.com/VinTeRuS/proto-re/releases/tag/v0.2.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.prototype.android%22%2C%22url%22%3A%22https%3A//github.com/VinTeRuS/proto-re%22%2C%22author%22%3A%22Radical%20Entertainment%20/%20DroidPorts%22%2C%22name%22%3A%22Prototype%22%7D",
       "min_android": "Android 9.0+",
       "architectures": [
         "arm64-v8a"
@@ -19665,8 +19665,8 @@ window.RECOMP_CATALOG = {
         "ميزة محسنة: Devastator Biomass Attacks & Vehicle Hijacking",
         "ميزة محسنة: 60 FPS Combat with Turnip Driver Acceleration"
       ],
-      "updated_at": "2026-01-05",
-      "release_date": "2026-01-05"
+      "updated_at": "2026-10-28",
+      "release_date": "2026-10-28"
     },
     {
       "id": "bastion-android",
@@ -20024,6 +20024,6605 @@ window.RECOMP_CATALOG = {
       ],
       "updated_at": "2026-07-24",
       "release_date": "2026-07-24"
+    },
+    {
+      "id": "opencrown-dragons-crown-pro",
+      "name": "Dragon's Crown Pro (OpenCrown)",
+      "game": "Dragon's Crown Pro",
+      "origin": "ps4",
+      "type": "Native Source Port",
+      "version": "v1.9.5-beta",
+      "status": "Active Alpha",
+      "author": "Nezara",
+      "repo": "Nezara/OpenCrown-PC",
+      "repo_url": "https://github.com/Nezara/OpenCrown-PC",
+      "apk_url": "https://github.com/Nezara/OpenCrown-PC/releases/latest",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.opencrown.dragons.crown.pro%22%2C%22url%22%3A%22https%3A//github.com/Nezara/OpenCrown-PC%22%2C%22author%22%3A%22Nezara%22%2C%22name%22%3A%22Dragon%27s%20Crown%20Pro%20%28OpenCrown%29%22%7D",
+      "min_android": "Android 10.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Dragon's Crown Pro (PS4) game dump files",
+      "blurb": "Native ARM64 Android & cross-platform port of Vanillaware's acclaimed co-op action RPG Dragon's Crown Pro. Supports 60 FPS Vulkan rendering, PS4-compatible saves, touch controls, and peer-to-peer online co-op.",
+      "features": [
+        "Native ARM64 Execution from Retail PS4 Assets",
+        "Peer-to-Peer Online Multiplayer Co-op",
+        "PS4-Compatible Save File Support",
+        "60 FPS High-Resolution Vulkan Rendering"
+      ],
+      "downloads": 3200,
+      "stars": 152,
+      "cover": "https://images.igdb.com/igdb/image/upload/t_720p/coa630.webp",
+      "hero": "https://images.igdb.com/igdb/image/upload/t_720p/coa630.webp",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي لمعمارية ARM64 للعبة الأكشن وتقمص الأدوار التعاونية الشهيرة Dragon's Crown Pro من Vanillaware. يدعم اللعب الجماعي عبر الإنترنت و60 إطاراً عبر Vulkan وتوافق ملفات الحفظ.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 باستخدام ملفات نسخة PS4 القانونية",
+        "دعم اللعب التعاوني الجماعي عبر الإنترنت (Online Co-op)",
+        "توافق كامل مع ملفات الحفظ الأصلية",
+        "معالجة رسومية فائقة الوضوح بسرعة 60 إطاراً عبر Vulkan"
+      ],
+      "updated_at": "2026-11-26",
+      "release_date": "2026-11-26"
+    },
+    {
+      "id": "need-for-speed-most-wanted-black-edition",
+      "name": "Need for Speed: Most Wanted Black Edition",
+      "game": "Need for Speed: Most Wanted Black Edition",
+      "origin": "xbox",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "RanggaCasper",
+      "repo": "RanggaCasper/MostWanted-Android",
+      "repo_url": "https://github.com/RanggaCasper/MostWanted-Android",
+      "apk_url": "https://github.com/RanggaCasper/MostWanted-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.need.for.speed.most.wanted.black.edition%22%2C%22url%22%3A%22https%3A//github.com/RanggaCasper/MostWanted-Android%22%2C%22author%22%3A%22RanggaCasper%22%2C%22name%22%3A%22Need%20for%20Speed%3A%20Most%20Wanted%20Black%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox retail game files required",
+      "blurb": "Native ARM64 static recompilation of the Original Xbox release of Need for Speed: Most Wanted Black Edition by Rangga Casper. Uses XboxXBE-Recomp and a Vulkan 1.1+ renderer to deliver 60-120 FPS racing across Adreno and Mali GPUs, including all Black Edition bonus cars and challenges.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/need-for-speed-most-wanted-black-edition.png?v=fddc5804b2",
+      "hero": "https://droidports.com/og/games/need-for-speed-most-wanted-black-edition.png?v=fddc5804b2",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Need for Speed: Most Wanted Black Edition. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-09",
+      "release_date": "2026-11-09"
+    },
+    {
+      "id": "fable-2",
+      "name": "Fable II",
+      "game": "Fable II",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v0.6.3-beta",
+      "status": "Active Alpha",
+      "author": "hardsilinder",
+      "repo": "hardsilinder/FableDroid",
+      "repo_url": "https://github.com/hardsilinder/FableDroid",
+      "apk_url": "https://github.com/hardsilinder/FableDroid/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fable.2%22%2C%22url%22%3A%22https%3A//github.com/hardsilinder/FableDroid%22%2C%22author%22%3A%22hardsilinder%22%2C%22name%22%3A%22Fable%20II%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "Open-source Xbox 360 static recompilation of Lionhead Studios' Fable II for Android by hardsilinder. Translates PowerPC code to native ARM64 C++ with a Vulkan renderer, bundled Mesa Turnip driver manager, and on-device ISO installer.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1390,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//159a5164-b94a-4c44-b762-942a5ea4c8e1.jpg",
+      "hero": "https://images.launchbox-app.com//159a5164-b94a-4c44-b762-942a5ea4c8e1.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Fable II. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
+    },
+    {
+      "id": "factorio",
+      "name": "Factorio",
+      "game": "Factorio",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v0.8.16",
+      "status": "Active Alpha",
+      "author": "JulioFerrero",
+      "repo": "JulioFerrero/pocket-foundry",
+      "repo_url": "https://github.com/JulioFerrero/pocket-foundry",
+      "apk_url": "https://github.com/JulioFerrero/pocket-foundry/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.factorio%22%2C%22url%22%3A%22https%3A//github.com/JulioFerrero/pocket-foundry%22%2C%22author%22%3A%22JulioFerrero%22%2C%22name%22%3A%22Factorio%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Open-source GPL-3.0 Android wrapper and runtime by JulioFerrero that runs Wube Software's official Linux ARM64 build of Factorio natively on Android without CPU emulation, using Mesa Zink over Turnip Vulkan drivers.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 5622,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//dbaeeac1-b6f5-42ff-9798-d9b465787142.jpg",
+      "hero": "https://images.launchbox-app.com//dbaeeac1-b6f5-42ff-9798-d9b465787142.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Factorio. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "ninja-gaiden-black",
+      "name": "Ninja Gaiden Black",
+      "game": "Ninja Gaiden Black",
+      "origin": "xbox",
+      "type": "Static Recomp",
+      "version": "v0.9.58",
+      "status": "Active Alpha",
+      "author": "gamboozino",
+      "repo": "gamboozino/ngbrecomp",
+      "repo_url": "https://github.com/gamboozino/ngbrecomp",
+      "apk_url": "https://github.com/gamboozino/ngbrecomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ninja.gaiden.black%22%2C%22url%22%3A%22https%3A//github.com/gamboozino/ngbrecomp%22%2C%22author%22%3A%22gamboozino%22%2C%22name%22%3A%22Ninja%20Gaiden%20Black%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox retail game files required",
+      "blurb": "Open-source static recompilation of Team Ninja's 2005 Original Xbox action classic Ninja Gaiden Black by gamboozino. Translates Xbox x86 code into native ARM64 C++ with a custom Vulkan 1.3 renderer, widescreen support, and on-device ISO installation.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 3376,
+      "stars": 291,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Ninja%20Gaiden%20Black%20%28USA%29%20%28En%2CJa%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Ninja%20Gaiden%20Black%20%28USA%29%20%28En%2CJa%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Ninja Gaiden Black. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "angry-birds-classic-recomp",
+      "name": "Angry Birds Classic",
+      "game": "Angry Birds Classic",
+      "origin": "apple_arcade",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "Berny23",
+      "repo": "Berny23/slingshot-animals-recomp",
+      "repo_url": "https://github.com/Berny23/slingshot-animals-recomp",
+      "apk_url": "https://github.com/Berny23/slingshot-animals-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.angry.birds.classic.recomp%22%2C%22url%22%3A%22https%3A//github.com/Berny23/slingshot-animals-recomp%22%2C%22author%22%3A%22Berny23%22%2C%22name%22%3A%22Angry%20Birds%20Classic%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Android (32-bit) retail game files required",
+      "blurb": "A static recompilation of Rovio's old 32-bit Android Angry Birds games, including Classic, Seasons, Rio, Space, Star Wars, Star Wars II and Stella. A desktop builder turns your own original APK into a new 64-bit Android app, with online services, ads and purchases removed.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/angry-birds-classic-recomp.png?v=434446d75c",
+      "hero": "https://droidports.com/og/games/angry-birds-classic-recomp.png?v=434446d75c",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Angry Birds Classic. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
+    },
+    {
+      "id": "cosmos-cosmic-adventure",
+      "name": "Cosmo's Cosmic Adventure",
+      "game": "Cosmo's Cosmic Adventure",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "GITitdoneboi",
+      "repo": "GITitdoneboi/enhanced-cosmo",
+      "repo_url": "https://github.com/GITitdoneboi/enhanced-cosmo",
+      "apk_url": "https://github.com/GITitdoneboi/enhanced-cosmo/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.cosmos.cosmic.adventure%22%2C%22url%22%3A%22https%3A//github.com/GITitdoneboi/enhanced-cosmo%22%2C%22author%22%3A%22GITitdoneboi%22%2C%22name%22%3A%22Cosmo%27s%20Cosmic%20Adventure%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Native SDL3 source port of Apogee's 1992 MS-DOS platformer by GITitdoneboi. Bundles the shareware first episode and imports your own PC game files for Episodes 2 and 3, with widescreen, smooth scrolling, CRT shader options, touch HUD, keyboard, and gamepad support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/cosmos-cosmic-adventure.png?v=372cef172b",
+      "hero": "https://droidports.com/og/games/cosmos-cosmic-adventure.png?v=372cef172b",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Cosmo's Cosmic Adventure. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "crosscode",
+      "name": "CrossCode",
+      "game": "CrossCode",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "Namnodorel",
+      "repo": "Namnodorel/crossandroid",
+      "repo_url": "https://gitlab.com/Namnodorel/crossandroid",
+      "apk_url": "https://gitlab.com/Namnodorel/crossandroid/-/releases",
+      "obtainium_url": "",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Native Android wrapper for CrossCode's web engine. Virtual on-screen touch controller, PC save file compatibility, and mod loader support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 850,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//4f7bc069-642e-4d4c-9e81-8e143ff54187.jpg",
+      "hero": "https://images.launchbox-app.com//4f7bc069-642e-4d4c-9e81-8e143ff54187.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة CrossCode. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "dragon-ball-z-budokai-3-hd",
+      "name": "Dragon Ball Z: Budokai 3 HD",
+      "game": "Dragon Ball Z: Budokai 3 HD",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v0.7.0",
+      "status": "Verified Playable",
+      "author": "dfdx047",
+      "repo": "dfdx047/DBZ3-Android",
+      "repo_url": "https://github.com/dfdx047/DBZ3-Android",
+      "apk_url": "https://github.com/dfdx047/DBZ3-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dragon.ball.z.budokai.3.hd%22%2C%22url%22%3A%22https%3A//github.com/dfdx047/DBZ3-Android%22%2C%22author%22%3A%22dfdx047%22%2C%22name%22%3A%22Dragon%20Ball%20Z%3A%20Budokai%203%20HD%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "Dragon Fury brings the Xbox 360 HD version of Budokai 3 to Android, built on novapowers0's ReXGlue PC recompilation. It hits a locked 60 fps on a Snapdragon 865 and adds Tag Team, online duels, mods, HD textures and cheats. Bring your own USA disc.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1611,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//50499714-4e82-4e50-8cce-5b6d33f53ace.jpg",
+      "hero": "https://images.launchbox-app.com//50499714-4e82-4e50-8cce-5b6d33f53ace.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Dragon Ball Z: Budokai 3 HD. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-10",
+      "release_date": "2026-11-10"
+    },
+    {
+      "id": "final-fantasy-vii-recomp",
+      "name": "Final Fantasy VII",
+      "game": "Final Fantasy VII",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "bhuiyah",
+      "repo": "bhuiyah/ff7-recomp-android",
+      "repo_url": "https://github.com/bhuiyah/ff7-recomp-android",
+      "apk_url": "https://github.com/bhuiyah/ff7-recomp-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.final.fantasy.vii.recomp%22%2C%22url%22%3A%22https%3A//github.com/bhuiyah/ff7-recomp-android%22%2C%22author%22%3A%22bhuiyah%22%2C%22name%22%3A%22Final%20Fantasy%20VII%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "FF7Recomp recompiles your own Steam copy of Final Fantasy VII into native ARM64 right on your device, rendered by FFNx on Vulkan, with a 7th Heaven-style mod launcher. Built for the AYN Thor's two screens, and it runs on phones too.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/final-fantasy-vii-recomp.png?v=bc4fbe8e74",
+      "hero": "https://droidports.com/og/games/final-fantasy-vii-recomp.png?v=bc4fbe8e74",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Final Fantasy VII. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "gran-turismo-3",
+      "name": "Gran Turismo 3: A-Spec",
+      "game": "Gran Turismo 3: A-Spec",
+      "origin": "ps2",
+      "type": "Native Engine Port",
+      "version": "v0.6.2",
+      "status": "Verified Playable",
+      "author": "matt-pulsipher",
+      "repo": "matt-pulsipher/GT3-revisited",
+      "repo_url": "https://github.com/matt-pulsipher/GT3-revisited",
+      "apk_url": "https://github.com/matt-pulsipher/GT3-revisited/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.gran.turismo.3%22%2C%22url%22%3A%22https%3A//github.com/matt-pulsipher/GT3-revisited%22%2C%22author%22%3A%22matt-pulsipher%22%2C%22name%22%3A%22Gran%20Turismo%203%3A%20A-Spec%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PS2 retail game files required",
+      "blurb": "An open-source reimplementation of the Gran Turismo 3 engine for Android, PC, Mac and Meta Quest. The README says the whole game is playable: GT Mode, Arcade, licenses, split screen and replays, all read from your own disc image.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 14990,
+      "stars": 45,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Gran%20Turismo%203%20-%20A-Spec%20%28USA%29%20%28v1.00%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Gran%20Turismo%203%20-%20A-Spec%20%28USA%29%20%28v1.00%29.png",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Gran Turismo 3: A-Spec على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "heroes-of-might-and-magic-iii",
+      "name": "Heroes of Might and Magic III",
+      "game": "Heroes of Might and Magic III",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "1.7.5",
+      "status": "Verified Playable",
+      "author": "vcmi",
+      "repo": "vcmi/vcmi",
+      "repo_url": "https://github.com/vcmi/vcmi",
+      "apk_url": "https://github.com/vcmi/vcmi/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.heroes.of.might.and.magic.iii%22%2C%22url%22%3A%22https%3A//github.com/vcmi/vcmi%22%2C%22author%22%3A%22vcmi%22%2C%22name%22%3A%22Heroes%20of%20Might%20and%20Magic%20III%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Data, Maps, Mp3 folders",
+      "blurb": "Modern C++ engine reimplementation of HoMM3. Features responsive touch controls, integrated in-game mod repository launcher, modern resolution scaling, and online multiplayer.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 57554,
+      "stars": 45,
+      "cover": "https://gamesdb-images.launchbox.gg/r2_90f5b4ff-858c-4092-9d2b-99721093f3a5.jpg",
+      "hero": "https://gamesdb-images.launchbox.gg/r2_90f5b4ff-858c-4092-9d2b-99721093f3a5.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Heroes of Might and Magic III على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "ivan",
+      "name": "IVAN",
+      "game": "IVAN",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "harminoff",
+      "repo": "harminoff/ivan",
+      "repo_url": "https://github.com/harminoff/ivan",
+      "apk_url": "https://github.com/harminoff/ivan/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ivan%22%2C%22url%22%3A%22https%3A//github.com/harminoff/ivan%22%2C%22author%22%3A%22harminoff%22%2C%22name%22%3A%22IVAN%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Unofficial Android port of Iter Vehemens ad Necem, the open-source graphical roguelike, with touch-first portrait and landscape layouts. Based on the Attnam community's continuation of the game.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/ivan.png?v=59ccb586c6",
+      "hero": "https://droidports.com/og/games/ivan.png?v=59ccb586c6",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة IVAN. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "medal-of-honor-allied-assault",
+      "name": "Medal of Honor: Allied Assault",
+      "game": "Medal of Honor: Allied Assault",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.1.0harmattan73",
+      "status": "Verified Playable",
+      "author": "openmoh",
+      "repo": "openmoh/openmohaa",
+      "repo_url": "https://github.com/openmoh/openmohaa",
+      "apk_url": "https://github.com/openmoh/openmohaa/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.medal.of.honor.allied.assault%22%2C%22url%22%3A%22https%3A//github.com/openmoh/openmohaa%22%2C%22author%22%3A%22openmoh%22%2C%22name%22%3A%22Medal%20of%20Honor%3A%20Allied%20Assault%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "main folder",
+      "blurb": "Open-source native rewrite of the 2015/EA shooter running atop an adapted ioquake3 engine fork. Offers smooth modern touch aim, high-framerate support, and full expansion pack campaign compatibility.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 125286,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//2369de37-c376-45cf-96a6-4f4466ea9324.jpg",
+      "hero": "https://images.launchbox-app.com//2369de37-c376-45cf-96a6-4f4466ea9324.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Medal of Honor: Allied Assault على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "outrunners",
+      "name": "OutRunners",
+      "game": "OutRunners",
+      "origin": "arcade",
+      "type": "Decompilation",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "cheviman",
+      "repo": "cheviman/outrunners-port",
+      "repo_url": "https://github.com/cheviman/outrunners-port",
+      "apk_url": "https://github.com/cheviman/outrunners-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.outrunners%22%2C%22url%22%3A%22https%3A//github.com/cheviman/outrunners-port%22%2C%22author%22%3A%22cheviman%22%2C%22name%22%3A%22OutRunners%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Arcade retail game files required",
+      "blurb": "Sega's 1992 arcade racer OutRunners as a native Android game, built on a decompilation checked frame by frame against MAME. A tool on your PC makes the APK from your own ROM set. Adds a home console mode, wide picture, touch wheel and local network races for four.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/outrunners.png?v=4c6d938ce3",
+      "hero": "https://droidports.com/og/games/outrunners.png?v=4c6d938ce3",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي مبني على فك الشفرة المصدرية الكاملة للعبة OutRunners. يقدم أداءً فائقاً ودعماً للشاشات العريضة وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "pt-silent-hills-pt4droid",
+      "name": "P.T. / Silent Hills Teaser",
+      "game": "P.T. / Silent Hills Teaser",
+      "origin": "ps4",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "XHYN-PH",
+      "repo": "XHYN-PH/pt4droid",
+      "repo_url": "https://github.com/XHYN-PH/pt4droid",
+      "apk_url": "https://github.com/XHYN-PH/pt4droid/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pt.silent.hills.pt4droid%22%2C%22url%22%3A%22https%3A//github.com/XHYN-PH/pt4droid%22%2C%22author%22%3A%22XHYN-PH%22%2C%22name%22%3A%22P.T.%20/%20Silent%20Hills%20Teaser%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PS4 retail game files required",
+      "blurb": "Native Android port based on the PC reverse-engineering effort. Bypasses emulation entirely to execute native C++ code on mobile processors, achieving stable 60 FPS presentation with touch controls and physical gamepad support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/pt-silent-hills-pt4droid.png?v=a30a857825",
+      "hero": "https://droidports.com/og/games/pt-silent-hills-pt4droid.png?v=a30a857825",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة P.T. / Silent Hills Teaser. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "project-igi",
+      "name": "Project I.G.I.: I'm Going In",
+      "game": "Project I.G.I.: I'm Going In",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "Features_Bug_Fixes",
+      "status": "Verified Playable",
+      "author": "rayishere0",
+      "repo": "rayishere0/Project-IGI-Android-Port",
+      "repo_url": "https://github.com/rayishere0/Project-IGI-Android-Port",
+      "apk_url": "https://github.com/rayishere0/Project-IGI-Android-Port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.project.igi%22%2C%22url%22%3A%22https%3A//github.com/rayishere0/Project-IGI-Android-Port%22%2C%22author%22%3A%22rayishere0%22%2C%22name%22%3A%22Project%20I.G.I.%3A%20I%27m%20Going%20In%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "A ground-up native engine for Project I.G.I. on Android, written in C# on an embedded .NET 10 runtime with Vulkan 1.1 and OpenAL Soft. It runs the retail menus and all 14 missions from your own PC files, with touch, gyro and controller support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 850,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//6c212110-117f-4070-afef-9977e29de06d.jpg",
+      "hero": "https://images.launchbox-app.com//6c212110-117f-4070-afef-9977e29de06d.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Project I.G.I.: I'm Going In على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
+    },
+    {
+      "id": "rollercoaster-tycoon-2",
+      "name": "RollerCoaster Tycoon 2",
+      "game": "RollerCoaster Tycoon 2",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v0.5.7",
+      "status": "Verified Playable",
+      "author": "OpenRCT2",
+      "repo": "OpenRCT2/OpenRCT2",
+      "repo_url": "https://github.com/OpenRCT2/OpenRCT2",
+      "apk_url": "https://github.com/OpenRCT2/OpenRCT2/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.rollercoaster.tycoon.2%22%2C%22url%22%3A%22https%3A//github.com/OpenRCT2/OpenRCT2%22%2C%22author%22%3A%22OpenRCT2%22%2C%22name%22%3A%22RollerCoaster%20Tycoon%202%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Complete C++ rewrite of Chris Sawyer's amusement park simulator. Delivers cross-platform multiplayer, fast-forwarding, unlimited park boundaries, ride vehicle customization, and modern touch and stylus integration.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 19519,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//ecd3a314-e8c6-4b9b-a221-d563f0d9a6de.jpg",
+      "hero": "https://images.launchbox-app.com//ecd3a314-e8c6-4b9b-a221-d563f0d9a6de.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة RollerCoaster Tycoon 2 على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
+    },
+    {
+      "id": "sid-meiers-simgolf",
+      "name": "Sid Meier's SimGolf",
+      "game": "Sid Meier's SimGolf",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v0.5.8",
+      "status": "Verified Playable",
+      "author": "crspytopgn",
+      "repo": "crspytopgn/opensgolf",
+      "repo_url": "https://github.com/crspytopgn/opensgolf",
+      "apk_url": "https://github.com/crspytopgn/opensgolf/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sid.meiers.simgolf%22%2C%22url%22%3A%22https%3A//github.com/crspytopgn/opensgolf%22%2C%22author%22%3A%22crspytopgn%22%2C%22name%22%3A%22Sid%20Meier%27s%20SimGolf%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Free, open-source 1:1 engine rewrite of Firaxis and Maxis's classic golf resort management game built in Rust by crspytopgn. Runs natively on Android, Windows, macOS, Linux, Steam Deck, and web browsers with 4K/high-DPI scaling, touchscreen course-building controls, and modding support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/sid-meiers-simgolf.png?v=a9b98b6005",
+      "hero": "https://droidports.com/og/games/sid-meiers-simgolf.png?v=a9b98b6005",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Sid Meier's SimGolf على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "star-wars-jedi-knight-openjk",
+      "name": "Star Wars Jedi Knight: Jedi Outcast & Academy",
+      "game": "Star Wars Jedi Knight: Jedi Outcast & Academy",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "JACoders",
+      "repo": "JACoders/OpenJK",
+      "repo_url": "https://github.com/JACoders/OpenJK",
+      "apk_url": "https://github.com/JACoders/OpenJK/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.star.wars.jedi.knight.openjk%22%2C%22url%22%3A%22https%3A//github.com/JACoders/OpenJK%22%2C%22author%22%3A%22JACoders%22%2C%22name%22%3A%22Star%20Wars%20Jedi%20Knight%3A%20Jedi%20Outcast%20%26%20Academy%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Raven Software's id Tech 3-derived engine ported to mobile. Delivers native 60+ FPS saber combat, console cheat integration, dual-stick touch overlays, and physical controller mappings.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/star-wars-jedi-knight-openjk.png?v=e5e8b8f9a7",
+      "hero": "https://droidports.com/og/games/star-wars-jedi-knight-openjk.png?v=e5e8b8f9a7",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Star Wars Jedi Knight: Jedi Outcast & Academy. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "starcraft-brood-war",
+      "name": "StarCraft & Brood War",
+      "game": "StarCraft & Brood War",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.5.4",
+      "status": "Verified Playable",
+      "author": "kinopiowarrior",
+      "repo": "kinopiowarrior/StarDroid",
+      "repo_url": "https://github.com/kinopiowarrior/StarDroid",
+      "apk_url": "https://github.com/kinopiowarrior/StarDroid/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.starcraft.brood.war%22%2C%22url%22%3A%22https%3A//github.com/kinopiowarrior/StarDroid%22%2C%22author%22%3A%22kinopiowarrior%22%2C%22name%22%3A%22StarCraft%20%26%20Brood%20War%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "StarDroid adapts the OpenBW engine for Android: StarCraft and Brood War campaigns, custom battles against the computer and nearby multiplayer. Touch gestures for selection, panning and pinch zoom. Bring your own classic game files.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1642,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//11b11494-b4b7-48c1-8b77-5484994ec58b.jpg",
+      "hero": "https://images.launchbox-app.com//11b11494-b4b7-48c1-8b77-5484994ec58b.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة StarCraft & Brood War على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "super-mario-world-remastered-plus",
+      "name": "Super Mario World Remastered Plus",
+      "game": "Super Mario World Remastered Plus",
+      "origin": "snes",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "BTFighter",
+      "repo": "BTFighter/Super-Mario-World-Remastered-Plus",
+      "repo_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus",
+      "apk_url": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.world.remastered.plus%22%2C%22url%22%3A%22https%3A//github.com/BTFighter/Super-Mario-World-Remastered-Plus%22%2C%22author%22%3A%22BTFighter%22%2C%22name%22%3A%22Super%20Mario%20World%20Remastered%20Plus%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned SNES retail game files required",
+      "blurb": "A Godot remake of Super Mario World with widescreen and local co-op, in BTFighter's fork with an Android build, a lives system and skippable cutscenes. The game reads its content from your own SMW ROM.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/super-mario-world-remastered-plus.png?v=9d768c3fc1",
+      "hero": "https://droidports.com/og/games/super-mario-world-remastered-plus.png?v=9d768c3fc1",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Super Mario World Remastered Plus على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "tactics-ogre-knight-of-lodis",
+      "name": "Tactics Ogre: The Knight of Lodis",
+      "game": "Tactics Ogre: The Knight of Lodis",
+      "origin": "gba",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Verified Playable",
+      "author": "lucdubois",
+      "repo": "lucdubois/KnightOfLodisRecomp",
+      "repo_url": "https://github.com/lucdubois/KnightOfLodisRecomp",
+      "apk_url": "https://github.com/lucdubois/KnightOfLodisRecomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.tactics.ogre.knight.of.lodis%22%2C%22url%22%3A%22https%3A//github.com/lucdubois/KnightOfLodisRecomp%22%2C%22author%22%3A%22lucdubois%22%2C%22name%22%3A%22Tactics%20Ogre%3A%20The%20Knight%20of%20Lodis%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned GBA retail game files required",
+      "blurb": "A gbarecomp static recompilation of Tactics Ogre: The Knight of Lodis for Android, with optional 16:9 widescreen, a 3D-feeling battlefield with lighting and weather, a second-screen status panel for dual-screen handhelds, and RetroAchievements. Bring your own USA ROM.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Tactics%20Ogre%20-%20The%20Knight%20of%20Lodis%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Tactics%20Ogre%20-%20The%20Knight%20of%20Lodis%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Tactics Ogre: The Knight of Lodis. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "zelda-tears-of-the-kingdom",
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v0.2.1-beta",
+      "status": "Verified Playable",
+      "author": "AurelioB",
+      "repo": "AurelioB/totk-android",
+      "repo_url": "https://github.com/AurelioB/totk-android",
+      "apk_url": "https://github.com/AurelioB/totk-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.zelda.tears.of.the.kingdom%22%2C%22url%22%3A%22https%3A//github.com/AurelioB/totk-android%22%2C%22author%22%3A%22AurelioB%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "TotK Native runs Tears of the Kingdom 1.4.3 natively on Android handhelds with Adreno GPUs. The game's code is rebuilt on your device from your own copy, and graphics go through a bundled Turnip driver. It holds 30 fps on an AYN Thor and up to 60 on an Odin 3.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 5353,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//7e7ea54a-f9b0-4abf-b854-3097cb6970e3.png",
+      "hero": "https://images.launchbox-app.com//7e7ea54a-f9b0-4abf-b854-3097cb6970e3.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة The Legend of Zelda: Tears of the Kingdom. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "torchlight",
+      "name": "Torchlight",
+      "game": "Torchlight",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "1.1.0",
+      "status": "Verified Playable",
+      "author": "GreenSwampDweller",
+      "repo": "GreenSwampDweller/torchlight-rekindled",
+      "repo_url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
+      "apk_url": "https://github.com/GreenSwampDweller/torchlight-rekindled/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.torchlight%22%2C%22url%22%3A%22https%3A//github.com/GreenSwampDweller/torchlight-rekindled%22%2C%22author%22%3A%22GreenSwampDweller%22%2C%22name%22%3A%22Torchlight%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "An engine that runs Torchlight on Android, Switch homebrew and desktop, following the game logic of Runic's own Xbox 360 port so it has real gamepad support and a controller-friendly interface.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 850,
+      "stars": 75,
+      "cover": "https://images.launchbox-app.com//04c125d5-475d-4cd1-b91e-41912a569abd.jpg",
+      "hero": "https://images.launchbox-app.com//04c125d5-475d-4cd1-b91e-41912a569abd.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Torchlight على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
+    },
+    {
+      "id": "monster-hunter-rise",
+      "name": "Monster Hunter Rise",
+      "game": "Monster Hunter Rise",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "klark231",
+      "repo": "klark231/mhrise-recomp",
+      "repo_url": "https://github.com/klark231/mhrise-recomp",
+      "apk_url": "https://github.com/klark231/mhrise-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.monster.hunter.rise%22%2C%22url%22%3A%22https%3A//github.com/klark231/mhrise-recomp%22%2C%22author%22%3A%22klark231%22%2C%22name%22%3A%22Monster%20Hunter%20Rise%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "A native Android port of the Switch version of Monster Hunter Rise, Sunbreak included. The game's ARM64 code runs straight on your phone, with NVN graphics on Vulkan. It started as a Retroid Pocket 5 port and this fork opens it up to Adreno, Mali, Xclipse and PowerVR phones.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/monster-hunter-rise.png?v=c81165b395",
+      "hero": "https://droidports.com/og/games/monster-hunter-rise.png?v=c81165b395",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Monster Hunter Rise. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
+    },
+    {
+      "id": "dot-hack-versus",
+      "name": ".hack//Versus",
+      "game": ".hack//Versus",
+      "origin": "ps3",
+      "type": "Static Recomp",
+      "version": "v0.4.7-android",
+      "status": "Active Alpha",
+      "author": "joseflores-dev",
+      "repo": "joseflores-dev/dot-hack-versus-port",
+      "repo_url": "https://github.com/joseflores-dev/dot-hack-versus-port",
+      "apk_url": "https://github.com/joseflores-dev/dot-hack-versus-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dot.hack.versus%22%2C%22url%22%3A%22https%3A//github.com/joseflores-dev/dot-hack-versus-port%22%2C%22author%22%3A%22joseflores-dev%22%2C%22name%22%3A%22.hack//Versus%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Need Rom (PS3, BLJS93008)",
+      "blurb": "MIT-licensed PlayStation 3 static recompilation of CyberConnect2's 3D arena fighter .hack//Versus for Android by joseflores-dev. Translates Cell PPU and SPU binaries to native ARM64 with a Vulkan RSX renderer and requires no PS3 firmware.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 850,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//d21c7c60-aba9-418d-95ca-c4ea427c81fe.png",
+      "hero": "https://images.launchbox-app.com//d21c7c60-aba9-418d-95ca-c4ea427c81fe.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة .hack//Versus. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
+    },
+    {
+      "id": "bayonetta-3",
+      "name": "Bayonetta 3",
+      "game": "Bayonetta 3",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "aoxzh",
+      "repo": "aoxzh/bayo3-recomp",
+      "repo_url": "https://github.com/aoxzh/bayo3-recomp",
+      "apk_url": "https://github.com/aoxzh/bayo3-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.bayonetta.3%22%2C%22url%22%3A%22https%3A//github.com/aoxzh/bayo3-recomp%22%2C%22author%22%3A%22aoxzh%22%2C%22name%22%3A%22Bayonetta%203%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "Bayonetta 3 Recomp statically recompiles the Switch game's ARM code into C++ and builds it for Windows, Linux, Steam Deck and Android. On Android the phone compiles the game from your own files with no PC. A Snapdragon 8 Elite holds 54 to 60 fps in Prologue combat.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/bayonetta-3.png?v=bfb5394968",
+      "hero": "https://droidports.com/og/games/bayonetta-3.png?v=bfb5394968",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Bayonetta 3. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "bioshock",
+      "name": "BioShock",
+      "game": "BioShock",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "EddyGameDev",
+      "repo": "EddyGameDev/bioshock1-native-recomp",
+      "repo_url": "https://github.com/EddyGameDev/bioshock1-native-recomp",
+      "apk_url": "https://github.com/EddyGameDev/bioshock1-native-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.bioshock%22%2C%22url%22%3A%22https%3A//github.com/EddyGameDev/bioshock1-native-recomp%22%2C%22author%22%3A%22EddyGameDev%22%2C%22name%22%3A%22BioShock%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "An experimental static recompilation of the Xbox 360 BioShock for Android and Windows, on the real ReXGlue runtime with a custom OpenGL ES 3.2 renderer. It's in-game playable with saves, sound and a full Xbox 360 touch controller. Bring your own World Release ISO.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/bioshock.png?v=e30d33d535",
+      "hero": "https://droidports.com/og/games/bioshock.png?v=e30d33d535",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة BioShock. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "blood-2-the-chosen",
+      "name": "Blood II: The Chosen",
+      "game": "Blood II: The Chosen",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "demonixis",
+      "repo": "demonixis/OpenBlood2",
+      "repo_url": "https://github.com/demonixis/OpenBlood2",
+      "apk_url": "https://github.com/demonixis/OpenBlood2/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.blood.2.the.chosen%22%2C%22url%22%3A%22https%3A//github.com/demonixis/OpenBlood2%22%2C%22author%22%3A%22demonixis%22%2C%22name%22%3A%22Blood%20II%3A%20The%20Chosen%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "OpenBlood2 rebuilds Monolith's 1998 shooter Blood II: The Chosen on a portable C++20 engine with SDL3, using the game's original code and your own data. Android and Quest APKs ship with every release, and the free demo can be downloaded right from the setup screen.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/blood-2-the-chosen.png?v=339981f90a",
+      "hero": "https://droidports.com/og/games/blood-2-the-chosen.png?v=339981f90a",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Blood II: The Chosen على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-10",
+      "release_date": "2026-11-10"
+    },
+    {
+      "id": "bloodborne",
+      "name": "Bloodborne",
+      "game": "Bloodborne",
+      "origin": "ps4",
+      "type": "Static Recomp",
+      "version": "android-2.2.0",
+      "status": "Active Alpha",
+      "author": "ducvd89",
+      "repo": "ducvd89/Bloodborne-Android",
+      "repo_url": "https://github.com/ducvd89/Bloodborne-Android",
+      "apk_url": "https://github.com/ducvd89/Bloodborne-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.bloodborne%22%2C%22url%22%3A%22https%3A//github.com/ducvd89/Bloodborne-Android%22%2C%22author%22%3A%22ducvd89%22%2C%22name%22%3A%22Bloodborne%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PS4 retail game files required",
+      "blurb": "An experimental Bloodborne port for Snapdragon phones and handhelds. Since 2.0 the game runs as native ARM64 code built from your own game files, and 2.1 can do that build on the phone. Mali GPUs are not supported.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 28916,
+      "stars": 362,
+      "cover": "https://images.launchbox-app.com//e3ace208-e660-4a23-a6b1-a27ee608e945.jpg",
+      "hero": "https://images.launchbox-app.com//e3ace208-e660-4a23-a6b1-a27ee608e945.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Bloodborne. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "call-of-duty-modern-warfare-2-iw4lj",
+      "name": "Call of Duty: Modern Warfare 2 Multiplayer",
+      "game": "Call of Duty: Modern Warfare 2 Multiplayer",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "android-v0.2.1",
+      "status": "Active Alpha",
+      "author": "jesaias1",
+      "repo": "jesaias1/IW4LJ",
+      "repo_url": "https://github.com/jesaias1/IW4LJ",
+      "apk_url": "https://github.com/jesaias1/IW4LJ/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.call.of.duty.modern.warfare.2.iw4lj%22%2C%22url%22%3A%22https%3A//github.com/jesaias1/IW4LJ%22%2C%22author%22%3A%22jesaias1%22%2C%22name%22%3A%22Call%20of%20Duty%3A%20Modern%20Warfare%202%20Multiplayer%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Open-source Rust and Bevy engine recreation of Call of Duty: Modern Warfare 2 (2009) multiplayer for Android, iOS, and PC by jesaias1 (based on vladtrc's IW4L). Loads original PC zone/ and main/ assets natively with LAN/online cross-play and bot matches.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1338,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//0e70dbb6-3938-44d3-80d5-a758bd4676ae.jpg",
+      "hero": "https://images.launchbox-app.com//0e70dbb6-3938-44d3-80d5-a758bd4676ae.jpg",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Call of Duty: Modern Warfare 2 Multiplayer على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "command-and-conquer-red-alert-2",
+      "name": "Command & Conquer: Red Alert 2",
+      "game": "Command & Conquer: Red Alert 2",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "omarelarab",
+      "repo": "omarelarab/ra2-engine",
+      "repo_url": "https://github.com/omarelarab/ra2-engine",
+      "apk_url": "https://github.com/omarelarab/ra2-engine/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.command.and.conquer.red.alert.2%22%2C%22url%22%3A%22https%3A//github.com/omarelarab/ra2-engine%22%2C%22author%22%3A%22omarelarab%22%2C%22name%22%3A%22Command%20%26%20Conquer%3A%20Red%20Alert%202%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Open-source C++17 and SDL2 engine reimplementation of Command & Conquer: Red Alert 2 and Yuri's Revenge by omarelarab. Runs natively on Android and Windows using your own retail .mix archives without Winlator or x86 emulation.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/command-and-conquer-red-alert-2.png?v=1646c7a5cf",
+      "hero": "https://droidports.com/og/games/command-and-conquer-red-alert-2.png?v=1646c7a5cf",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Command & Conquer: Red Alert 2 على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "dark-souls-2-scholar-of-the-first-sin",
+      "name": "Dark Souls II: Scholar of the First Sin",
+      "game": "Dark Souls II: Scholar of the First Sin",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Lazaer-YZY",
+      "repo": "Lazaer-YZY/ds2-sotfs-recomp",
+      "repo_url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp",
+      "apk_url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dark.souls.2.scholar.of.the.first.sin%22%2C%22url%22%3A%22https%3A//github.com/Lazaer-YZY/ds2-sotfs-recomp%22%2C%22author%22%3A%22Lazaer-YZY%22%2C%22name%22%3A%22Dark%20Souls%20II%3A%20Scholar%20of%20the%20First%20Sin%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "A ReXGlue static recompilation of the Xbox 360 Dark Souls II: Scholar of the First Sin for Android, from the developer of the Lightning Returns port. Playable from the start through Majula at a steady 60 fps on an AYN Thor. Bring your own two discs.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/dark-souls-2-scholar-of-the-first-sin.png?v=168baecc91",
+      "hero": "https://droidports.com/og/games/dark-souls-2-scholar-of-the-first-sin.png?v=168baecc91",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Dark Souls II: Scholar of the First Sin. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
+    },
+    {
+      "id": "dark-souls-remastered",
+      "name": "Dark Souls: Remastered",
+      "game": "Dark Souls: Remastered",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "kvse",
+      "repo": "kvse/dsr-native",
+      "repo_url": "https://github.com/kvse/dsr-native",
+      "apk_url": "https://github.com/kvse/dsr-native/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.dark.souls.remastered%22%2C%22url%22%3A%22https%3A//github.com/kvse/dsr-native%22%2C%22author%22%3A%22kvse%22%2C%22name%22%3A%22Dark%20Souls%3A%20Remastered%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "dsr-native runs the Switch version of Dark Souls: Remastered on Android by loading the game's original ARM64 code straight onto your phone's CPU. It holds 60 fps at 720p on a Snapdragon 8 Gen 2. Early development, Adreno only for now.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/dark-souls-remastered.png?v=75b5c656f4",
+      "hero": "https://droidports.com/og/games/dark-souls-remastered.png?v=75b5c656f4",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Dark Souls: Remastered. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "darkwatch",
+      "name": "Darkwatch",
+      "game": "Darkwatch",
+      "origin": "xbox",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "CowKillers",
+      "repo": "CowKillers/darkwatch-android",
+      "repo_url": "https://github.com/CowKillers/darkwatch-android",
+      "apk_url": "https://github.com/CowKillers/darkwatch-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.darkwatch%22%2C%22url%22%3A%22https%3A//github.com/CowKillers/darkwatch-android%22%2C%22author%22%3A%22CowKillers%22%2C%22name%22%3A%22Darkwatch%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox retail game files required",
+      "blurb": "An unofficial Android port of the original Xbox shooter Darkwatch, built from linkssy2's Darkwatch: Darker Edition PC recompilation and drawn with Vulkan. The first public build landed on November 19, 2026, with aiming bugs still being fixed. Bring your own USA disc.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Darkwatch%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Darkwatch%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Darkwatch. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "deus-ex",
+      "name": "Deus Ex",
+      "game": "Deus Ex",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "JMAccorsi",
+      "repo": "JMAccorsi/OpenDE-Android",
+      "repo_url": "https://github.com/JMAccorsi/OpenDE-Android",
+      "apk_url": "https://github.com/JMAccorsi/OpenDE-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.deus.ex%22%2C%22url%22%3A%22https%3A//github.com/JMAccorsi/OpenDE-Android%22%2C%22author%22%3A%22JMAccorsi%22%2C%22name%22%3A%22Deus%20Ex%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "An Android fork of OpenDE, an open-source reimplementation of the Deus Ex engine that runs the original UnrealScript from your own game files. It adds touch controls, controller support, a Deus Ex style launcher, and on-device GOG and Steam installers. Bring your own GOTY copy.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/deus-ex.png?v=63fb4b1537",
+      "hero": "https://droidports.com/og/games/deus-ex.png?v=63fb4b1537",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Deus Ex على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "devil-may-cry-3-special-edition",
+      "name": "Devil May Cry 3: Special Edition",
+      "game": "Devil May Cry 3: Special Edition",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v0.30",
+      "status": "Active Alpha",
+      "author": "sindufha",
+      "repo": "sindufha/Devil-may-cry-3-recomp",
+      "repo_url": "https://github.com/sindufha/Devil-may-cry-3-recomp",
+      "apk_url": "https://github.com/sindufha/Devil-may-cry-3-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.devil.may.cry.3.special.edition%22%2C%22url%22%3A%22https%3A//github.com/sindufha/Devil-may-cry-3-recomp%22%2C%22author%22%3A%22sindufha%22%2C%22name%22%3A%22Devil%20May%20Cry%203%3A%20Special%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Experimental open-source Android static recompilation preview of Capcom's Devil May Cry 3: Special Edition by sindufha. Uses pcrecomp lifting, ThirteenAG widescreen scaling formulas, and libadrenotools Turnip Vulkan driver loading.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 4487,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//647204fd-de9e-4b10-9b18-960e0a250b30.jpg",
+      "hero": "https://images.launchbox-app.com//647204fd-de9e-4b10-9b18-960e0a250b30.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Devil May Cry 3: Special Edition. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
+    },
+    {
+      "id": "diablo-3",
+      "name": "Diablo III: Eternal Collection",
+      "game": "Diablo III: Eternal Collection",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Desm0nt",
+      "repo": "Desm0nt/diablo3-port",
+      "repo_url": "https://github.com/Desm0nt/diablo3-port",
+      "apk_url": "https://github.com/Desm0nt/diablo3-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.diablo.3%22%2C%22url%22%3A%22https%3A//github.com/Desm0nt/diablo3-port%22%2C%22author%22%3A%22Desm0nt%22%2C%22name%22%3A%22Diablo%20III%3A%20Eternal%20Collection%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "Diablo III Mobile runs the Switch Eternal Collection natively on Android. The game's own ARM64 code runs on your phone, with the Switch system services filled in and NVN graphics replayed on Vulkan. Act 1 runs at the game's 60 fps cap on a Snapdragon 8 Gen 3.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/diablo-3.png?v=bc9c22a410",
+      "hero": "https://droidports.com/og/games/diablo-3.png?v=bc9c22a410",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Diablo III: Eternal Collection. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "discord-times",
+      "name": "Discord Times",
+      "game": "Discord Times",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "indicozy",
+      "repo": "indicozy/razdor",
+      "repo_url": "https://github.com/indicozy/razdor",
+      "apk_url": "https://github.com/indicozy/razdor/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.discord.times%22%2C%22url%22%3A%22https%3A//github.com/indicozy/razdor%22%2C%22author%22%3A%22indicozy%22%2C%22name%22%3A%22Discord%20Times%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Open-source engine recreation of Aterdux's 2004 strategy RPG, written in Rust by indicozy. Explore the kingdom map, hire troops in towns and fight turn-based battles, using the data from your own copy of the game. The Android APK is experimental but updates itself from GitHub.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/discord-times.png?v=21202be242",
+      "hero": "https://droidports.com/og/games/discord-times.png?v=21202be242",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة Discord Times على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
+    },
+    {
+      "id": "divinity-original-sin-2",
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "game": "Divinity: Original Sin 2 - Definitive Edition",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Desm0nt",
+      "repo": "Desm0nt/divinity-original-sin-2-port",
+      "repo_url": "https://github.com/Desm0nt/divinity-original-sin-2-port",
+      "apk_url": "https://github.com/Desm0nt/divinity-original-sin-2-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.divinity.original.sin.2%22%2C%22url%22%3A%22https%3A//github.com/Desm0nt/divinity-original-sin-2-port%22%2C%22author%22%3A%22Desm0nt%22%2C%22name%22%3A%22Divinity%3A%20Original%20Sin%202%20-%20Definitive%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "A native Android port of the Switch edition of Divinity: Original Sin 2. The game's own ARM64 code runs on your phone with NVN graphics replayed on Vulkan, and touch is added to the console interface: tap to click, hold to right click, swipe and pinch the camera. Early test builds.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/divinity-original-sin-2.png?v=28423647f5",
+      "hero": "https://droidports.com/og/games/divinity-original-sin-2.png?v=28423647f5",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Divinity: Original Sin 2 - Definitive Edition. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "doom-2016",
+      "name": "DOOM (2016)",
+      "game": "DOOM (2016)",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v0.4.17",
+      "status": "Active Alpha",
+      "author": "Desm0nt",
+      "repo": "Desm0nt/doom-port",
+      "repo_url": "https://github.com/Desm0nt/doom-port",
+      "apk_url": "https://github.com/Desm0nt/doom-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.doom.2016%22%2C%22url%22%3A%22https%3A//github.com/Desm0nt/doom-port%22%2C%22author%22%3A%22Desm0nt%22%2C%22name%22%3A%22DOOM%20%282016%29%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "DOOM Mobile runs the Switch release of DOOM (2016) natively on Android. The game's own ARM64 program runs on your phone's CPU, a small host stands in for the Switch system, and NVN graphics are replayed on Vulkan. The full campaign plays at 50 to 60 fps on a Snapdragon 8 Gen 3.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 3014,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//8a287c6a-0384-4b4b-b529-a96013651bee.jpg",
+      "hero": "https://images.launchbox-app.com//8a287c6a-0384-4b4b-b529-a96013651bee.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة DOOM (2016). تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
+    },
+    {
+      "id": "fifa-street-2012",
+      "name": "FIFA Street (2012)",
+      "game": "FIFA Street (2012)",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "kurkobein112-bit",
+      "repo": "kurkobein112-bit/FIFA-STREET-2012-ANDROID",
+      "repo_url": "https://github.com/kurkobein112-bit/FIFA-STREET-2012-ANDROID",
+      "apk_url": "https://github.com/kurkobein112-bit/FIFA-STREET-2012-ANDROID/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.fifa.street.2012%22%2C%22url%22%3A%22https%3A//github.com/kurkobein112-bit/FIFA-STREET-2012-ANDROID%22%2C%22author%22%3A%22kurkobein112-bit%22%2C%22name%22%3A%22FIFA%20Street%20%282012%29%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "Experimental Xbox 360 static recompilation of EA Canada's 2012 arcade street football title FIFA Street for ARM64 Android by kurkobein112-bit. Features customizable Xbox touch controls, 480p/540p thermal scaling presets, and gamepad support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/fifa-street-2012.png?v=2f68c80bd1",
+      "hero": "https://droidports.com/og/games/fifa-street-2012.png?v=2f68c80bd1",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة FIFA Street (2012). تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
+    },
+    {
+      "id": "god-of-war-collection-vita",
+      "name": "God of War Collection",
+      "game": "God of War Collection",
+      "origin": "vita",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "luisxl15",
+      "repo": "luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT",
+      "repo_url": "https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT",
+      "apk_url": "https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.god.of.war.collection.vita%22%2C%22url%22%3A%22https%3A//github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT%22%2C%22author%22%3A%22luisxl15%22%2C%22name%22%3A%22God%20of%20War%20Collection%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Vita retail game files required",
+      "blurb": "The PS Vita God of War Collection (God of War and God of War II) running natively on Android. The game's ARM code is recompiled to C and runs on the vitart runtime, with the Vita's GPU translated to Vulkan. Published as a demonstration, with no support.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/god-of-war-collection-vita.png?v=7aa15b6bb6",
+      "hero": "https://droidports.com/og/games/god-of-war-collection-vita.png?v=7aa15b6bb6",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة God of War Collection. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "grand-theft-auto-v-recomp",
+      "name": "Grand Theft Auto V",
+      "game": "Grand Theft Auto V",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v0.3-preview2",
+      "status": "Active Alpha",
+      "author": "andrewnakas",
+      "repo": "andrewnakas/gtav-recomp",
+      "repo_url": "https://github.com/andrewnakas/gtav-recomp",
+      "apk_url": "https://github.com/andrewnakas/gtav-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.grand.theft.auto.v.recomp%22%2C%22url%22%3A%22https%3A//github.com/andrewnakas/gtav-recomp%22%2C%22author%22%3A%22andrewnakas%22%2C%22name%22%3A%22Grand%20Theft%20Auto%20V%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "Open-source GPLv3 static recompilation of the Xbox 360 release of Grand Theft Auto V (Title Update 27) by andrewnakas, built on ReXGlue. One desktop package installs the game on your computer and also builds the Android app and pack from your own discs. It reaches the open world on a Galaxy S23 FE at about 20 to 28 fps.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 29882,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//b6246cca-f3dc-4609-bd00-998447ea5d61.jpg",
+      "hero": "https://images.launchbox-app.com//b6246cca-f3dc-4609-bd00-998447ea5d61.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Grand Theft Auto V. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
+    },
+    {
+      "id": "heroes-of-might-and-magic-5",
+      "name": "Heroes of Might and Magic V",
+      "game": "Heroes of Might and Magic V",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v0.4-dev",
+      "status": "Active Alpha",
+      "author": "phys-winner",
+      "repo": "phys-winner/pc_decomp_homm5",
+      "repo_url": "https://github.com/phys-winner/pc_decomp_homm5",
+      "apk_url": "https://github.com/phys-winner/pc_decomp_homm5/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.heroes.of.might.and.magic.5%22%2C%22url%22%3A%22https%3A//github.com/phys-winner/pc_decomp_homm5%22%2C%22author%22%3A%22phys-winner%22%2C%22name%22%3A%22Heroes%20of%20Might%20and%20Magic%20V%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "A static x86 recompilation of Heroes of Might and Magic V, Hammers of Fate and Tribes of the East for Android, with touch controls built for the adventure map and battles. Bring your own GOG copies; the verified inputs are the Russian releases.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 850,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//b75ef85e-a25f-45e7-92b8-951d377d935e.jpg",
+      "hero": "https://images.launchbox-app.com//b75ef85e-a25f-45e7-92b8-951d377d935e.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Heroes of Might and Magic V. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "igi-2-covert-strike",
+      "name": "I.G.I.-2: Covert Strike",
+      "game": "I.G.I.-2: Covert Strike",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "rayishere0",
+      "repo": "rayishere0/IGI-2-Covert-Strike-Android",
+      "repo_url": "https://github.com/rayishere0/IGI-2-Covert-Strike-Android",
+      "apk_url": "https://github.com/rayishere0/IGI-2-Covert-Strike-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.igi.2.covert.strike%22%2C%22url%22%3A%22https%3A//github.com/rayishere0/IGI-2-Covert-Strike-Android%22%2C%22author%22%3A%22rayishere0%22%2C%22name%22%3A%22I.G.I.-2%3A%20Covert%20Strike%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "The I.G.I. 2 follow-up from the developer of the Project I.G.I. Android engine: a native rewrite on .NET 10, Vulkan 1.1 and OpenAL Soft that runs the retail menus and campaign from your own PC files, with a customizable touch HUD. Newer and rougher than the first game's port.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/igi-2-covert-strike.png?v=534f039762",
+      "hero": "https://droidports.com/og/games/igi-2-covert-strike.png?v=534f039762",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة I.G.I.-2: Covert Strike على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "kings-field",
+      "name": "King's Field",
+      "game": "King's Field",
+      "origin": "ps1",
+      "type": "Decompilation",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Voicedrew11",
+      "repo": "Voicedrew11/verdite1",
+      "repo_url": "https://github.com/Voicedrew11/verdite1",
+      "apk_url": "https://github.com/Voicedrew11/verdite1/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kings.field%22%2C%22url%22%3A%22https%3A//github.com/Voicedrew11/verdite1%22%2C%22author%22%3A%22Voicedrew11%22%2C%22name%22%3A%22King%27s%20Field%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PS1 retail game files required",
+      "blurb": "Verdite1 ports the original Japanese King's Field to Windows, Linux and Android as native code, built from sushi-shi's decompilation and King's Field Enhanced. It adds an English translation, widescreen, 60+ fps and fixed texture wobble. Bring your own disc image.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King%27s%20Field%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King%27s%20Field%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي مبني على فك الشفرة المصدرية الكاملة للعبة King's Field. يقدم أداءً فائقاً ودعماً للشاشات العريضة وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "kingdom-hearts-birth-by-sleep",
+      "name": "Kingdom Hearts Birth by Sleep",
+      "game": "Kingdom Hearts Birth by Sleep",
+      "origin": "psp",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "dguillot-gh",
+      "repo": "dguillot-gh/kh-bbs-recomp",
+      "repo_url": "https://github.com/dguillot-gh/kh-bbs-recomp",
+      "apk_url": "https://github.com/dguillot-gh/kh-bbs-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kingdom.hearts.birth.by.sleep%22%2C%22url%22%3A%22https%3A//github.com/dguillot-gh/kh-bbs-recomp%22%2C%22author%22%3A%22dguillot-gh%22%2C%22name%22%3A%22Kingdom%20Hearts%20Birth%20by%20Sleep%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PSP retail game files required",
+      "blurb": "A static recompilation of the PSP Kingdom Hearts Birth by Sleep for Android. It boots to gameplay with sound and movies, has a 60 FPS mode, a right-stick camera and HD texture pack support, and runs at 55 to 60 FPS on a Moto G Stylus 2025. You build the APK yourself from your own disc.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Kingdom%20Hearts%20-%20Birth%20by%20Sleep%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Kingdom%20Hearts%20-%20Birth%20by%20Sleep%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Kingdom Hearts Birth by Sleep. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "kingdoms-of-amalur-re-reckoning",
+      "name": "Kingdoms of Amalur: Re-Reckoning",
+      "game": "Kingdoms of Amalur: Re-Reckoning",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Mokomis",
+      "repo": "Mokomis/open-amalur-android",
+      "repo_url": "https://github.com/Mokomis/open-amalur-android",
+      "apk_url": "https://github.com/Mokomis/open-amalur-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.kingdoms.of.amalur.re.reckoning%22%2C%22url%22%3A%22https%3A//github.com/Mokomis/open-amalur-android%22%2C%22author%22%3A%22Mokomis%22%2C%22name%22%3A%22Kingdoms%20of%20Amalur%3A%20Re-Reckoning%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Open Amalur recompiles the Re-Reckoning engine from x86 to ARM64 and sets the game up offline from your own PC files, with a reworked interface called Veil. A Thor owner reports it working; Mali GPUs and the Retroid Pocket 5 don't start yet.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/kingdoms-of-amalur-re-reckoning.png?v=4915218d4c",
+      "hero": "https://droidports.com/og/games/kingdoms-of-amalur-re-reckoning.png?v=4915218d4c",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Kingdoms of Amalur: Re-Reckoning. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
+    },
+    {
+      "id": "lightning-returns-final-fantasy-xiii",
+      "name": "Lightning Returns: Final Fantasy XIII",
+      "game": "Lightning Returns: Final Fantasy XIII",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Lazaer-YZY",
+      "repo": "Lazaer-YZY/ff13-lr-recomp",
+      "repo_url": "https://github.com/Lazaer-YZY/ff13-lr-recomp",
+      "apk_url": "https://github.com/Lazaer-YZY/ff13-lr-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.lightning.returns.final.fantasy.xiii%22%2C%22url%22%3A%22https%3A//github.com/Lazaer-YZY/ff13-lr-recomp%22%2C%22author%22%3A%22Lazaer-YZY%22%2C%22name%22%3A%22Lightning%20Returns%3A%20Final%20Fantasy%20XIII%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "A ReXGlue static recompilation of the Xbox 360 Lightning Returns for Snapdragon Android devices, played from the prologue through Luxerion, Yusnaan and the Ark. Runs at up to 60 fps on an AYN Thor, with a second-screen battle and map display. Bring your own USA disc.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox_360/master/Named_Boxarts/Lightning%20Returns%20-%20Final%20Fantasy%20XIII%20%28Japan%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox_360/master/Named_Boxarts/Lightning%20Returns%20-%20Final%20Fantasy%20XIII%20%28Japan%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Lightning Returns: Final Fantasy XIII. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-23",
+      "release_date": "2026-11-23"
+    },
+    {
+      "id": "mario-kart-ds",
+      "name": "Mario Kart DS",
+      "game": "Mario Kart DS",
+      "origin": "nds",
+      "type": "Decompilation",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "RonyxDumb",
+      "repo": "RonyxDumb/mkds-android",
+      "repo_url": "https://github.com/RonyxDumb/mkds-android",
+      "apk_url": "https://github.com/RonyxDumb/mkds-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mario.kart.ds%22%2C%22url%22%3A%22https%3A//github.com/RonyxDumb/mkds-android%22%2C%22author%22%3A%22RonyxDumb%22%2C%22name%22%3A%22Mario%20Kart%20DS%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned DS retail game files required",
+      "blurb": "A native Android port of Mario Kart DS built from the mkds decompilation, with full widescreen, high-resolution 3D, 120 fps through frame interpolation, touch controls with a floating stick, and local or online Multi-Card Play with voice chat. Bring your own European ROM.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mario%20Kart%20DS%20%28USA%29%20%28Demo%29%20%28Kiosk%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Mario%20Kart%20DS%20%28USA%29%20%28Demo%29%20%28Kiosk%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي مبني على فك الشفرة المصدرية الكاملة للعبة Mario Kart DS. يقدم أداءً فائقاً ودعماً للشاشات العريضة وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "monster-hunter-4-ultimate",
+      "name": "Monster Hunter 4 Ultimate",
+      "game": "Monster Hunter 4 Ultimate",
+      "origin": "3ds",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "CompaLarios18",
+      "repo": "CompaLarios18/MH4UltimateDC",
+      "repo_url": "https://github.com/CompaLarios18/MH4UltimateDC",
+      "apk_url": "https://github.com/CompaLarios18/MH4UltimateDC/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.monster.hunter.4.ultimate%22%2C%22url%22%3A%22https%3A//github.com/CompaLarios18/MH4UltimateDC%22%2C%22author%22%3A%22CompaLarios18%22%2C%22name%22%3A%22Monster%20Hunter%204%20Ultimate%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned 3DS retail game files required",
+      "blurb": "A static recompilation of Monster Hunter 4 Ultimate that runs the 3DS game's code natively inside Azahar's 3DS core. It adds 60 and 120 fps, true widescreen with the HUD at the edges and online rooms. The Android build is experimental and needs a PC to build the code library.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/monster-hunter-4-ultimate.png?v=19ec3fa3f8",
+      "hero": "https://droidports.com/og/games/monster-hunter-4-ultimate.png?v=19ec3fa3f8",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Monster Hunter 4 Ultimate. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
+    },
+    {
+      "id": "monster-hunter-generations-ultimate",
+      "name": "Monster Hunter Generations Ultimate",
+      "game": "Monster Hunter Generations Ultimate",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v0.1.6",
+      "status": "Active Alpha",
+      "author": "morerokk",
+      "repo": "morerokk/MHGURecomp",
+      "repo_url": "https://github.com/morerokk/MHGURecomp",
+      "apk_url": "https://github.com/morerokk/MHGURecomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.monster.hunter.generations.ultimate%22%2C%22url%22%3A%22https%3A//github.com/morerokk/MHGURecomp%22%2C%22author%22%3A%22morerokk%22%2C%22name%22%3A%22Monster%20Hunter%20Generations%20Ultimate%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "MHGU Recomp is a static recompilation of Monster Hunter Generations Ultimate 1.4.0 for PC, with an experimental Android build. It adds online multiplayer through Local Wireless, higher frame rates, widescreen and emulator mod support. Needs a controller on Android.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 12001,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//e09239b0-5f84-4526-959e-61e75a043095.png",
+      "hero": "https://images.launchbox-app.com//e09239b0-5f84-4526-959e-61e75a043095.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Monster Hunter Generations Ultimate. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "omsi-2",
+      "name": "OMSI 2",
+      "game": "OMSI 2",
+      "origin": "pc_classic",
+      "type": "Native Engine Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "openOMSI-org",
+      "repo": "openOMSI-org/openOMSI",
+      "repo_url": "https://github.com/openOMSI-org/openOMSI",
+      "apk_url": "https://github.com/openOMSI-org/openOMSI/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.omsi.2%22%2C%22url%22%3A%22https%3A//github.com/openOMSI-org/openOMSI%22%2C%22author%22%3A%22openOMSI-org%22%2C%22name%22%3A%22OMSI%202%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "openOMSI is a from-scratch recreation of the bus simulator OMSI 2, written in Rust: 64-bit, multithreaded, with a modern renderer. It loads existing OMSI 2 maps, buses, scenery and mods as they are. Early development.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/omsi-2.png?v=09c40bf1f4",
+      "hero": "https://droidports.com/og/games/omsi-2.png?v=09c40bf1f4",
+      "description": "",
+      "blurb_ar": "إعادة بناء مفتوحة المصدر لمحرك لعبة OMSI 2 على أندرويد، تعمل بشكل أصلي ومباشر مع دعم كامل للشاشات اللمسية وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native (Switch Games)",
+      "game": "Peanuts Native (Switch Games)",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "igawa6",
+      "repo": "igawa6/peanuts-native",
+      "repo_url": "https://github.com/igawa6/peanuts-native",
+      "apk_url": "https://github.com/igawa6/peanuts-native/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.peanuts.native%22%2C%22url%22%3A%22https%3A//github.com/igawa6/peanuts-native%22%2C%22author%22%3A%22igawa6%22%2C%22name%22%3A%22Peanuts%20Native%20%28Switch%20Games%29%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "Peanuts Native turns Switch games you own into native Android apps, built right on the phone. It supports 39 games in version 0.1.5, from Tears of the Kingdom to Persona 5 Royal, and on dual-screen handhelds like the AYN Thor it puts a live map, party or inventory on the second screen.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/peanuts-native.png?v=5d0f7be7b4",
+      "hero": "https://droidports.com/og/games/peanuts-native.png?v=5d0f7be7b4",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Peanuts Native (Switch Games). تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "persona-4-golden",
+      "name": "Persona 4 Golden",
+      "game": "Persona 4 Golden",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v0.4.1-beta",
+      "status": "Active Alpha",
+      "author": "nxdevxz",
+      "repo": "nxdevxz/p4g-android",
+      "repo_url": "https://github.com/nxdevxz/p4g-android",
+      "apk_url": "https://github.com/nxdevxz/p4g-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.persona.4.golden%22%2C%22url%22%3A%22https%3A//github.com/nxdevxz/p4g-android%22%2C%22author%22%3A%22nxdevxz%22%2C%22name%22%3A%22Persona%204%20Golden%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "An unofficial Android port of the Switch version of Persona 4 Golden. The game's ARM64 code runs natively, NVN graphics are translated to Vulkan, and setup happens right on your phone from your own NSP or XCI and keys. In beta: battles, cutscenes and audio work, but a full playthrough hasn't been checked yet.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2778,
+      "stars": 45,
+      "cover": "https://gamesdb-images.launchbox.gg/r2_078afd6b-6019-4868-87df-208fb7606b81.jpg",
+      "hero": "https://gamesdb-images.launchbox.gg/r2_078afd6b-6019-4868-87df-208fb7606b81.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Persona 4 Golden. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "pillars-of-eternity",
+      "name": "Pillars of Eternity: Complete Edition",
+      "game": "Pillars of Eternity: Complete Edition",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Desm0nt",
+      "repo": "Desm0nt/pillars-of-eternity-port",
+      "repo_url": "https://github.com/Desm0nt/pillars-of-eternity-port",
+      "apk_url": "https://github.com/Desm0nt/pillars-of-eternity-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pillars.of.eternity%22%2C%22url%22%3A%22https%3A//github.com/Desm0nt/pillars-of-eternity-port%22%2C%22author%22%3A%22Desm0nt%22%2C%22name%22%3A%22Pillars%20of%20Eternity%3A%20Complete%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "Pillars of Eternity Mobile runs the Switch Complete Edition natively on Android by loading the game's own compiled code into the stock Android Unity player. Touch plays like a PC mouse, The White March is included, and it runs at about 87 fps on a Snapdragon 8 Gen 3.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/pillars-of-eternity.png?v=550e013617",
+      "hero": "https://droidports.com/og/games/pillars-of-eternity.png?v=550e013617",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Pillars of Eternity: Complete Edition. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "pro-evolution-soccer-2017",
+      "name": "Pro Evolution Soccer 2017",
+      "game": "Pro Evolution Soccer 2017",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "0.2.0",
+      "status": "Active Alpha",
+      "author": "dzakyraf",
+      "repo": "dzakyraf/pes2017-recomp",
+      "repo_url": "https://github.com/dzakyraf/pes2017-recomp",
+      "apk_url": "https://github.com/dzakyraf/pes2017-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pro.evolution.soccer.2017%22%2C%22url%22%3A%22https%3A//github.com/dzakyraf/pes2017-recomp%22%2C%22author%22%3A%22dzakyraf%22%2C%22name%22%3A%22Pro%20Evolution%20Soccer%202017%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "Open-source Xbox 360 static recompilation of Konami's Fox Engine football simulation Pro Evolution Soccer 2017 for ARM64 Android by dzakyraf. Uses XenonRecomp, a Vulkan renderer, Turnip driver loading, and a Kotlin launcher UI.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 86059,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//2140c335-25fc-457a-8875-ff88fce6fc8e.jpg",
+      "hero": "https://images.launchbox-app.com//2140c335-25fc-457a-8875-ff88fce6fc8e.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Pro Evolution Soccer 2017. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
+    },
+    {
+      "id": "pro-evolution-soccer-6",
+      "name": "Pro Evolution Soccer 6",
+      "game": "Pro Evolution Soccer 6",
+      "origin": "psp",
+      "type": "Static Recomp",
+      "version": "v1.1",
+      "status": "Active Alpha",
+      "author": "haveniiii",
+      "repo": "haveniiii/PES6ANDROIDPORT",
+      "repo_url": "https://github.com/haveniiii/PES6ANDROIDPORT",
+      "apk_url": "https://github.com/haveniiii/PES6ANDROIDPORT/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pro.evolution.soccer.6%22%2C%22url%22%3A%22https%3A//github.com/haveniiii/PES6ANDROIDPORT%22%2C%22author%22%3A%22haveniiii%22%2C%22name%22%3A%22Pro%20Evolution%20Soccer%206%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Need Rom (ULES00476)",
+      "blurb": "The PSP version of Pro Evolution Soccer 6, statically recompiled to native ARM64 and running without an emulator. It adds touch layouts, widescreen, 60 fps matches, local wireless play and online rooms. The Chilean league patch comes preinstalled. Bring your own ISO.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 6923,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//29d71b11-6962-49ac-a599-1d46429ecfb9.jpg",
+      "hero": "https://images.launchbox-app.com//29d71b11-6962-49ac-a599-1d46429ecfb9.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Pro Evolution Soccer 6. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-16",
+      "release_date": "2026-11-16"
+    },
+    {
+      "id": "stalker-openxray",
+      "name": "S.T.A.L.K.E.R. Series",
+      "game": "S.T.A.L.K.E.R. Series",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "rolipayr15",
+      "repo": "rolipayr15/OpenXray16-Android-Port",
+      "repo_url": "https://github.com/rolipayr15/OpenXray16-Android-Port",
+      "apk_url": "https://github.com/rolipayr15/OpenXray16-Android-Port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.stalker.openxray%22%2C%22url%22%3A%22https%3A//github.com/rolipayr15/OpenXray16-Android-Port%22%2C%22author%22%3A%22rolipayr15%22%2C%22name%22%3A%22S.T.A.L.K.E.R.%20Series%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "Native Android port of GSC Game World's X-Ray Engine 1.6. Features SDL2 host integration, Vulkan rendering pipelines, OpenAL Soft audio, and full touch-aiming and gamepad controls.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/stalker-openxray.png?v=8500f93735",
+      "hero": "https://droidports.com/og/games/stalker-openxray.png?v=8500f93735",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة S.T.A.L.K.E.R. Series. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "sega-rally-2",
+      "name": "Sega Rally 2",
+      "game": "Sega Rally 2",
+      "origin": "arcade",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "fractalstudio-sd",
+      "repo": "fractalstudio-sd/rally2-recomp-android",
+      "repo_url": "https://github.com/fractalstudio-sd/rally2-recomp-android",
+      "apk_url": "https://github.com/fractalstudio-sd/rally2-recomp-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sega.rally.2%22%2C%22url%22%3A%22https%3A//github.com/fractalstudio-sd/rally2-recomp-android%22%2C%22author%22%3A%22fractalstudio-sd%22%2C%22name%22%3A%22Sega%20Rally%202%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Arcade retail game files required",
+      "blurb": "A native Android port of Sega's 1998 Model 3 arcade racer. The original PowerPC code is translated into ARM code on your device, and the arcade hardware is rebuilt natively. A tiny 4 MB APK that runs on phones and Android TV boxes. Bring your own srally2.zip.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/sega-rally-2.png?v=12813c0c86",
+      "hero": "https://droidports.com/og/games/sega-rally-2.png?v=12813c0c86",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Sega Rally 2. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-12",
+      "release_date": "2026-11-12"
+    },
+    {
+      "id": "shining-soul-2",
+      "name": "Shining Soul II",
+      "game": "Shining Soul II",
+      "origin": "gba",
+      "type": "Decompilation",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "MatyMeatBoy",
+      "repo": "MatyMeatBoy/ShiningSource",
+      "repo_url": "https://github.com/MatyMeatBoy/ShiningSource",
+      "apk_url": "https://github.com/MatyMeatBoy/ShiningSource/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.shining.soul.2%22%2C%22url%22%3A%22https%3A//github.com/MatyMeatBoy/ShiningSource%22%2C%22author%22%3A%22MatyMeatBoy%22%2C%22name%22%3A%22Shining%20Soul%20II%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned GBA retail game files required",
+      "blurb": "A native port of Shining Soul II built from a 100% matching C decompilation, with real widescreen, online co-op for 2 to 4 players across Windows, Linux and Android, and RetroAchievements. Runs on Android 5 and up. Bring your own European ROM.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shining%20Soul%20II%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Shining%20Soul%20II%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي مبني على فك الشفرة المصدرية الكاملة للعبة Shining Soul II. يقدم أداءً فائقاً ودعماً للشاشات العريضة وأذرع التحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "songs-of-syx",
+      "name": "Songs of Syx",
+      "game": "Songs of Syx",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "udarmolota",
+      "repo": "udarmolota/syxdroid",
+      "repo_url": "https://github.com/udarmolota/syxdroid",
+      "apk_url": "https://github.com/udarmolota/syxdroid/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.songs.of.syx%22%2C%22url%22%3A%22https%3A//github.com/udarmolota/syxdroid%22%2C%22author%22%3A%22udarmolota%22%2C%22name%22%3A%22Songs%20of%20Syx%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "SyxDroid is an unofficial launcher that runs the Songs of Syx Java game unchanged on ARM64 Android, with editable touch controls, mod.io mods and an optional in-app Steam download. It's an alpha tested on one phone so far. Bring your own copy.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/songs-of-syx.png?v=22fee8c970",
+      "hero": "https://droidports.com/og/games/songs-of-syx.png?v=22fee8c970",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Songs of Syx. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-17",
+      "release_date": "2026-11-17"
+    },
+    {
+      "id": "sonic-riders",
+      "name": "Sonic Riders",
+      "game": "Sonic Riders",
+      "origin": "gc",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "teclilla18",
+      "repo": "teclilla18/sonic-riders-recomp",
+      "repo_url": "https://github.com/teclilla18/sonic-riders-recomp",
+      "apk_url": "https://github.com/teclilla18/sonic-riders-recomp/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.riders%22%2C%22url%22%3A%22https%3A//github.com/teclilla18/sonic-riders-recomp%22%2C%22author%22%3A%22teclilla18%22%2C%22name%22%3A%22Sonic%20Riders%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned GameCube retail game files required",
+      "blurb": "A native port of Sonic Riders built from your own GameCube disc, for Android, PC, Switch, Switch 2 and iOS. A PC tool builds the Android app and installs it over USB. Adds Riders Plus, with 999 rings and gear levels 4 and 5, plus two-player split screen on one phone.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Sonic Riders. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "spore",
+      "name": "Spore",
+      "game": "Spore",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "VinTeRuS",
+      "repo": "VinTeRuS/spore-re",
+      "repo_url": "https://github.com/VinTeRuS/spore-re",
+      "apk_url": "https://github.com/VinTeRuS/spore-re/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.spore%22%2C%22url%22%3A%22https%3A//github.com/VinTeRuS/spore-re%22%2C%22author%22%3A%22VinTeRuS%22%2C%22name%22%3A%22Spore%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PC retail game files required",
+      "blurb": "A native Android port of Spore with Galactic Adventures, made by statically recompiling SporeApp.exe from x86 to C. Every stage from cell to space works on a Pixel 6, with touch controls that change per stage. Needs the GOG Spore Collection 3.1.0.22.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/spore.png?v=c5e3a9fd12",
+      "hero": "https://droidports.com/og/games/spore.png?v=c5e3a9fd12",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Spore. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-19",
+      "release_date": "2026-11-19"
+    },
+    {
+      "id": "super-mario-odyssey",
+      "name": "Super Mario Odyssey",
+      "game": "Super Mario Odyssey",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "B0.2",
+      "status": "Active Alpha",
+      "author": "Deez-coder",
+      "repo": "Deez-coder/SMO-android-port",
+      "repo_url": "https://github.com/Deez-coder/SMO-android-port",
+      "apk_url": "https://github.com/Deez-coder/SMO-android-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.odyssey%22%2C%22url%22%3A%22https%3A//github.com/Deez-coder/SMO-android-port%22%2C%22author%22%3A%22Deez-coder%22%2C%22name%22%3A%22Super%20Mario%20Odyssey%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "A native Android build of Super Mario Odyssey 1.0.0, built on Coz-0's smo-recomp static recompilation. The game's ARM64 code is turned into C ahead of time, and NVN graphics run on Vulkan. Beta 0.4 hits 58 to 60 fps in Cascade on a Galaxy S24 Ultra.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 4273,
+      "stars": 45,
+      "cover": "https://gamesdb-images.launchbox.gg/r2_c572602a-d14c-42a1-b45c-3dcbb219c920.jpg",
+      "hero": "https://gamesdb-images.launchbox.gg/r2_c572602a-d14c-42a1-b45c-3dcbb219c920.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Super Mario Odyssey. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "the-last-of-us-remastered",
+      "name": "The Last of Us Remastered",
+      "game": "The Last of Us Remastered",
+      "origin": "ps4",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "erickmendes22",
+      "repo": "erickmendes22/tlou-remastered-android",
+      "repo_url": "https://github.com/erickmendes22/tlou-remastered-android",
+      "apk_url": "https://github.com/erickmendes22/tlou-remastered-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.last.of.us.remastered%22%2C%22url%22%3A%22https%3A//github.com/erickmendes22/tlou-remastered-android%22%2C%22author%22%3A%22erickmendes22%22%2C%22name%22%3A%22The%20Last%20of%20Us%20Remastered%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned PS4 retail game files required",
+      "blurb": "An Android adaptation of ravencaio's PC port of The Last of Us Remastered for PS4. It runs the game's code through an ARM64 runtime with Vulkan rendering, and prepares your own PS4 copy right on the phone. An early public build, tested mainly on a Snapdragon 8 Elite.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/the-last-of-us-remastered.png?v=55d3a61de3",
+      "hero": "https://droidports.com/og/games/the-last-of-us-remastered.png?v=55d3a61de3",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة The Last of Us Remastered. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-18",
+      "release_date": "2026-11-18"
+    },
+    {
+      "id": "torchlight-2",
+      "name": "Torchlight II",
+      "game": "Torchlight II",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "Desm0nt",
+      "repo": "Desm0nt/torchlight2-port",
+      "repo_url": "https://github.com/Desm0nt/torchlight2-port",
+      "apk_url": "https://github.com/Desm0nt/torchlight2-port/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.torchlight.2%22%2C%22url%22%3A%22https%3A//github.com/Desm0nt/torchlight2-port%22%2C%22author%22%3A%22Desm0nt%22%2C%22name%22%3A%22Torchlight%20II%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Switch retail game files required",
+      "blurb": "Torchlight II Mobile runs the Switch version of Torchlight II natively on Android, with touch controls built for the whole game, a Hor+ widescreen picture and support for PC mods. From Desm0nt, the developer of the DOOM and Diablo III Switch ports.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/torchlight-2.png?v=29d21b6db8",
+      "hero": "https://droidports.com/og/games/torchlight-2.png?v=29d21b6db8",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Torchlight II. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-20",
+      "release_date": "2026-11-20"
+    },
+    {
+      "id": "uncharted-nathan-drake-collection",
+      "name": "Uncharted: The Nathan Drake Collection",
+      "game": "Uncharted: The Nathan Drake Collection",
+      "origin": "ps4",
+      "type": "Static Recomp",
+      "version": "v0.2.14",
+      "status": "Active Alpha",
+      "author": "revvv991",
+      "repo": "revvv991/uncharted-android",
+      "repo_url": "https://github.com/revvv991/uncharted-android",
+      "apk_url": "https://github.com/revvv991/uncharted-android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.uncharted.nathan.drake.collection%22%2C%22url%22%3A%22https%3A//github.com/revvv991/uncharted-android%22%2C%22author%22%3A%22revvv991%22%2C%22name%22%3A%22Uncharted%3A%20The%20Nathan%20Drake%20Collection%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "CUSA02344, CUSA02320, CUSA02343",
+      "blurb": "Experimental Android build of SuperMedo's uncharted_pc, the native port of the PS4 collection. Runs the x86-64 executable through FEXCore inside an ordinary APK, with a shadPS4-derived Vulkan renderer. Snapdragon and Turnip only.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 8803,
+      "stars": 45,
+      "cover": "https://images.launchbox-app.com//3a870804-2d9c-4f6d-a613-6ba3ef5e61ed.jpg",
+      "hero": "https://images.launchbox-app.com//3a870804-2d9c-4f6d-a613-6ba3ef5e61ed.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Uncharted: The Nathan Drake Collection. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-22",
+      "release_date": "2026-11-22"
+    },
+    {
+      "id": "wario-land-shake-it",
+      "name": "Wario Land: Shake It!",
+      "game": "Wario Land: Shake It!",
+      "origin": "wii",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "Active Alpha",
+      "author": "salchipotato78-hue",
+      "repo": "salchipotato78-hue/Wario-Land-Shake-it-Android",
+      "repo_url": "https://github.com/salchipotato78-hue/Wario-Land-Shake-it-Android",
+      "apk_url": "https://github.com/salchipotato78-hue/Wario-Land-Shake-it-Android/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wario.land.shake.it%22%2C%22url%22%3A%22https%3A//github.com/salchipotato78-hue/Wario-Land-Shake-it-Android%22%2C%22author%22%3A%22salchipotato78-hue%22%2C%22name%22%3A%22Wario%20Land%3A%20Shake%20It%21%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Wii retail game files required",
+      "blurb": "An Android fork of WarioRecomp, the static recompilation of the Wii Wario Land: Shake It! You shake the phone to make Wario shake, drag to aim, and the game fills wide screens without stretching. First release, so expect visual bugs and slowdowns. Bring your own USA disc.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wario%20Land%20-%20Shake%20It%21%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wario%20Land%20-%20Shake%20It%21%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Wario Land: Shake It!. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-21",
+      "release_date": "2026-11-21"
+    },
+    {
+      "id": "sonic-4-episode-1-recompiled",
+      "name": "Sonic the Hedgehog 4: Episode I",
+      "game": "Sonic the Hedgehog 4: Episode I",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.0.0",
+      "status": "In Development",
+      "author": "GustavoCaruzoGoncalves",
+      "repo": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "repo_url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+      "apk_url": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.4.episode.1.recompiled%22%2C%22url%22%3A%22https%3A//github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled%22%2C%22author%22%3A%22GustavoCaruzoGoncalves%22%2C%22name%22%3A%22Sonic%20the%20Hedgehog%204%3A%20Episode%20I%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xbox 360 retail game files required",
+      "blurb": "An early ReXGlue recompilation of the Xbox 360 Sonic 4: Episode I, built for Android first. It boots, reaches the menus and plays Splash Hill Zone on a POCO F7, but stutter, heat and crashes are still open. Source only, so you build it yourself from your own copy.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2500,
+      "stars": 120,
+      "cover": "https://droidports.com/og/games/sonic-4-episode-1-recompiled.png?v=bfabec7511",
+      "hero": "https://droidports.com/og/games/sonic-4-episode-1-recompiled.png?v=bfabec7511",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Sonic the Hedgehog 4: Episode I. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (مشروع قيد التطوير المستمر).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-15",
+      "release_date": "2026-11-15"
+    },
+    {
+      "id": "2014-fifa-world-cup-brazil",
+      "name": "2014 FIFA World Cup Brazil",
+      "game": "2014 FIFA World Cup Brazil",
+      "origin": "x360",
+      "type": "Native Source Port",
+      "version": "v0.3",
+      "status": "Active Alpha",
+      "author": "viverdonck-star",
+      "repo": "viverdonck-star/fifaworldcup14android",
+      "repo_url": "https://github.com/viverdonck-star/fifaworldcup14android",
+      "apk_url": "https://github.com/viverdonck-star/fifaworldcup14android/releases/tag/v0.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.2014.fifa.world.cup.brazil%22%2C%22url%22%3A%22https%3A//github.com/viverdonck-star/fifaworldcup14android%22%2C%22author%22%3A%22viverdonck-star%22%2C%22name%22%3A%222014%20FIFA%20World%20Cup%20Brazil%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned 2014 FIFA World Cup Brazil retail game files required",
+      "blurb": "Native ARM64 Android native source port of 2014 FIFA World Cup Brazil (viverdonck-star/fifaworldcup14android). 2014 FIFA World Cup Brazil is a reworked version of FIFA 14 tailored for the world cup event in Brazil.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1969,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//9ee75b09-558a-42e4-ae26-d6bc6937e129.png",
+      "hero": "https://images.launchbox-app.com//9ee75b09-558a-42e4-ae26-d6bc6937e129.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة 2014 FIFA World Cup Brazil. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
+    },
+    {
+      "id": "animal-crossing-new-horizons",
+      "name": "Animal Crossing: New Horizons",
+      "game": "Animal Crossing: New Horizons",
+      "origin": "switch",
+      "type": "Static Recomp",
+      "version": "0.7.0",
+      "status": "Verified Playable",
+      "author": "Nycolazs",
+      "repo": "Nycolazs/ACNHRecomp",
+      "repo_url": "https://github.com/Nycolazs/ACNHRecomp",
+      "apk_url": "https://github.com/Nycolazs/ACNHRecomp/releases/tag/v0.8.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.animal.crossing.new.horizons%22%2C%22url%22%3A%22https%3A//github.com/Nycolazs/ACNHRecomp%22%2C%22author%22%3A%22Nycolazs%22%2C%22name%22%3A%22Animal%20Crossing%3A%20New%20Horizons%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Animal Crossing: New Horizons retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Animal Crossing: New Horizons (Nycolazs/ACNHRecomp). Animal Crossing: New Horizons is a life simulation video game developed and published by Nintendo for the Nintendo Switch console.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 5120,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//df4028f7-c176-4761-b775-b389961683da.jpg",
+      "hero": "https://images.launchbox-app.com//df4028f7-c176-4761-b775-b389961683da.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Animal Crossing: New Horizons. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "asura-s-wrath",
+      "name": "Asura's Wrath",
+      "game": "Asura's Wrath",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v0.3.1.2",
+      "status": "Active Alpha",
+      "author": "pauloubirajara",
+      "repo": "PauloUbirajara/asuras-wrath-recomp",
+      "repo_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp",
+      "apk_url": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/tag/v0.3.1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.asura.s.wrath%22%2C%22url%22%3A%22https%3A//github.com/PauloUbirajara/asuras-wrath-recomp%22%2C%22author%22%3A%22pauloubirajara%22%2C%22name%22%3A%22Asura%27s%20Wrath%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Asura's Wrath retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Asura's Wrath (PauloUbirajara/asuras-wrath-recomp). Asura's Wrath is an action game in which players take on the role of the demigod Asura, and take on his quest for justice and revenge against the divine powers that cast...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2609,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//5b0a005d-a47a-491f-87a4-61a45c0104df.jpg",
+      "hero": "https://images.launchbox-app.com//5b0a005d-a47a-491f-87a4-61a45c0104df.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Asura's Wrath. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-09-11",
+      "release_date": "2026-09-11"
+    },
+    {
+      "id": "beats-of-rage",
+      "name": "Beats of Rage",
+      "game": "Beats of Rage",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v7533",
+      "status": "Verified Playable",
+      "author": "DCurrent",
+      "repo": "DCurrent/openbor",
+      "repo_url": "https://github.com/DCurrent/openbor",
+      "apk_url": "https://github.com/DCurrent/openbor/releases/tag/v7533",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.beats.of.rage%22%2C%22url%22%3A%22https%3A//github.com/DCurrent/openbor%22%2C%22author%22%3A%22DCurrent%22%2C%22name%22%3A%22Beats%20of%20Rage%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Beats of Rage retail game files required",
+      "blurb": "Native ARM64 Android native source port of Beats of Rage (DCurrent/openbor).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 12227,
+      "stars": 1286,
+      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hsu_at_2018_Los_Angeles_Comic_Con.jpg/960px-Hsu_at_2018_Los_Angeles_Comic_Con.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hsu_at_2018_Los_Angeles_Comic_Con.jpg/960px-Hsu_at_2018_Los_Angeles_Comic_Con.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Beats of Rage. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2024-01-01",
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": "burnout-revenge",
+      "name": "Burnout Revenge",
+      "game": "Burnout Revenge",
+      "origin": "x360",
+      "type": "Native Source Port",
+      "version": "v0.4.10",
+      "status": "Active Alpha",
+      "author": "shipa-2",
+      "repo": "shipa-2/Xerenge",
+      "repo_url": "https://github.com/shipa-2/Xerenge",
+      "apk_url": "https://github.com/shipa-2/Xerenge/releases/tag/v0.4.10",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.burnout.revenge%22%2C%22url%22%3A%22https%3A//github.com/shipa-2/Xerenge%22%2C%22author%22%3A%22shipa-2%22%2C%22name%22%3A%22Burnout%20Revenge%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Burnout Revenge retail game files required",
+      "blurb": "Native ARM64 Android native source port of Burnout Revenge (shipa-2/Xerenge). This time it's not about winning. It's not about riding on dubs or gaudy neon lights. It's about an utter disregard for the rules of road and total domination.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 9314,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//5d9307a3-fe12-4aff-85d9-ce959b3e95ee.jpg",
+      "hero": "https://images.launchbox-app.com//5d9307a3-fe12-4aff-85d9-ce959b3e95ee.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Burnout Revenge. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
+    },
+    {
+      "id": "casualties-unknown",
+      "name": "Casualties: Unknown",
+      "game": "Casualties: Unknown",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "CA_v6.6.0_hotfix",
+      "status": "Verified Playable",
+      "author": "noxproductions",
+      "repo": "NoxProductions/Casualties_Android",
+      "repo_url": "https://github.com/NoxProductions/Casualties_Android",
+      "apk_url": "https://github.com/NoxProductions/Casualties_Android/releases/tag/CA_v6.6.0_hotfix",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.casualties.unknown%22%2C%22url%22%3A%22https%3A//github.com/NoxProductions/Casualties_Android%22%2C%22author%22%3A%22noxproductions%22%2C%22name%22%3A%22Casualties%3A%20Unknown%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Casualties: Unknown retail game files required",
+      "blurb": "Native ARM64 Android native source port of Casualties: Unknown (NoxProductions/Casualties_Android). Casualties: Unknown is an unforgiving cave-exploration survival simulator. Your captors have tasked you with retrieving lost cargo on a foreign planet, explore its 11 layers...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 14254,
+      "stars": 20,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1792136865",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1792136865",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Casualties: Unknown. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
+    },
+    {
+      "id": "crash-of-the-titans",
+      "name": "Crash of the Titans",
+      "game": "Crash of the Titans",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v1.10.1",
+      "status": "Active Alpha",
+      "author": "vitomiguelf",
+      "repo": "VitoMiguelF/crashott-pc",
+      "repo_url": "https://github.com/VitoMiguelF/crashott-pc",
+      "apk_url": "https://github.com/VitoMiguelF/crashott-pc/releases/tag/v1.10.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.crash.of.the.titans%22%2C%22url%22%3A%22https%3A//github.com/VitoMiguelF/crashott-pc%22%2C%22author%22%3A%22vitomiguelf%22%2C%22name%22%3A%22Crash%20of%20the%20Titans%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Crash of the Titans retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Crash of the Titans (VitoMiguelF/crashott-pc).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 145,
+      "cover": "https://upload.wikimedia.org/wikipedia/en/9/98/Crash_of_the_Titans_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hero": "https://upload.wikimedia.org/wikipedia/en/9/98/Crash_of_the_Titans_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Crash of the Titans. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-31",
+      "release_date": "2026-10-31"
+    },
+    {
+      "id": "diablo-ii-lord-of-destruction",
+      "name": "Diablo II: Lord of Destruction",
+      "game": "Diablo II: Lord of Destruction",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v1.5.4",
+      "status": "Verified Playable",
+      "author": "n1v0k",
+      "repo": "N1v0k/D2Android-Releases",
+      "repo_url": "https://github.com/N1v0k/D2Android-Releases",
+      "apk_url": "https://github.com/N1v0k/D2Android-Releases/releases/tag/v1.5.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.diablo.ii.lord.of.destruction%22%2C%22url%22%3A%22https%3A//github.com/N1v0k/D2Android-Releases%22%2C%22author%22%3A%22n1v0k%22%2C%22name%22%3A%22Diablo%20II%3A%20Lord%20of%20Destruction%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Diablo II: Lord of Destruction retail game files required",
+      "blurb": "Native ARM64 Android native source port of Diablo II: Lord of Destruction (N1v0k/D2Android-Releases). After the demonic brothers Diablo and Mephisto were finally defeated, the heroic adventurer who has accomplished that feat returned to the Pandemonium Fortress, summoned...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 8815,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//6859a4c5-93d4-43cf-8b74-b9560f76494a.jpg",
+      "hero": "https://images.launchbox-app.com//6859a4c5-93d4-43cf-8b74-b9560f76494a.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Diablo II: Lord of Destruction. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "donkey-kong-bananza",
+      "name": "Donkey Kong Bananza",
+      "game": "Donkey Kong Bananza",
+      "origin": "switch",
+      "type": "Native Source Port",
+      "version": "v0.1.5",
+      "status": "Active Alpha",
+      "author": "moceure",
+      "repo": "moceure/BananaNative",
+      "repo_url": "https://github.com/moceure/BananaNative",
+      "apk_url": "https://github.com/moceure/BananaNative/releases/tag/v0.1.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.donkey.kong.bananza%22%2C%22url%22%3A%22https%3A//github.com/moceure/BananaNative%22%2C%22author%22%3A%22moceure%22%2C%22name%22%3A%22Donkey%20Kong%20Bananza%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Donkey Kong Bananza retail game files required",
+      "blurb": "Native ARM64 Android native source port of Donkey Kong Bananza (moceure/BananaNative). Donkey Kong and His New Partner Pauline Smash, Bash, Climb and Sing Their Way Through a Brand-New 3D Platforming Action Adventure.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 19450,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//991fd827-5f47-47ee-a400-4c6f22266b4f.jpg",
+      "hero": "https://images.launchbox-app.com//991fd827-5f47-47ee-a400-4c6f22266b4f.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Donkey Kong Bananza. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "downhill-domination",
+      "name": "Downhill Domination",
+      "game": "Downhill Domination",
+      "origin": "ps2",
+      "type": "Native Source Port",
+      "version": "v0.7.11",
+      "status": "Verified Playable",
+      "author": "skuza-oss",
+      "repo": "skuza-oss/downhill-revived",
+      "repo_url": "https://github.com/skuza-oss/downhill-revived",
+      "apk_url": "https://github.com/skuza-oss/downhill-revived/releases/tag/v0.7.12",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.downhill.domination%22%2C%22url%22%3A%22https%3A//github.com/skuza-oss/downhill-revived%22%2C%22author%22%3A%22skuza-oss%22%2C%22name%22%3A%22Downhill%20Domination%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Downhill Domination retail game files required",
+      "blurb": "Native ARM64 Android native source port of Downhill Domination (skuza-oss/downhill-revived). Downhill Domination is a video game based on a fictional racing event with fictional racers mixed with a few unlockable professional racers.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 19592,
+      "stars": 167,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Downhill%20Domination%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Downhill%20Domination%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Downhill Domination. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "earthbound",
+      "name": "EarthBound",
+      "game": "EarthBound",
+      "origin": "snes",
+      "type": "Native Source Port",
+      "version": "v1.0.18",
+      "status": "Active Alpha",
+      "author": "rages4calm",
+      "repo": "rages4calm/earthbound-companion",
+      "repo_url": "https://github.com/rages4calm/earthbound-companion",
+      "apk_url": "https://github.com/rages4calm/earthbound-companion/releases/tag/v0.5.0-ports-preview.29",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.earthbound%22%2C%22url%22%3A%22https%3A//github.com/rages4calm/earthbound-companion%22%2C%22author%22%3A%22rages4calm%22%2C%22name%22%3A%22EarthBound%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned EarthBound retail game files required",
+      "blurb": "Native ARM64 Android native source port of EarthBound (rages4calm/earthbound-companion).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 44,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/EarthBound%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/EarthBound%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة EarthBound. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
+    },
+    {
+      "id": "f-zero-x",
+      "name": "F-Zero X",
+      "game": "F-Zero X",
+      "origin": "n64",
+      "type": "Native Source Port",
+      "version": "1.2.2",
+      "status": "Verified Playable",
+      "author": "Zorkats",
+      "repo": "Zorkats/G-Diffuser",
+      "repo_url": "https://github.com/Zorkats/G-Diffuser",
+      "apk_url": "https://github.com/Zorkats/G-Diffuser/releases/tag/nightly",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.f.zero.x%22%2C%22url%22%3A%22https%3A//github.com/Zorkats/G-Diffuser%22%2C%22author%22%3A%22Zorkats%22%2C%22name%22%3A%22F-Zero%20X%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned F-Zero X retail game files required",
+      "blurb": "Native ARM64 Android native source port of F-Zero X (Zorkats/G-Diffuser). It's you against 29 other machines competing for the title of F-Zero X Champion. You're racing at speeds of over 1,000 km/h high above the atmosphere.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 320,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/F-Zero%20X%20%28USA%29%20%28Beta%29%20%28The%20Legend%20of%20Zelda%20Ocarina%20of%20Time%20Overdump%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/F-Zero%20X%20%28USA%29%20%28Beta%29%20%28The%20Legend%20of%20Zelda%20Ocarina%20of%20Time%20Overdump%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة F-Zero X. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
+    },
+    {
+      "id": "god-of-war-chains-of-olympus",
+      "name": "God of War: Chains of Olympus",
+      "game": "God of War: Chains of Olympus",
+      "origin": "psp",
+      "type": "Native Source Port",
+      "version": "v0.1.0",
+      "status": "Active Alpha",
+      "author": "arnaldolima1",
+      "repo": "arnaldolima1/gow-chains-of-olympus-pc",
+      "repo_url": "https://github.com/arnaldolima1/gow-chains-of-olympus-pc",
+      "apk_url": "https://github.com/arnaldolima1/gow-chains-of-olympus-pc/releases/tag/v0.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.god.of.war.chains.of.olympus%22%2C%22url%22%3A%22https%3A//github.com/arnaldolima1/gow-chains-of-olympus-pc%22%2C%22author%22%3A%22arnaldolima1%22%2C%22name%22%3A%22God%20of%20War%3A%20Chains%20of%20Olympus%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned God of War: Chains of Olympus retail game files required",
+      "blurb": "Native ARM64 Android native source port of God of War: Chains of Olympus (arnaldolima1/gow-chains-of-olympus-pc). The game is set in Ancient Greece and loosely based on its mythology. The player controls Kratos, a Spartan warrior in the service of the Olympian Gods.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1790,
+      "stars": 44,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/God%20of%20War%20-%20Chains%20of%20Olympus%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/God%20of%20War%20-%20Chains%20of%20Olympus%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة God of War: Chains of Olympus. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
+    },
+    {
+      "id": "god-of-war-ghost-of-sparta",
+      "name": "God of War: Ghost of Sparta",
+      "game": "God of War: Ghost of Sparta",
+      "origin": "psp",
+      "type": "Native Source Port",
+      "version": "v0.1.8",
+      "status": "Active Alpha",
+      "author": "arnaldolima1",
+      "repo": "arnaldolima1/gow-ghost-of-sparta-pc",
+      "repo_url": "https://github.com/arnaldolima1/gow-ghost-of-sparta-pc",
+      "apk_url": "https://github.com/arnaldolima1/gow-ghost-of-sparta-pc/releases/tag/v0.1.8",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.god.of.war.ghost.of.sparta%22%2C%22url%22%3A%22https%3A//github.com/arnaldolima1/gow-ghost-of-sparta-pc%22%2C%22author%22%3A%22arnaldolima1%22%2C%22name%22%3A%22God%20of%20War%3A%20Ghost%20of%20Sparta%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned God of War: Ghost of Sparta retail game files required",
+      "blurb": "Native ARM64 Android native source port of God of War: Ghost of Sparta (arnaldolima1/gow-ghost-of-sparta-pc). Set in the realm of Greek mythology, God of War: Ghost of Sparta is a single-player game that allows players to take on the powerful role of Spartan warrior Kratos.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 4068,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/God%20of%20War%20-%20Ghost%20of%20Sparta%20%28USA%29%20%28En%2CFr%2CEs%29%20%28v2.00%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/God%20of%20War%20-%20Ghost%20of%20Sparta%20%28USA%29%20%28En%2CFr%2CEs%29%20%28v2.00%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة God of War: Ghost of Sparta. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
+    },
+    {
+      "id": "infamous-second-son",
+      "name": "inFAMOUS Second Son",
+      "game": "inFAMOUS Second Son",
+      "origin": "ps4",
+      "type": "Native Source Port",
+      "version": "v0.2-Android-Bionic",
+      "status": "Active Alpha",
+      "author": "erickmendes22",
+      "repo": "erickmendes22/iss_android",
+      "repo_url": "https://github.com/erickmendes22/iss_android",
+      "apk_url": "https://github.com/erickmendes22/iss_android/releases/tag/v0.2-Android-Bionic",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.infamous.second.son%22%2C%22url%22%3A%22https%3A//github.com/erickmendes22/iss_android%22%2C%22author%22%3A%22erickmendes22%22%2C%22name%22%3A%22inFAMOUS%20Second%20Son%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Need Rom (CUSA00223)",
+      "blurb": "Native ARM64 Android native source port of inFAMOUS Second Son (erickmendes22/iss_android). inFAMOUS Second Son brings you an action adventure game where, surrounded by a society that fears them, superhumans are ruthlessly hunted down and caged by the...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 6073,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//726e5256-cfa2-4ff4-b67f-2cd086414b3b.jpg",
+      "hero": "https://images.launchbox-app.com//726e5256-cfa2-4ff4-b67f-2cd086414b3b.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة inFAMOUS Second Son. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-25",
+      "release_date": "2026-10-25"
+    },
+    {
+      "id": "katawa-shoujo",
+      "name": "Katawa Shoujo",
+      "game": "Katawa Shoujo",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v2.0.5",
+      "status": "Verified Playable",
+      "author": "fleetingheart",
+      "repo": "fleetingheart/ksre",
+      "repo_url": "https://github.com/fleetingheart/ksre",
+      "apk_url": "https://github.com/fleetingheart/ksre/releases/tag/v2.0.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.katawa.shoujo%22%2C%22url%22%3A%22https%3A//github.com/fleetingheart/ksre%22%2C%22author%22%3A%22fleetingheart%22%2C%22name%22%3A%22Katawa%20Shoujo%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Katawa Shoujo retail game files required",
+      "blurb": "Native ARM64 Android native source port of Katawa Shoujo (fleetingheart/ksre). Katawa Shoujo is a romantic visual novel set in the fictional Japanese Yamaku High School for disabled children. Hisao's congenital heart defect forces him to move to a new school. Despite his...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 24914,
+      "stars": 125,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068300/header.jpg?t=1771131019",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3068300/header.jpg?t=1771131019",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Katawa Shoujo. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-09-26",
+      "release_date": "2026-09-26"
+    },
+    {
+      "id": "lego-batman-the-videogame",
+      "name": "LEGO Batman: The Videogame",
+      "game": "LEGO Batman: The Videogame",
+      "origin": "nds",
+      "type": "Native Source Port",
+      "version": "0.1.9",
+      "status": "Active Alpha",
+      "author": "ttom795",
+      "repo": "ttom795/LBM_Android",
+      "repo_url": "https://github.com/ttom795/LBM_Android",
+      "apk_url": "https://github.com/ttom795/LBM_Android/releases/tag/0.1.9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.lego.batman.the.videogame%22%2C%22url%22%3A%22https%3A//github.com/ttom795/LBM_Android%22%2C%22author%22%3A%22ttom795%22%2C%22name%22%3A%22LEGO%20Batman%3A%20The%20Videogame%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned LEGO Batman: The Videogame retail game files required",
+      "blurb": "Native ARM64 Android native source port of LEGO Batman: The Videogame (ttom795/LBM_Android). When all the villains in Arkham Asylum team up and break loose, only the dynamic duo is bold enough to take them on to save Gotham City. The fun of LEGO, the drama of Batman and the...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1319,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/LEGO%20Batman%20-%20The%20Videogame%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/LEGO%20Batman%20-%20The%20Videogame%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة LEGO Batman: The Videogame. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
+    },
+    {
+      "id": "mario-kart-8-deluxe",
+      "name": "Mario Kart 8 Deluxe",
+      "game": "Mario Kart 8 Deluxe",
+      "origin": "switch",
+      "type": "Native Source Port",
+      "version": "v0.3.2",
+      "status": "Active Alpha",
+      "author": "shenbolado1",
+      "repo": "shenbolado1/MK8D-Launcher",
+      "repo_url": "https://github.com/shenbolado1/MK8D-Launcher",
+      "apk_url": "https://github.com/shenbolado1/MK8D-Launcher/releases/tag/v0.3.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.mario.kart.8.deluxe%22%2C%22url%22%3A%22https%3A//github.com/shenbolado1/MK8D-Launcher%22%2C%22author%22%3A%22shenbolado1%22%2C%22name%22%3A%22Mario%20Kart%208%20Deluxe%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Mario Kart 8 Deluxe retail game files required",
+      "blurb": "Native ARM64 Android native source port of Mario Kart 8 Deluxe (shenbolado1/MK8D-Launcher). Hit the road with the definitive version of Mario Kart 8 and play anytime, anywhere!",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 6265,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//ce8597d3-fc3a-4a0e-8e92-9af9533d8652.jpg",
+      "hero": "https://images.launchbox-app.com//ce8597d3-fc3a-4a0e-8e92-9af9533d8652.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Mario Kart 8 Deluxe. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-01",
+      "release_date": "2026-11-01"
+    },
+    {
+      "id": "metal-gear-rising-revengeance",
+      "name": "Metal Gear Rising: Revengeance",
+      "game": "Metal Gear Rising: Revengeance",
+      "origin": "x360",
+      "type": "Native Source Port",
+      "version": "v1.2",
+      "status": "Verified Playable",
+      "author": "dfdx047",
+      "repo": "dfdx047/Zandatsu",
+      "repo_url": "https://github.com/dfdx047/Zandatsu",
+      "apk_url": "https://github.com/dfdx047/Zandatsu/releases/tag/v1.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.metal.gear.rising.revengeance%22%2C%22url%22%3A%22https%3A//github.com/dfdx047/Zandatsu%22%2C%22author%22%3A%22dfdx047%22%2C%22name%22%3A%22Metal%20Gear%20Rising%3A%20Revengeance%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Metal Gear Rising: Revengeance retail game files required",
+      "blurb": "Native ARM64 Android native source port of Metal Gear Rising: Revengeance (dfdx047/Zandatsu). METAL GEAR RISING: REVENGEANCE takes the renowned METAL GEAR franchise into exciting new territory by focusing on delivering an all-new action experience unlike anything...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 22318,
+      "stars": 20,
+      "cover": "https://gamesdb-images.launchbox.gg/r2_5d472f7f-fe3b-4cc1-9dcf-13455d7e717a.jpg",
+      "hero": "https://gamesdb-images.launchbox.gg/r2_5d472f7f-fe3b-4cc1-9dcf-13455d7e717a.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Metal Gear Rising: Revengeance. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
+    },
+    {
+      "id": "metal-gear-solid-2-sons-of-liberty-hd",
+      "name": "Metal Gear Solid 2: Sons of Liberty HD",
+      "game": "Metal Gear Solid 2: Sons of Liberty HD",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "beta3",
+      "status": "Active Alpha",
+      "author": "luisxl15",
+      "repo": "luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android",
+      "repo_url": "https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android",
+      "apk_url": "https://github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android/releases/tag/beta3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.metal.gear.solid.2.sons.of.liberty.hd%22%2C%22url%22%3A%22https%3A//github.com/luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android%22%2C%22author%22%3A%22luisxl15%22%2C%22name%22%3A%22Metal%20Gear%20Solid%202%3A%20Sons%20of%20Liberty%20HD%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Metal Gear Solid 2: Sons of Liberty HD retail game files required",
+      "blurb": "Native ARM64 Android native source port of Metal Gear Solid 2: Sons of Liberty HD (luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android). Technological data on the nuclear-armed walking tank, Metal Gear, leaks onto the black market.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 3967,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//dbafcc6f-c3e4-4e68-8246-1e11355ef93c.jpg",
+      "hero": "https://images.launchbox-app.com//dbafcc6f-c3e4-4e68-8246-1e11355ef93c.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Metal Gear Solid 2: Sons of Liberty HD. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-24",
+      "release_date": "2026-10-24"
+    },
+    {
+      "id": "metroid-prime-2-echoes",
+      "name": "Metroid Prime 2: Echoes",
+      "game": "Metroid Prime 2: Echoes",
+      "origin": "gc",
+      "type": "Native Source Port",
+      "version": "v0.11.0",
+      "status": "Active Alpha",
+      "author": "Odrannnn",
+      "repo": "Odrannnn/MetroidPrime2Port",
+      "repo_url": "https://github.com/Odrannnn/MetroidPrime2Port",
+      "apk_url": "https://github.com/Odrannnn/MetroidPrime2Port/releases/tag/v0.12.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.metroid.prime.2.echoes%22%2C%22url%22%3A%22https%3A//github.com/Odrannnn/MetroidPrime2Port%22%2C%22author%22%3A%22Odrannnn%22%2C%22name%22%3A%22Metroid%20Prime%202%3A%20Echoes%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Metroid Prime 2: Echoes retail game files required",
+      "blurb": "Native ARM64 Android native source port of Metroid Prime 2: Echoes (Odrannnn/MetroidPrime2Port). The sequel to Metroid Prime puts you in the role of bounty hunter Samus Aran once again.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 4593,
+      "stars": 246,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Metroid%20Prime%202%20-%20Echoes%20%28USA%29%20%28Bonus%20Disc%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Metroid%20Prime%202%20-%20Echoes%20%28USA%29%20%28Bonus%20Disc%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Metroid Prime 2: Echoes. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "metroid-samus-returns",
+      "name": "Metroid: Samus Returns",
+      "game": "Metroid: Samus Returns",
+      "origin": "3ds",
+      "type": "Native Source Port",
+      "version": "v2.0.2",
+      "status": "Active Alpha",
+      "author": "gminustwo",
+      "repo": "gminustwo/msr2ds",
+      "repo_url": "https://github.com/gminustwo/msr2ds",
+      "apk_url": "https://github.com/gminustwo/msr2ds/releases/tag/v2.0.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.metroid.samus.returns%22%2C%22url%22%3A%22https%3A//github.com/gminustwo/msr2ds%22%2C%22author%22%3A%22gminustwo%22%2C%22name%22%3A%22Metroid%3A%20Samus%20Returns%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Metroid: Samus Returns retail game files required",
+      "blurb": "Native ARM64 Android native source port of Metroid: Samus Returns (gminustwo/msr2ds).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 232,
+      "cover": "https://cdn2.steamgriddb.com/grid/e1c21364530057bc884be07f32491acc.png",
+      "hero": "https://cdn2.steamgriddb.com/grid/e1c21364530057bc884be07f32491acc.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Metroid: Samus Returns. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "midnight-club-3-dub-edition",
+      "name": "Midnight Club 3: DUB Edition",
+      "game": "Midnight Club 3: DUB Edition",
+      "origin": "ps2",
+      "type": "Native Source Port",
+      "version": "v1.1.0",
+      "status": "Verified Playable",
+      "author": "laureladastra",
+      "repo": "laureladastra/mcdub3-nx",
+      "repo_url": "https://github.com/laureladastra/mcdub3-nx",
+      "apk_url": "https://github.com/laureladastra/mcdub3-nx/releases/tag/v1.1.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.midnight.club.3.dub.edition%22%2C%22url%22%3A%22https%3A//github.com/laureladastra/mcdub3-nx%22%2C%22author%22%3A%22laureladastra%22%2C%22name%22%3A%22Midnight%20Club%203%3A%20DUB%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Midnight Club 3: DUB Edition retail game files required",
+      "blurb": "Native ARM64 Android native source port of Midnight Club 3: DUB Edition (laureladastra/mcdub3-nx).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 98,
+      "cover": "https://images.launchbox-app.com//47c5ed88-b731-429e-b159-96f26821255f.jpg",
+      "hero": "https://images.launchbox-app.com//47c5ed88-b731-429e-b159-96f26821255f.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Midnight Club 3: DUB Edition. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "game": "Minecraft",
+      "origin": "wiiu",
+      "type": "Native Source Port",
+      "version": "End_of_an_era",
+      "status": "Verified Playable",
+      "author": "avanger10",
+      "repo": "avanger10/Minecraft-4J",
+      "repo_url": "https://github.com/avanger10/Minecraft-4J",
+      "apk_url": "https://github.com/avanger10/Minecraft-4J/releases/tag/1.9.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.minecraft%22%2C%22url%22%3A%22https%3A//github.com/avanger10/Minecraft-4J%22%2C%22author%22%3A%22avanger10%22%2C%22name%22%3A%22Minecraft%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Minecraft retail game files required",
+      "blurb": "Native ARM64 Android native source port of Minecraft (avanger10/Minecraft-4J). Minecraft is a sandbox video game originally created by Swedish programmer Markus \"Notch\" Persson and later developed and published by Mojang.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1969,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//37572e97-2f01-44ee-9bc7-e55289067d1f.png",
+      "hero": "https://images.launchbox-app.com//37572e97-2f01-44ee-9bc7-e55289067d1f.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Minecraft. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-07",
+      "release_date": "2026-11-07"
+    },
+    {
+      "id": "minecraft-java-edition",
+      "name": "Minecraft Java Edition",
+      "game": "Minecraft Java Edition",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "1.1.7",
+      "status": "Verified Playable",
+      "author": "angelauramc",
+      "repo": "AngelAuraMC/Amethyst-Android",
+      "repo_url": "https://github.com/AngelAuraMC/Amethyst-Android",
+      "apk_url": "https://github.com/AngelAuraMC/Amethyst-Android/releases/tag/1.1.7",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.minecraft.java.edition%22%2C%22url%22%3A%22https%3A//github.com/AngelAuraMC/Amethyst-Android%22%2C%22author%22%3A%22angelauramc%22%2C%22name%22%3A%22Minecraft%20Java%20Edition%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Minecraft Java Edition retail game files required",
+      "blurb": "Native ARM64 Android native source port of Minecraft Java Edition (AngelAuraMC/Amethyst-Android). Minecraft is a 2011 sandbox game developed and published by Mojang Studios for Windows.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 193911,
+      "stars": 2401,
+      "cover": "https://images.launchbox-app.com//11ded2cc-d1b4-4f2d-b9e7-c9ff5a56d16d.jpg",
+      "hero": "https://images.launchbox-app.com//11ded2cc-d1b4-4f2d-b9e7-c9ff5a56d16d.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Minecraft Java Edition. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-07-31",
+      "release_date": "2026-07-31"
+    },
+    {
+      "id": "monster-hunter-portable-3rd-hd-ver",
+      "name": "Monster Hunter Portable 3rd HD Ver.",
+      "game": "Monster Hunter Portable 3rd HD Ver.",
+      "origin": "psp",
+      "type": "Native Source Port",
+      "version": "v0.7.5",
+      "status": "Verified Playable",
+      "author": "teamgdb",
+      "repo": "TeamGDB/Yakumo",
+      "repo_url": "https://github.com/TeamGDB/Yakumo",
+      "apk_url": "https://github.com/TeamGDB/Yakumo/releases/tag/v0.7.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.monster.hunter.portable.3rd.hd.ver%22%2C%22url%22%3A%22https%3A//github.com/TeamGDB/Yakumo%22%2C%22author%22%3A%22teamgdb%22%2C%22name%22%3A%22Monster%20Hunter%20Portable%203rd%20HD%20Ver.%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Monster Hunter Portable 3rd HD Ver. retail game files required",
+      "blurb": "Native ARM64 Android native source port of Monster Hunter Portable 3rd HD Ver. (TeamGDB/Yakumo). Monster Hunter Portable 3rd HD is a 2011 high-definition remaster of the 2010 PSP action-RPG, released for the PlayStation 3 in Japan.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 25327,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//d2fbcefa-c27e-4d3c-a22f-31c4fe7da085.png",
+      "hero": "https://images.launchbox-app.com//d2fbcefa-c27e-4d3c-a22f-31c4fe7da085.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Monster Hunter Portable 3rd HD Ver.. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-13",
+      "release_date": "2026-10-13"
+    },
+    {
+      "id": "muscle-march",
+      "name": "Muscle March",
+      "game": "Muscle March",
+      "origin": "wii",
+      "type": "Static Recomp",
+      "version": "v0.1.0-beta.5",
+      "status": "Active Alpha",
+      "author": "tmcleroy",
+      "repo": "tmcleroy/muscle-march-recomp",
+      "repo_url": "https://github.com/tmcleroy/muscle-march-recomp",
+      "apk_url": "https://github.com/tmcleroy/muscle-march-recomp/releases/tag/v0.1.0-beta.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.muscle.march%22%2C%22url%22%3A%22https%3A//github.com/tmcleroy/muscle-march-recomp%22%2C%22author%22%3A%22tmcleroy%22%2C%22name%22%3A%22Muscle%20March%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Muscle March retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Muscle March (tmcleroy/muscle-march-recomp). Muscle March is a quirky Japanese action game stuffed full of macho bodybuilders.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Muscle%20March%20%28USA%29%20%28WiiWare%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Muscle%20March%20%28USA%29%20%28WiiWare%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Muscle March. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-15",
+      "release_date": "2026-10-15"
+    },
+    {
+      "id": "osu",
+      "name": "osu!",
+      "game": "osu!",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "2026.1026.0-tachyon",
+      "status": "Verified Playable",
+      "author": "ppy",
+      "repo": "ppy/osu",
+      "repo_url": "https://github.com/ppy/osu",
+      "apk_url": "https://github.com/ppy/osu/releases/tag/2026.1026.0-tachyon",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.osu%22%2C%22url%22%3A%22https%3A//github.com/ppy/osu%22%2C%22author%22%3A%22ppy%22%2C%22name%22%3A%22osu%21%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned osu! retail game files required",
+      "blurb": "Native ARM64 Android native source port of osu! (ppy/osu).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 279720,
+      "stars": 20,
+      "cover": "https://cdn2.steamgriddb.com/grid/79bd2e9fd8400fb610d59e4f0e1019f3.png",
+      "hero": "https://cdn2.steamgriddb.com/grid/79bd2e9fd8400fb610d59e4f0e1019f3.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة osu!. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-26",
+      "release_date": "2026-10-26"
+    },
+    {
+      "id": "peggle",
+      "name": "Peggle",
+      "game": "Peggle",
+      "origin": "apple_arcade",
+      "type": "Native Source Port",
+      "version": "1.1.1",
+      "status": "Verified Playable",
+      "author": "aidrum",
+      "repo": "aidrum/peggle-enhanced",
+      "repo_url": "https://github.com/aidrum/peggle-enhanced",
+      "apk_url": "https://github.com/aidrum/peggle-enhanced/releases/tag/1.1.1-prerelease%2B9",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.peggle%22%2C%22url%22%3A%22https%3A//github.com/aidrum/peggle-enhanced%22%2C%22author%22%3A%22aidrum%22%2C%22name%22%3A%22Peggle%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Peggle retail game files required",
+      "blurb": "Native ARM64 Android native source port of Peggle (aidrum/peggle-enhanced). In Peggle the player's objective is to clear out all the orange pegs on the screen.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 948,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//8a992877-fd11-4231-b4b8-3fb52d95cbf9.png",
+      "hero": "https://images.launchbox-app.com//8a992877-fd11-4231-b4b8-3fb52d95cbf9.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Peggle. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-02",
+      "release_date": "2026-11-02"
+    },
+    {
+      "id": "persona-5-royal",
+      "name": "Persona 5 Royal",
+      "game": "Persona 5 Royal",
+      "origin": "switch",
+      "type": "Native Source Port",
+      "version": "v0.5.5",
+      "status": "Verified Playable",
+      "author": "Brandon04Gonzalez",
+      "repo": "Brandon04Gonzalez/p5r-android",
+      "repo_url": "https://github.com/Brandon04Gonzalez/p5r-android",
+      "apk_url": "https://github.com/Brandon04Gonzalez/p5r-android/releases/tag/v0.5.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.persona.5.royal%22%2C%22url%22%3A%22https%3A//github.com/Brandon04Gonzalez/p5r-android%22%2C%22author%22%3A%22Brandon04Gonzalez%22%2C%22name%22%3A%22Persona%205%20Royal%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Persona 5 Royal retail game files required",
+      "blurb": "Native ARM64 Android native source port of Persona 5 Royal (Brandon04Gonzalez/p5r-android). Wear the mask. Reveal your truth. Prepare for an all-new RPG experience in Persona 5 Royal based in the universe of the award-winning series, Persona!",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 16495,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//6c90d1f3-4128-4138-8b2f-5d37baefb949.jpg",
+      "hero": "https://images.launchbox-app.com//6c90d1f3-4128-4138-8b2f-5d37baefb949.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Persona 5 Royal. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-03",
+      "release_date": "2026-11-03"
+    },
+    {
+      "id": "phantasy-star-portable-2-infinity",
+      "name": "Phantasy Star Portable 2 Infinity",
+      "game": "Phantasy Star Portable 2 Infinity",
+      "origin": "psp",
+      "type": "Static Recomp",
+      "version": "android-latest",
+      "status": "Verified Playable",
+      "author": "zmbkilla",
+      "repo": "zmbkilla/PSP2I_Recomp",
+      "repo_url": "https://github.com/zmbkilla/PSP2I_Recomp",
+      "apk_url": "https://github.com/zmbkilla/PSP2I_Recomp/releases/tag/android-latest",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.phantasy.star.portable.2.infinity%22%2C%22url%22%3A%22https%3A//github.com/zmbkilla/PSP2I_Recomp%22%2C%22author%22%3A%22zmbkilla%22%2C%22name%22%3A%22Phantasy%20Star%20Portable%202%20Infinity%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Phantasy Star Portable 2 Infinity retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Phantasy Star Portable 2 Infinity (zmbkilla/PSP2I_Recomp). Phantasy Star Portable 2 Infinity is an Japan-only update to Phantasy Star Portable 2.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Phantasy%20Star%20Portable%202%20Infinity%20%28Japan%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Phantasy%20Star%20Portable%202%20Infinity%20%28Japan%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Phantasy Star Portable 2 Infinity. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
+    },
+    {
+      "id": "plants-vs-zombies-fusion",
+      "name": "Plants Vs Zombies: Fusion",
+      "game": "Plants Vs Zombies: Fusion",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "3.6.1_android",
+      "status": "Verified Playable",
+      "author": "teyliu",
+      "repo": "Teyliu/PVZF-Translation",
+      "repo_url": "https://github.com/Teyliu/PVZF-Translation",
+      "apk_url": "https://github.com/Teyliu/PVZF-Translation/releases/tag/3.6.1_android",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.plants.vs.zombies.fusion%22%2C%22url%22%3A%22https%3A//github.com/Teyliu/PVZF-Translation%22%2C%22author%22%3A%22teyliu%22%2C%22name%22%3A%22Plants%20Vs%20Zombies%3A%20Fusion%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Plants Vs Zombies: Fusion retail game files required",
+      "blurb": "Native ARM64 Android native source port of Plants Vs Zombies: Fusion (Teyliu/PVZF-Translation). Plants vs. Zombies Fusion is a fan-made game based on Plants vs. Zombies and developed on the Unity engine.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 406808,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//ac14e6e2-fe14-404a-9b22-3dbf0a69a18c.png",
+      "hero": "https://images.launchbox-app.com//ac14e6e2-fe14-404a-9b22-3dbf0a69a18c.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Plants Vs Zombies: Fusion. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-01",
+      "release_date": "2026-10-01"
+    },
+    {
+      "id": "pokemon-shield",
+      "name": "Pokémon Shield",
+      "game": "Pokémon Shield",
+      "origin": "switch",
+      "type": "Native Source Port",
+      "version": "v0.53",
+      "status": "Verified Playable",
+      "author": "simipoB",
+      "repo": "simipoB/Galar-Native-Android",
+      "repo_url": "https://github.com/simipoB/Galar-Native-Android",
+      "apk_url": "https://github.com/simipoB/Galar-Native-Android/releases/tag/v0.53",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokemon.shield%22%2C%22url%22%3A%22https%3A//github.com/simipoB/Galar-Native-Android%22%2C%22author%22%3A%22simipoB%22%2C%22name%22%3A%22Pok%5Cu00e9mon%20Shield%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Pokémon Shield retail game files required",
+      "blurb": "Native ARM64 Android native source port of Pokémon Shield (simipoB/Galar-Native-Android). Begin your adventure as a Pokémon Trainer by choosing one of three new partner Pokémon: Grookey, Scorbunny, or Sobble.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1736,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//923ace18-c09d-42c3-88f5-bc19014d5983.jpg",
+      "hero": "https://images.launchbox-app.com//923ace18-c09d-42c3-88f5-bc19014d5983.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Pokémon Shield. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "pokemon-snap",
+      "name": "Pokemon Snap",
+      "game": "Pokemon Snap",
+      "origin": "n64",
+      "type": "Static Recomp",
+      "version": "v1.1.6",
+      "status": "Verified Playable",
+      "author": "JackandBeans",
+      "repo": "JackandBeans/Snap64Recomp",
+      "repo_url": "https://github.com/JackandBeans/Snap64Recomp",
+      "apk_url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.6",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pokemon.snap%22%2C%22url%22%3A%22https%3A//github.com/JackandBeans/Snap64Recomp%22%2C%22author%22%3A%22JackandBeans%22%2C%22name%22%3A%22Pokemon%20Snap%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Pokemon Snap retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Pokemon Snap (JackandBeans/Snap64Recomp).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 131,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Pokemon%20Snap%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Pokemon%20Snap%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Pokemon Snap. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-23",
+      "release_date": "2026-10-23"
+    },
+    {
+      "id": "pro-evolution-soccer-5",
+      "name": "Pro Evolution Soccer 5",
+      "game": "Pro Evolution Soccer 5",
+      "origin": "xbox",
+      "type": "Native Source Port",
+      "version": "v1.1",
+      "status": "Verified Playable",
+      "author": "datfooldive",
+      "repo": "datfooldive/PES5-Android",
+      "repo_url": "https://github.com/datfooldive/PES5-Android",
+      "apk_url": "https://github.com/datfooldive/PES5-Android/releases/tag/v1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.pro.evolution.soccer.5%22%2C%22url%22%3A%22https%3A//github.com/datfooldive/PES5-Android%22%2C%22author%22%3A%22datfooldive%22%2C%22name%22%3A%22Pro%20Evolution%20Soccer%205%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Pro Evolution Soccer 5 retail game files required",
+      "blurb": "Native ARM64 Android native source port of Pro Evolution Soccer 5 (datfooldive/PES5-Android). Pro Evolution Soccer 5 pushes the franchise one level up towards realism by expanding and improving character moves and control.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 12220,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Pro%20Evolution%20Soccer%205%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Pro%20Evolution%20Soccer%205%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Pro Evolution Soccer 5. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-29",
+      "release_date": "2026-10-29"
+    },
+    {
+      "id": "ratchet-and-clank",
+      "name": "Ratchet & Clank",
+      "game": "Ratchet & Clank",
+      "origin": "ps2",
+      "type": "Native Source Port",
+      "version": "launcher-v1.0.2",
+      "status": "Active Alpha",
+      "author": "OpenRAC",
+      "repo": "OpenRAC/OpenRAC",
+      "repo_url": "https://github.com/OpenRAC/OpenRAC",
+      "apk_url": "https://github.com/OpenRAC/OpenRAC/releases/tag/launcher-dev-develop",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ratchet.and.clank%22%2C%22url%22%3A%22https%3A//github.com/OpenRAC/OpenRAC%22%2C%22author%22%3A%22OpenRAC%22%2C%22name%22%3A%22Ratchet%20%26%20Clank%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Ratchet & Clank retail game files required",
+      "blurb": "Native ARM64 Android native source port of Ratchet & Clank (OpenRAC/OpenRAC). Ratchet & Clank is a platform/adventure game in a similar vein to the 3D versions of the Rayman, Sonic, Mario, or other games.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 1799,
+      "stars": 132,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ratchet%20_%20Clank%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ratchet%20_%20Clank%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Ratchet & Clank. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "ravenfield",
+      "name": "Ravenfield",
+      "game": "Ravenfield",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v0.22",
+      "status": "Active Alpha",
+      "author": "Sp4wnE",
+      "repo": "Sp4wnE/RavenDroid",
+      "repo_url": "https://github.com/Sp4wnE/RavenDroid",
+      "apk_url": "https://github.com/Sp4wnE/RavenDroid/releases/tag/v0.22",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ravenfield%22%2C%22url%22%3A%22https%3A//github.com/Sp4wnE/RavenDroid%22%2C%22author%22%3A%22Sp4wnE%22%2C%22name%22%3A%22Ravenfield%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Ravenfield retail game files required",
+      "blurb": "Native ARM64 Android native source port of Ravenfield (Sp4wnE/RavenDroid). Fight upon the Ravenfield together with your Blue allies! Take down those pesky Reds using helicopters, tanks, guns, and active ragdoll physics!",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1516,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//5640203a-8551-4f0d-81d0-9ce70c666494.jpg",
+      "hero": "https://images.launchbox-app.com//5640203a-8551-4f0d-81d0-9ce70c666494.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Ravenfield. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "sonic-free-riders",
+      "name": "Sonic Free Riders",
+      "game": "Sonic Free Riders",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "v0.10.49",
+      "status": "Active Alpha",
+      "author": "yuutatsubasa",
+      "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+      "repo_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled",
+      "apk_url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.49",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.free.riders%22%2C%22url%22%3A%22https%3A//github.com/YuutaTsubasa/Free-Riders-Recompiled%22%2C%22author%22%3A%22yuutatsubasa%22%2C%22name%22%3A%22Sonic%20Free%20Riders%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Sonic Free Riders retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Sonic Free Riders (YuutaTsubasa/Free-Riders-Recompiled). Jump into the race! Become your favorite Sonic character and use your whole body to twist, turn and jump in this hi-octane game exclusive to Kinect.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2435,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//22029e93-1913-423e-b713-00d87495c3af.jpg",
+      "hero": "https://images.launchbox-app.com//22029e93-1913-423e-b713-00d87495c3af.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Sonic Free Riders. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "sonic-the-hedgehog-2006",
+      "name": "Sonic The Hedgehog (2006)",
+      "game": "Sonic The Hedgehog (2006)",
+      "origin": "x360",
+      "type": "Static Recomp",
+      "version": "Third",
+      "status": "Verified Playable",
+      "author": "Player124413",
+      "repo": "Player124413/MarathonRecomp_android-test-edition",
+      "repo_url": "https://github.com/Player124413/MarathonRecomp_android-test-edition",
+      "apk_url": "https://github.com/Player124413/MarathonRecomp_android-test-edition/releases/tag/Third",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.sonic.the.hedgehog.2006%22%2C%22url%22%3A%22https%3A//github.com/Player124413/MarathonRecomp_android-test-edition%22%2C%22author%22%3A%22Player124413%22%2C%22name%22%3A%22Sonic%20The%20Hedgehog%20%282006%29%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Sonic 2006 ISO",
+      "blurb": "Native ARM64 Android static recomp of Sonic The Hedgehog (2006) (Player124413/MarathonRecomp_android-test-edition). Sonic the Hedgehog is a 2006 platform video game developed by Sonic Team and published by Sega for the PlayStation 3 and Xbox 360.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 10435,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//1cca3f8c-b5b2-45ab-adbc-8fc05e15c16e.jpg",
+      "hero": "https://images.launchbox-app.com//1cca3f8c-b5b2-45ab-adbc-8fc05e15c16e.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Sonic The Hedgehog (2006). تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-08-04",
+      "release_date": "2026-08-04"
+    },
+    {
+      "id": "soulcalibur-ii",
+      "name": "Soulcalibur II",
+      "game": "Soulcalibur II",
+      "origin": "xbox",
+      "type": "Static Recomp",
+      "version": "v0.3.0-beta.1",
+      "status": "Active Alpha",
+      "author": "tmcleroy",
+      "repo": "tmcleroy/soulcalibur2-recomp",
+      "repo_url": "https://github.com/tmcleroy/soulcalibur2-recomp",
+      "apk_url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v0.3.0-beta.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.soulcalibur.ii%22%2C%22url%22%3A%22https%3A//github.com/tmcleroy/soulcalibur2-recomp%22%2C%22author%22%3A%22tmcleroy%22%2C%22name%22%3A%22Soulcalibur%20II%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Soulcalibur II retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Soulcalibur II (tmcleroy/soulcalibur2-recomp).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 127,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Soul%20Calibur%20II%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Soul%20Calibur%20II%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Soulcalibur II. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "spider-man-edge-of-time",
+      "name": "Spider-Man: Edge of Time",
+      "game": "Spider-Man: Edge of Time",
+      "origin": "x360",
+      "type": "Native Source Port",
+      "version": "v2.0.0-beta.5",
+      "status": "Active Alpha",
+      "author": "GenryTheFox0",
+      "repo": "GenryTheFox0/Project-2099",
+      "repo_url": "https://github.com/GenryTheFox0/Project-2099",
+      "apk_url": "https://github.com/GenryTheFox0/Project-2099/releases/tag/android-v1.0.0-beta.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.spider.man.edge.of.time%22%2C%22url%22%3A%22https%3A//github.com/GenryTheFox0/Project-2099%22%2C%22author%22%3A%22GenryTheFox0%22%2C%22name%22%3A%22Spider-Man%3A%20Edge%20of%20Time%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Spider-Man: Edge of Time retail game files required",
+      "blurb": "Native ARM64 Android native source port of Spider-Man: Edge of Time (GenryTheFox0/Project-2099).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 500,
+      "stars": 86,
+      "cover": "https://upload.wikimedia.org/wikipedia/en/d/df/Spider-Man_Edge_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "hero": "https://upload.wikimedia.org/wikipedia/en/d/df/Spider-Man_Edge_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Spider-Man: Edge of Time. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-13",
+      "release_date": "2026-10-13"
+    },
+    {
+      "id": "stronghold-crusade",
+      "name": "Stronghold Crusade",
+      "game": "Stronghold Crusade",
+      "origin": "pc_classic",
+      "type": "Decompilation",
+      "version": "v1.0-release",
+      "status": "Verified Playable",
+      "author": "phys-winner",
+      "repo": "phys-winner/pc_decomp_strhld",
+      "repo_url": "https://github.com/phys-winner/pc_decomp_strhld",
+      "apk_url": "https://github.com/phys-winner/pc_decomp_strhld/releases/tag/v1.0-release",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.stronghold.crusade%22%2C%22url%22%3A%22https%3A//github.com/phys-winner/pc_decomp_strhld%22%2C%22author%22%3A%22phys-winner%22%2C%22name%22%3A%22Stronghold%20Crusade%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Stronghold Crusade retail game files required",
+      "blurb": "Native ARM64 Android decompilation of Stronghold Crusade (phys-winner/pc_decomp_strhld). Stronghold: Crusader is an RTS where you need to build a castle, manage the food and weapons production, resource influx, taxes and peasants' happiness and efficiency,...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1098,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//f80ddd22-e914-4d41-a455-cdb4b7cec9e7.jpg",
+      "hero": "https://images.launchbox-app.com//f80ddd22-e914-4d41-a455-cdb4b7cec9e7.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي مبني على فك الشفرة المصدرية الكاملة للعبة Stronghold Crusade. يقدم أداءً فائقاً ودعماً للشاشات العريضة وأذرع التحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
+    },
+    {
+      "id": "super-mario-all-stars",
+      "name": "Super Mario All-Stars",
+      "game": "Super Mario All-Stars",
+      "origin": "snes",
+      "type": "Native Source Port",
+      "version": "v1.1.1",
+      "status": "Verified Playable",
+      "author": "Darhkfox",
+      "repo": "Darhkfox/SuperMarioAllStars",
+      "repo_url": "https://github.com/Darhkfox/SuperMarioAllStars",
+      "apk_url": "https://github.com/Darhkfox/SuperMarioAllStars/releases/tag/v1.1.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.mario.all.stars%22%2C%22url%22%3A%22https%3A//github.com/Darhkfox/SuperMarioAllStars%22%2C%22author%22%3A%22Darhkfox%22%2C%22name%22%3A%22Super%20Mario%20All-Stars%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Super Mario All-Stars retail game files required",
+      "blurb": "Native ARM64 Android native source port of Super Mario All-Stars (Darhkfox/SuperMarioAllStars). Super Mario All-Stars is a collection of previously released Super Mario NES platform games.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2434,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20All-Stars%20%28USA%29%20%28Wii%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20All-Stars%20%28USA%29%20%28Wii%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Super Mario All-Stars. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "super-robot-wars-64",
+      "name": "Super Robot Wars 64",
+      "game": "Super Robot Wars 64",
+      "origin": "n64",
+      "type": "Static Recomp",
+      "version": "v0.5.3",
+      "status": "Verified Playable",
+      "author": "dyzz",
+      "repo": "dyzz/srw64-recomp",
+      "repo_url": "https://github.com/dyzz/srw64-recomp",
+      "apk_url": "https://github.com/dyzz/srw64-recomp/releases/tag/v0.5.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.robot.wars.64%22%2C%22url%22%3A%22https%3A//github.com/dyzz/srw64-recomp%22%2C%22author%22%3A%22dyzz%22%2C%22name%22%3A%22Super%20Robot%20Wars%2064%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Super Robot Wars 64 retail game files required",
+      "blurb": "Native ARM64 Android static recomp of Super Robot Wars 64 (dyzz/srw64-recomp). The basic concept remains unchanged in this N64 installment of the series - it's a turned based strategy game where the player commands robots and pilots from various...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1325,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//7ea94fe7-afda-4db1-b110-08ad235d0f60.jpg",
+      "hero": "https://images.launchbox-app.com//7ea94fe7-afda-4db1-b110-08ad235d0f60.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة Super Robot Wars 64. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-04",
+      "release_date": "2026-11-04"
+    },
+    {
+      "id": "super-smash-bros-melee",
+      "name": "Super Smash Bros. Melee",
+      "game": "Super Smash Bros. Melee",
+      "origin": "gc",
+      "type": "Native Source Port",
+      "version": "v0.4.2",
+      "status": "Active Alpha",
+      "author": "999sian",
+      "repo": "999sian/melee-pc",
+      "repo_url": "https://github.com/999sian/melee-pc",
+      "apk_url": "https://github.com/999sian/melee-pc/releases/tag/v0.4.2",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.super.smash.bros.melee%22%2C%22url%22%3A%22https%3A//github.com/999sian/melee-pc%22%2C%22author%22%3A%22999sian%22%2C%22name%22%3A%22Super%20Smash%20Bros.%20Melee%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Super Smash Bros. Melee (USA) (En,Ja) (Rev 2).iso",
+      "blurb": "Native ARM64 Android native source port of Super Smash Bros. Melee (999sian/melee-pc). Super Smash Bros. Melee differs from traditional fighting games in that inflicting the most damage does not guarantee victory.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 18533,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Smash%20Bros.%20Melee%20%28USA%29%20%28En%2CJa%29%20%28Rev%201%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Smash%20Bros.%20Melee%20%28USA%29%20%28En%2CJa%29%20%28Rev%201%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Super Smash Bros. Melee. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-21",
+      "release_date": "2026-10-21"
+    },
+    {
+      "id": "supertuxkart",
+      "name": "SuperTuxKart",
+      "game": "SuperTuxKart",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "1.5",
+      "status": "Verified Playable",
+      "author": "supertuxkart",
+      "repo": "supertuxkart/stk-code",
+      "repo_url": "https://github.com/supertuxkart/stk-code",
+      "apk_url": "https://github.com/supertuxkart/stk-code/releases/tag/1.5",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.supertuxkart%22%2C%22url%22%3A%22https%3A//github.com/supertuxkart/stk-code%22%2C%22author%22%3A%22supertuxkart%22%2C%22name%22%3A%22SuperTuxKart%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned SuperTuxKart retail game files required",
+      "blurb": "Native ARM64 Android native source port of SuperTuxKart (supertuxkart/stk-code).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 208989,
+      "stars": 5466,
+      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Logo_de_SuperTuxKart.png/330px-Logo_de_SuperTuxKart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "hero": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Logo_de_SuperTuxKart.png/330px-Logo_de_SuperTuxKart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة SuperTuxKart. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2025-10-20",
+      "release_date": "2025-10-20"
+    },
+    {
+      "id": "the-binding-of-isaac",
+      "name": "The Binding of Isaac",
+      "game": "The Binding of Isaac",
+      "origin": "pc_classic",
+      "type": "Static Recomp",
+      "version": "v1.5.0",
+      "status": "Verified Playable",
+      "author": "whylurking",
+      "repo": "whylurking/IsaacRecomp",
+      "repo_url": "https://github.com/whylurking/IsaacRecomp",
+      "apk_url": "https://github.com/whylurking/IsaacRecomp/releases/tag/v1.5.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.binding.of.isaac%22%2C%22url%22%3A%22https%3A//github.com/whylurking/IsaacRecomp%22%2C%22author%22%3A%22whylurking%22%2C%22name%22%3A%22The%20Binding%20of%20Isaac%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned The Binding of Isaac retail game files required",
+      "blurb": "Native ARM64 Android static recomp of The Binding of Isaac (whylurking/IsaacRecomp). The Binding of Isaac is an almost top-down game that borrows heavily from the roguelike genre.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 2227,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//b442a19f-6355-4033-963d-f2d8ced10673.jpg",
+      "hero": "https://images.launchbox-app.com//b442a19f-6355-4033-963d-f2d8ced10673.jpg",
+      "description": "",
+      "blurb_ar": "نسخة أندرويد أصلية عالية الدقة ومعاد بناؤها للعبة The Binding of Isaac. تعمل بشكل أصلي ومباشر على معمارية ARM64 بدون استهلاك المحاكي مع تحسينات حديثة.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-30",
+      "release_date": "2026-10-30"
+    },
+    {
+      "id": "the-house-in-fata-morgana",
+      "name": "The House in Fata Morgana",
+      "game": "The House in Fata Morgana",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v3.0.2025.0616",
+      "status": "Active Alpha",
+      "author": "MysticHaze157",
+      "repo": "MysticHaze157/Fata-Morgana-Project",
+      "repo_url": "https://github.com/MysticHaze157/Fata-Morgana-Project",
+      "apk_url": "https://github.com/MysticHaze157/Fata-Morgana-Project/releases/tag/v4.0",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.house.in.fata.morgana%22%2C%22url%22%3A%22https%3A//github.com/MysticHaze157/Fata-Morgana-Project%22%2C%22author%22%3A%22MysticHaze157%22%2C%22name%22%3A%22The%20House%20in%20Fata%20Morgana%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned The House in Fata Morgana retail game files required",
+      "blurb": "Native ARM64 Android native source port of The House in Fata Morgana (MysticHaze157/Fata-Morgana-Project). A gothic suspense tale set in a cursed mansion. \"The House in Fata Morgana\" is a full-length visual novel spanning nearly a millennium that deals in tragedy, human...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 5477,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//d545d2f0-1ea9-4281-a240-f01ef1df2bc9.jpg",
+      "hero": "https://images.launchbox-app.com//d545d2f0-1ea9-4281-a240-f01ef1df2bc9.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة The House in Fata Morgana. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2025-06-15",
+      "release_date": "2025-06-15"
+    },
+    {
+      "id": "the-legend-of-zelda-majora-s-mask-3d",
+      "name": "The Legend of Zelda: Majora's Mask 3D",
+      "game": "The Legend of Zelda: Majora's Mask 3D",
+      "origin": "3ds",
+      "type": "Native Source Port",
+      "version": "0.4.3",
+      "status": "Active Alpha",
+      "author": "OTPR26",
+      "repo": "OTPR26/DekUI-Fork",
+      "repo_url": "https://github.com/OTPR26/DekUI-Fork",
+      "apk_url": "https://github.com/OTPR26/DekUI-Fork/releases/tag/v0.4.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.legend.of.zelda.majora.s.mask.3d%22%2C%22url%22%3A%22https%3A//github.com/OTPR26/DekUI-Fork%22%2C%22author%22%3A%22OTPR26%22%2C%22name%22%3A%22The%20Legend%20of%20Zelda%3A%20Majora%27s%20Mask%203D%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": true,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned The Legend of Zelda: Majora's Mask 3D retail game files required",
+      "blurb": "Native ARM64 Android native source port of The Legend of Zelda: Majora's Mask 3D (OTPR26/DekUI-Fork). The Legend of Zelda: Majora's Mask 3D is a 2015 action-adventure remake developed by Grezzo and published by Nintendo for the Nintendo 3DS.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 2178,
+      "stars": 20,
+      "cover": "https://openportsgames.com/covers/generated/majoras-mask-3d-remasked.svg",
+      "hero": "https://openportsgames.com/covers/generated/majoras-mask-3d-remasked.svg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة The Legend of Zelda: Majora's Mask 3D. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-23",
+      "release_date": "2026-10-23"
+    },
+    {
+      "id": "the-settlers",
+      "name": "The Settlers",
+      "game": "The Settlers",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "2.2.11",
+      "status": "Verified Playable",
+      "author": "Pyrdacor",
+      "repo": "Pyrdacor/freeserf.net",
+      "repo_url": "https://github.com/Pyrdacor/freeserf.net",
+      "apk_url": "https://github.com/Pyrdacor/freeserf.net/releases/tag/android-2.2.11",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.settlers%22%2C%22url%22%3A%22https%3A//github.com/Pyrdacor/freeserf.net%22%2C%22author%22%3A%22Pyrdacor%22%2C%22name%22%3A%22The%20Settlers%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned The Settlers retail game files required",
+      "blurb": "Native ARM64 Android native source port of The Settlers (Pyrdacor/freeserf.net). The Settlers is a real-time strategy and city-building game developed and published by Blue Byte in 1993.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 178,
+      "cover": "https://openportsgames.com/covers/generated/freeserf-net.svg",
+      "hero": "https://openportsgames.com/covers/generated/freeserf-net.svg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة The Settlers. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-10-20",
+      "release_date": "2026-10-20"
+    },
+    {
+      "id": "the-warriors",
+      "name": "The Warriors",
+      "game": "The Warriors",
+      "origin": "xbox",
+      "type": "Native Source Port",
+      "version": "v1.3",
+      "status": "Verified Playable",
+      "author": "datfooldive",
+      "repo": "datfooldive/The-Warriors-Android",
+      "repo_url": "https://github.com/datfooldive/The-Warriors-Android",
+      "apk_url": "https://github.com/datfooldive/The-Warriors-Android/releases/tag/v1.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.the.warriors%22%2C%22url%22%3A%22https%3A//github.com/datfooldive/The-Warriors-Android%22%2C%22author%22%3A%22datfooldive%22%2C%22name%22%3A%22The%20Warriors%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": true
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned The Warriors retail game files required",
+      "blurb": "Native ARM64 Android native source port of The Warriors (datfooldive/The-Warriors-Android). The Warriors is based on the 1979 gang film of the same name. In the game, you'll play as the leader of a gang that is struggling to regain control of the streets of New...",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 14927,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//3ff5feb6-b395-425a-8f39-db9a83af64ef.jpg",
+      "hero": "https://images.launchbox-app.com//3ff5feb6-b395-425a-8f39-db9a83af64ef.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة The Warriors. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
+    },
+    {
+      "id": "ultima-online",
+      "name": "Ultima Online",
+      "game": "Ultima Online",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "v2.0.3",
+      "status": "Active Alpha",
+      "author": "mobileuo",
+      "repo": "MobileUO/MobileUO",
+      "repo_url": "https://github.com/MobileUO/MobileUO",
+      "apk_url": "https://github.com/MobileUO/MobileUO/releases/tag/v2.0.3",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ultima.online%22%2C%22url%22%3A%22https%3A//github.com/MobileUO/MobileUO%22%2C%22author%22%3A%22mobileuo%22%2C%22name%22%3A%22Ultima%20Online%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Ultima Online retail game files required",
+      "blurb": "Native ARM64 Android native source port of Ultima Online (MobileUO/MobileUO). The first game to popularize the Persistent Online World, Ultima Online is a online RPG world that borrows its story from the Ultima series of games.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1287,
+      "stars": 20,
+      "cover": "https://images.launchbox-app.com//9df784df-bcae-49a5-af72-2f9519347eed.jpg",
+      "hero": "https://images.launchbox-app.com//9df784df-bcae-49a5-af72-2f9519347eed.jpg",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Ultima Online. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-06",
+      "release_date": "2026-11-06"
+    },
+    {
+      "id": "ultimate-spider-man",
+      "name": "Ultimate Spider-Man",
+      "game": "Ultimate Spider-Man",
+      "origin": "gc",
+      "type": "Native Source Port",
+      "version": "v1.0.4",
+      "status": "Active Alpha",
+      "author": "deivid22srk",
+      "repo": "deivid22srk/Ultimate_Spider_Man_Android",
+      "repo_url": "https://github.com/deivid22srk/Ultimate_Spider_Man_Android",
+      "apk_url": "https://github.com/deivid22srk/Ultimate_Spider_Man_Android/releases/tag/v1.0.4",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.ultimate.spider.man%22%2C%22url%22%3A%22https%3A//github.com/deivid22srk/Ultimate_Spider_Man_Android%22%2C%22author%22%3A%22deivid22srk%22%2C%22name%22%3A%22Ultimate%20Spider-Man%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": true,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Ultimate Spider-Man retail game files required",
+      "blurb": "Native ARM64 Android native source port of Ultimate Spider-Man (deivid22srk/Ultimate_Spider_Man_Android). Play both sides as Ultimate Spider-Man lets you play the role of Spiderman and a super-villain in an original storyline.",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support",
+        "Adreno Turnip Vulkan Driver Tested"
+      ],
+      "downloads": 3894,
+      "stars": 20,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Ultimate%20Spider-Man%20%28USA%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Ultimate%20Spider-Man%20%28USA%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Ultimate Spider-Man. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث",
+        "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
+      ],
+      "updated_at": "2026-10-27",
+      "release_date": "2026-10-27"
+    },
+    {
+      "id": "wolfenstein-3d-keen-and-catacomb",
+      "name": "Wolfenstein 3D, Keen and Catacomb",
+      "game": "Wolfenstein 3D, Keen and Catacomb",
+      "origin": "pc_classic",
+      "type": "Native Source Port",
+      "version": "release-20260606",
+      "status": "Verified Playable",
+      "author": "reflectionhle",
+      "repo": "ReflectionHLE/ReflectionHLE",
+      "repo_url": "https://github.com/ReflectionHLE/ReflectionHLE",
+      "apk_url": "https://github.com/ReflectionHLE/ReflectionHLE/releases/tag/release-20260606",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.wolfenstein.3d.keen.and.catacomb%22%2C%22url%22%3A%22https%3A//github.com/ReflectionHLE/ReflectionHLE%22%2C%22author%22%3A%22reflectionhle%22%2C%22name%22%3A%22Wolfenstein%203D%2C%20Keen%20and%20Catacomb%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Wolfenstein 3D, Keen and Catacomb retail game files required",
+      "blurb": "Native ARM64 Android native source port of Wolfenstein 3D, Keen and Catacomb (ReflectionHLE/ReflectionHLE).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 1328,
+      "stars": 20,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270/header.jpg?t=1750784646",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2270/header.jpg?t=1750784646",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Wolfenstein 3D, Keen and Catacomb. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم.",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-06-06",
+      "release_date": "2026-06-06"
+    },
+    {
+      "id": "xenogears",
+      "name": "Xenogears",
+      "game": "Xenogears",
+      "origin": "ps1",
+      "type": "Native Source Port",
+      "version": "v1.0.1",
+      "status": "Active Alpha",
+      "author": "Roman215",
+      "repo": "Roman215/Weltall",
+      "repo_url": "https://github.com/Roman215/Weltall",
+      "apk_url": "https://github.com/Roman215/Weltall/releases/tag/v1.0.1",
+      "obtainium_url": "obtainium://app/%7B%22id%22%3A%22com.recomp.xenogears%22%2C%22url%22%3A%22https%3A//github.com/Roman215/Weltall%22%2C%22author%22%3A%22Roman215%22%2C%22name%22%3A%22Xenogears%22%7D",
+      "min_android": "Android 9.0+ (ARM64)",
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "input": {
+        "touch": true,
+        "controller": true,
+        "gyro": false,
+        "controller_recommended": false
+      },
+      "graphics": {
+        "backend": "Vulkan 1.3",
+        "turnip_recommended": false,
+        "fps_target": 60
+      },
+      "needs": "Legally owned Xenogears retail game files required",
+      "blurb": "Native ARM64 Android native source port of Xenogears (Roman215/Weltall).",
+      "features": [
+        "Native ARM64 Execution (Zero Emulation Overhead)",
+        "High Frame-Rate Vulkan / OpenGL ES Rendering",
+        "Widescreen & Modern Aspect Ratio Support",
+        "Touchscreen Overlay & Bluetooth Gamepad Support"
+      ],
+      "downloads": 500,
+      "stars": 112,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Xenogears%20%28USA%29%20%28Disc%201%29.png",
+      "hero": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Xenogears%20%28USA%29%20%28Disc%201%29.png",
+      "description": "",
+      "blurb_ar": "بورت أندرويد أصلي عالي الأداء للعبة Xenogears. يعمل بشكل مباشر على معمارية ARM64 مع تحسينات الرسوميات والتحكم. (إصدار ألفا نشط قيد التطوير).",
+      "features_ar": [
+        "تشغيل أصلي على معمارية ARM64 (بدون استهلاك المحاكي)",
+        "معالجة رسومية عالية السرعة عبر Vulkan / OpenGL ES",
+        "دعم كامل للشاشات العريضة ونسب العرض الحديثة",
+        "دعم أزرار التحكم باللمس وأذرع التحكم عبر البلوتوث"
+      ],
+      "updated_at": "2026-11-05",
+      "release_date": "2026-11-05"
     }
   ],
   "origins": [
@@ -20052,8 +26651,20 @@ window.RECOMP_CATALOG = {
       "name": "Wii"
     },
     {
+      "id": "wiiu",
+      "name": "Wii U"
+    },
+    {
       "id": "switch",
       "name": "Nintendo Switch"
+    },
+    {
+      "id": "3ds",
+      "name": "Nintendo 3DS"
+    },
+    {
+      "id": "nds",
+      "name": "Nintendo DS"
     },
     {
       "id": "ps1",
@@ -20068,8 +26679,16 @@ window.RECOMP_CATALOG = {
       "name": "PlayStation 3"
     },
     {
+      "id": "ps4",
+      "name": "PlayStation 4"
+    },
+    {
       "id": "psp",
       "name": "PSP"
+    },
+    {
+      "id": "vita",
+      "name": "PS Vita"
     },
     {
       "id": "pc_classic",
@@ -20100,10 +26719,6 @@ window.RECOMP_CATALOG = {
       "name": "Game Boy"
     },
     {
-      "id": "nds",
-      "name": "Nintendo DS"
-    },
-    {
       "id": "genesis",
       "name": "Sega Genesis"
     },
@@ -20120,6 +26735,6 @@ window.RECOMP_CATALOG = {
       "name": "Arcade"
     }
   ],
-  "version": "2.9.0",
-  "total_apps": 379
+  "version": "2.2.0",
+  "total_apps": 506
 };

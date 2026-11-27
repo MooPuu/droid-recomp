@@ -382,11 +382,15 @@ class RecompGame {
       case 'xbox': return 'Xbox';
       case 'gc': return 'GameCube';
       case 'wii': return 'Wii';
+      case 'wiiu': return 'Wii U';
       case 'switch': return 'Nintendo Switch';
+      case '3ds': return 'Nintendo 3DS';
       case 'ps1': return 'PlayStation 1';
       case 'ps2': return 'PlayStation 2';
       case 'ps3': return 'PlayStation 3';
+      case 'ps4': return 'PlayStation 4';
       case 'psp': return 'PSP';
+      case 'vita': return 'PS Vita';
       case 'apple_arcade': return 'Apple Arcade / iOS';
       case 'pc_classic': return 'Classic PC';
       case 'snes': return 'SNES';
@@ -594,7 +598,7 @@ class AppL10n {
       'No catalog games found': 'No catalog games found',
       'Add Installed Game': 'Add Installed Game',
       '+ Add Game': '+ Add Game',
-      'Search 371+ Android recompilations...': 'Search 371+ Android recompilations...',
+      'Search 500+ Android recompilations...': 'Search 500+ Android recompilations...',
       'No results for': 'No results for',
       'Select App for': 'Select App for',
       'Select the installed APK on your device to link and launch:': 'Select the installed APK on your device to link and launch:',
@@ -710,7 +714,7 @@ class AppL10n {
       'No catalog games found': 'لم يتم العثور على ألعاب في الكتالوج',
       'Add Installed Game': 'إضافة لعبة مثبتة',
       '+ Add Game': '+ إضافة لعبة',
-      'Search 371+ Android recompilations...': 'ابحث في أكثر من 371 لعبة أندرويد معاد بناؤها...',
+      'Search 500+ Android recompilations...': 'ابحث في أكثر من 500 لعبة وبورت أندرويد معاد بناؤها...',
       'No results for': 'لا توجد نتائج لـ',
       'Select App for': 'اختر التطبيق لـ',
       'Select the installed APK on your device to link and launch:': 'اختر حزمة APK المثبتة على هاتفك لربطها وتشغيلها:',
@@ -2149,11 +2153,15 @@ class _BrowseTabState extends State<BrowseTab> {
     {'id': 'xbox', 'name': 'Xbox'},
     {'id': 'gc', 'name': 'GameCube'},
     {'id': 'wii', 'name': 'Wii'},
+    {'id': 'wiiu', 'name': 'Wii U'},
     {'id': 'switch', 'name': 'Nintendo Switch'},
+    {'id': '3ds', 'name': 'Nintendo 3DS'},
     {'id': 'ps1', 'name': 'PlayStation 1'},
     {'id': 'ps2', 'name': 'PlayStation 2'},
     {'id': 'ps3', 'name': 'PlayStation 3'},
+    {'id': 'ps4', 'name': 'PlayStation 4'},
     {'id': 'psp', 'name': 'PSP'},
+    {'id': 'vita', 'name': 'PS Vita'},
     {'id': 'apple_arcade', 'name': 'Apple Arcade / iOS'},
     {'id': 'pc_classic', 'name': 'Classic PC'},
     {'id': 'snes', 'name': 'SNES'},
@@ -2486,7 +2494,9 @@ class _EmulatorsTabState extends State<EmulatorsTab> {
     {'id': 'free', 'label': '🎁 Free Only'},
     {'id': 'paid', 'label': '💎 Paid / Pro'},
     {'id': 'ps2', 'label': 'PlayStation 2'},
+    {'id': 'ps3', 'label': 'PlayStation 3'},
     {'id': 'switch', 'label': 'Nintendo Switch'},
+    {'id': 'wiiu', 'label': 'Wii U'},
     {'id': 'pc_win', 'label': 'PC & Translation'},
     {'id': 'engines_mobile', 'label': 'Engines & Mobile'},
     {'id': 'gc_wii', 'label': 'GameCube & Wii'},
@@ -3481,7 +3491,7 @@ class _LibraryTabState extends State<LibraryTab> {
         TextField(
           style: TextStyle(color: RecompTheme.text(context)),
           decoration: InputDecoration(
-            hintText: 'Search 371+ catalog recomps...',
+            hintText: 'Search 500+ catalog recomps...',
             hintStyle: TextStyle(color: RecompTheme.textMuted(context)),
             prefixIcon: Icon(Icons.search, color: RecompTheme.textMuted(context)),
             filled: true,
@@ -4578,7 +4588,7 @@ class GameSearchDelegate extends SearchDelegate<RecompGame?> {
           }).toList();
 
     if (q.isEmpty) {
-      return Center(child: Text('Search 371+ Android recompilations...', style: TextStyle(color: RecompTheme.textMuted(context))));
+      return Center(child: Text(AppL10n.tr('Search 500+ Android recompilations...'), style: TextStyle(color: RecompTheme.textMuted(context))));
     }
 
     if (results.isEmpty) {
