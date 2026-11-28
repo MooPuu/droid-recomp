@@ -1554,36 +1554,44 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
       appBar: AppBar(
         toolbarHeight: 50,
         titleSpacing: 12,
-        title: Row(
-          children: [
-            Container(
-              padding: const EdgeInsets.all(3.5),
-              decoration: BoxDecoration(
-                color: RecompTheme.cardBg(context),
-                borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: RecompTheme.border(context)),
-              ),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(4),
-                child: SvgPicture.asset(
-                  'assets/logo.svg',
-                  width: 21,
-                  height: 21,
-                  fit: BoxFit.contain,
+        title: Directionality(
+          textDirection: TextDirection.ltr,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                padding: const EdgeInsets.all(3.5),
+                decoration: BoxDecoration(
+                  color: RecompTheme.cardBg(context),
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: RecompTheme.border(context)),
+                ),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(4),
+                  child: SvgPicture.asset(
+                    'assets/logo.svg',
+                    width: 20,
+                    height: 20,
+                    fit: BoxFit.contain,
+                  ),
                 ),
               ),
-            ),
-            const SizedBox(width: 8),
-            RichText(
-              text: TextSpan(
-                style: TextStyle(fontSize: 17.5, fontFamily: 'Roboto', color: RecompTheme.text(context)),
-                children: [
-                  const TextSpan(text: 'Droid', style: TextStyle(fontWeight: FontWeight.w600)),
-                  TextSpan(text: 'Recomp', style: TextStyle(fontWeight: FontWeight.w900, color: RecompTheme.primary(context))),
-                ],
+              const SizedBox(width: 8),
+              Flexible(
+                child: RichText(
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  text: TextSpan(
+                    style: TextStyle(fontSize: 17, fontFamily: 'Roboto', color: RecompTheme.text(context)),
+                    children: [
+                      const TextSpan(text: 'Droid', style: TextStyle(fontWeight: FontWeight.w600)),
+                      TextSpan(text: 'Recomp', style: TextStyle(fontWeight: FontWeight.w900, color: RecompTheme.primary(context))),
+                    ],
+                  ),
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         actions: [
           IconButton(
@@ -1877,15 +1885,15 @@ class _DiscoverTabState extends State<DiscoverTab> {
                           child: Stack(
                             fit: StackFit.expand,
                             children: [
-                              // Background Hero Image
-                              Image.network(
-                                g.hero.isNotEmpty ? g.hero : g.cover,
-                                headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
+                              // Background Hero Image (Bundled Offline-First!)
+                              CachedBoxartImage(
+                                url: g.hero.isNotEmpty ? g.hero : g.cover,
+                                gameId: g.id,
                                 fit: BoxFit.cover,
-                                errorBuilder: (_, __, ___) => Container(
+                                fallbackBuilder: () => Container(
                                   color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
-                                  child: const Center(
-                                    child: AppSvgIcon('gamepad', color: RecompTheme.cyan, size: 48),
+                                  child: Center(
+                                    child: AppSvgIcon('gamepad', color: RecompTheme.primary(context), size: 42),
                                   ),
                                 ),
                               ),
@@ -1896,90 +1904,81 @@ class _DiscoverTabState extends State<DiscoverTab> {
                                     begin: Alignment.topCenter,
                                     end: Alignment.bottomCenter,
                                     colors: [
-                                      Colors.black.withOpacity(0.25),
-                                      Colors.black.withOpacity(0.70),
-                                      Colors.black.withOpacity(0.96),
+                                      Colors.black.withOpacity(0.18),
+                                      Colors.black.withOpacity(0.66),
+                                      Colors.black.withOpacity(0.94),
                                     ],
                                   ),
                                 ),
                               ),
-                              // Content
+                              // Compact Hero Content
                               Padding(
-                                padding: const EdgeInsets.all(16),
+                                padding: const EdgeInsets.all(14),
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   mainAxisAlignment: MainAxisAlignment.end,
                                   children: [
                                     Wrap(
-                                      spacing: 6,
+                                      spacing: 5,
                                       runSpacing: 4,
                                       children: [
                                         Container(
-                                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
                                           decoration: BoxDecoration(
-                                            color: RecompTheme.cyan,
-                                            borderRadius: BorderRadius.circular(16),
+                                            color: RecompTheme.primary(context),
+                                            borderRadius: BorderRadius.circular(14),
                                           ),
                                           child: Text(
                                             g.originFormatted,
-                                            style: const TextStyle(color: RecompTheme.midnight, fontSize: 10, fontWeight: FontWeight.w800),
+                                            textDirection: TextDirection.ltr,
+                                            style: TextStyle(color: RecompTheme.primaryText(context), fontSize: 9.5, fontWeight: FontWeight.w800),
                                           ),
                                         ),
                                         Container(
-                                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
                                           decoration: BoxDecoration(
                                             color: Colors.white.withOpacity(0.18),
-                                            borderRadius: BorderRadius.circular(16),
+                                            borderRadius: BorderRadius.circular(14),
                                           ),
                                           child: Text(
                                             g.type,
-                                            style: const TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.w600),
+                                            textDirection: TextDirection.ltr,
+                                            style: const TextStyle(color: Colors.white, fontSize: 9.5, fontWeight: FontWeight.w600),
                                           ),
                                         ),
                                         if (g.turnipRecommended)
                                           Container(
-                                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
                                             decoration: BoxDecoration(
-                                              color: RecompTheme.turnipGold.withOpacity(0.2),
-                                              borderRadius: BorderRadius.circular(16),
+                                              color: RecompTheme.turnipGold.withOpacity(0.22),
+                                              borderRadius: BorderRadius.circular(14),
                                               border: Border.all(color: RecompTheme.turnipGold),
                                             ),
-                                            child: const Text(
-                                              'Turnip Rec.',
-                                              style: TextStyle(color: RecompTheme.turnipGold, fontSize: 10, fontWeight: FontWeight.w700),
-                                            ),
-                                          ),
-                                        if (g.touchSupported)
-                                          Container(
-                                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                                            decoration: BoxDecoration(
-                                              color: RecompTheme.successGreen.withOpacity(0.2),
-                                              borderRadius: BorderRadius.circular(16),
-                                              border: Border.all(color: RecompTheme.successGreen),
-                                            ),
-                                            child: const Text(
-                                              'Touch Ready',
-                                              style: TextStyle(color: RecompTheme.successGreen, fontSize: 10, fontWeight: FontWeight.w700),
+                                            child: Text(
+                                              AppL10n.tr('Turnip Rec.'),
+                                              style: const TextStyle(color: RecompTheme.turnipGold, fontSize: 9.5, fontWeight: FontWeight.w700),
                                             ),
                                           ),
                                         Container(
-                                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
                                           decoration: BoxDecoration(
-                                            color: Colors.white.withOpacity(0.12),
-                                            borderRadius: BorderRadius.circular(16),
+                                            color: Colors.white.withOpacity(0.14),
+                                            borderRadius: BorderRadius.circular(14),
                                           ),
                                           child: Text(
                                             '${g.fpsTarget} FPS',
-                                            style: const TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.w600),
+                                            textDirection: TextDirection.ltr,
+                                            style: const TextStyle(color: Colors.white, fontSize: 9.5, fontWeight: FontWeight.w700),
                                           ),
                                         ),
                                       ],
                                     ),
-                                    const SizedBox(height: 10),
+                                    const SizedBox(height: 7),
                                     Text(
                                       g.name,
+                                      textDirection: TextDirection.ltr,
                                       style: const TextStyle(
-                                        fontSize: 21,
+                                        fontSize: 18.5,
                                         fontWeight: FontWeight.w900,
                                         color: Colors.white,
                                         letterSpacing: -0.3,
@@ -1987,51 +1986,57 @@ class _DiscoverTabState extends State<DiscoverTab> {
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
                                     ),
-                                    const SizedBox(height: 4),
+                                    const SizedBox(height: 3),
                                     Text(
-                                      g.blurb,
+                                      getTranslatedBlurb(g),
                                       style: const TextStyle(
-                                        fontSize: 12,
-                                        color: Color(0xFFCBD5E1),
-                                        height: 1.35,
+                                        fontSize: 11.5,
+                                        color: Color(0xFFE2E8F0),
+                                        height: 1.3,
                                       ),
                                       maxLines: 2,
                                       overflow: TextOverflow.ellipsis,
                                     ),
-                                    const SizedBox(height: 12),
+                                    const SizedBox(height: 9),
                                     Row(
                                       children: [
-                                        ElevatedButton.icon(
-                                          style: ElevatedButton.styleFrom(
-                                            backgroundColor: RecompTheme.cyan,
-                                            foregroundColor: RecompTheme.midnight,
-                                            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
-                                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-                                            elevation: 2,
+                                        SizedBox(
+                                          height: 32,
+                                          child: ElevatedButton.icon(
+                                            style: ElevatedButton.styleFrom(
+                                              backgroundColor: RecompTheme.primary(context),
+                                              foregroundColor: RecompTheme.primaryText(context),
+                                              padding: const EdgeInsets.symmetric(horizontal: 12),
+                                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
+                                              elevation: 2,
+                                            ),
+                                            icon: AppSvgIcon('download', size: 14, color: RecompTheme.primaryText(context)),
+                                            label: Text(
+                                              appLanguageNotifier.value == 'ar' ? 'التفاصيل والتحميل' : 'Download & Details',
+                                              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 11.5),
+                                            ),
+                                            onPressed: () => widget.onOpenDetail(g),
                                           ),
-                                          icon: const AppSvgIcon('download', size: 16),
-                                          label: const Text(
-                                            'Download & Details',
-                                            style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
-                                          ),
-                                          onPressed: () => widget.onOpenDetail(g),
                                         ),
                                         if (g.obtainiumUrl.isNotEmpty) ...[
                                           const SizedBox(width: 8),
-                                          OutlinedButton.icon(
-                                            style: OutlinedButton.styleFrom(
-                                              backgroundColor: Colors.white.withOpacity(0.12),
-                                              foregroundColor: Colors.white,
-                                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 9),
-                                              side: BorderSide(color: Colors.white.withOpacity(0.3)),
-                                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+                                          SizedBox(
+                                            height: 32,
+                                            child: OutlinedButton.icon(
+                                              style: OutlinedButton.styleFrom(
+                                                backgroundColor: Colors.white.withOpacity(0.14),
+                                                foregroundColor: Colors.white,
+                                                padding: const EdgeInsets.symmetric(horizontal: 10),
+                                                side: BorderSide(color: Colors.white.withOpacity(0.35)),
+                                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
+                                              ),
+                                              icon: const AppSvgIcon('sync', size: 13, color: Colors.white),
+                                              label: const Text(
+                                                'Obtainium',
+                                                style: TextStyle(fontWeight: FontWeight.w700, fontSize: 11),
+                                              ),
+                                              onPressed: () => launchUrl(Uri.parse(g.obtainiumUrl), mode: LaunchMode.externalApplication),
                                             ),
-                                            icon: const AppSvgIcon('sync', size: 16, color: RecompTheme.cyan),
-                                            label: const Text(
-                                              'Obtainium',
-                                              style: TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
-                                            ),
-                                            onPressed: () => launchUrl(Uri.parse(g.obtainiumUrl), mode: LaunchMode.externalApplication),
                                           ),
                                         ],
                                       ],
@@ -2266,28 +2271,31 @@ class _DiscoverTabState extends State<DiscoverTab> {
                             borderRadius: BorderRadius.circular(4),
                           ),
                           child: Text(
-                            g.origin.toUpperCase(),
-                            style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w700),
+                            g.originFormatted,
+                            textDirection: TextDirection.ltr,
+                            style: const TextStyle(color: Colors.white, fontSize: 8.5, fontWeight: FontWeight.w700),
                           ),
                         ),
                       ),
                     ],
                   ),
                   Padding(
-                    padding: const EdgeInsets.all(8),
+                    padding: const EdgeInsets.fromLTRB(7, 6, 7, 6),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
                           g.name,
-                          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: RecompTheme.text(context)),
+                          textDirection: TextDirection.ltr,
+                          style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w700, color: RecompTheme.text(context)),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),
-                        const SizedBox(height: 2),
+                        const SizedBox(height: 1.5),
                         Text(
                           g.type,
-                          style: TextStyle(fontSize: 10, color: RecompTheme.textMuted(context)),
+                          textDirection: TextDirection.ltr,
+                          style: TextStyle(fontSize: 9.8, color: RecompTheme.textMuted(context)),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),
@@ -2590,61 +2598,65 @@ class _BrowseTabState extends State<BrowseTab> {
                         ),
                         title: Text(
                           game.name,
-                          style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14, color: RecompTheme.text(context)),
+                          textDirection: TextDirection.ltr,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: RecompTheme.text(context)),
                         ),
                         subtitle: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            const SizedBox(height: 4),
+                            const SizedBox(height: 3),
                             Text(
                               '${game.originFormatted} • ${game.version} • ${game.updatedAt}',
+                              textDirection: TextDirection.ltr,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
                               style: TextStyle(fontSize: 11, color: RecompTheme.textMuted(context)),
                             ),
-                            const SizedBox(height: 6),
-                            Row(
+                            const SizedBox(height: 5),
+                            Wrap(
+                              spacing: 5,
+                              runSpacing: 4,
                               children: [
                                 if (game.isAlpha)
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-                                    margin: const EdgeInsets.only(right: 6),
                                     decoration: BoxDecoration(
                                       color: Colors.amber.withOpacity(0.18),
                                       borderRadius: BorderRadius.circular(4),
                                       border: Border.all(color: Colors.amber.withOpacity(0.4)),
                                     ),
-                                    child: Text('${AppL10n.tr('Alpha')}', style: const TextStyle(color: Colors.amber, fontSize: 9, fontWeight: FontWeight.w700)),
+                                    child: Text(AppL10n.tr('Alpha'), style: const TextStyle(color: Colors.amber, fontSize: 9, fontWeight: FontWeight.w700)),
                                   )
                                 else if (game.isInDev)
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-                                    margin: const EdgeInsets.only(right: 6),
                                     decoration: BoxDecoration(
                                       color: Colors.orange.withOpacity(0.18),
                                       borderRadius: BorderRadius.circular(4),
                                       border: Border.all(color: Colors.orange.withOpacity(0.4)),
                                     ),
-                                    child: Text('${AppL10n.tr('In Dev')}', style: const TextStyle(color: Colors.orange, fontSize: 9, fontWeight: FontWeight.w700)),
+                                    child: Text(AppL10n.tr('In Dev'), style: const TextStyle(color: Colors.orange, fontSize: 9, fontWeight: FontWeight.w700)),
                                   )
                                 else
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-                                    margin: const EdgeInsets.only(right: 6),
                                     decoration: BoxDecoration(
                                       color: RecompTheme.successGreen.withOpacity(0.18),
                                       borderRadius: BorderRadius.circular(4),
                                       border: Border.all(color: RecompTheme.successGreen.withOpacity(0.4)),
                                     ),
-                                    child: Text('${AppL10n.tr('Playable')}', style: const TextStyle(color: RecompTheme.successGreen, fontSize: 9, fontWeight: FontWeight.w700)),
+                                    child: Text(AppL10n.tr('Playable'), style: const TextStyle(color: RecompTheme.successGreen, fontSize: 9, fontWeight: FontWeight.w700)),
                                   ),
                                 if (game.turnipRecommended)
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
-                                    margin: const EdgeInsets.only(right: 6),
                                     decoration: BoxDecoration(
                                       color: RecompTheme.turnipGold.withOpacity(0.15),
                                       borderRadius: BorderRadius.circular(4),
                                     ),
-                                    child: const Text('Turnip ⚡', style: TextStyle(color: RecompTheme.turnipGold, fontSize: 9, fontWeight: FontWeight.w700)),
+                                    child: Text(AppL10n.tr('Turnip Rec.'), style: const TextStyle(color: RecompTheme.turnipGold, fontSize: 9, fontWeight: FontWeight.w700)),
                                   ),
                                 if (game.touchSupported)
                                   Container(
@@ -2653,7 +2665,7 @@ class _BrowseTabState extends State<BrowseTab> {
                                       color: RecompTheme.successGreen.withOpacity(0.15),
                                       borderRadius: BorderRadius.circular(4),
                                     ),
-                                    child: const Text('Touch', style: TextStyle(color: RecompTheme.successGreen, fontSize: 9, fontWeight: FontWeight.w700)),
+                                    child: Text(AppL10n.tr('Touch'), style: const TextStyle(color: RecompTheme.successGreen, fontSize: 9, fontWeight: FontWeight.w700)),
                                   ),
                               ],
                             ),
@@ -2740,20 +2752,18 @@ class _EmulatorsTabState extends State<EmulatorsTab> {
             ),
             Row(
               children: [
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(14),
-                  child: Image.network(
-                    emu.icon,
-                    width: 60,
-                    height: 60,
-                    fit: BoxFit.cover,
-                    headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-                    errorBuilder: (_, __, ___) => Container(
-                      width: 60,
-                      height: 60,
-                      color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnight,
-                      child: AppSvgIcon('memory', color: RecompTheme.primary(context), size: 30),
-                    ),
+                Container(
+                  width: 56,
+                  height: 56,
+                  padding: const EdgeInsets.all(6),
+                  decoration: BoxDecoration(
+                    color: RecompTheme.cardBg(context),
+                    borderRadius: BorderRadius.circular(14),
+                    border: Border.all(color: RecompTheme.border(context)),
+                  ),
+                  child: SvgPicture.asset(
+                    emu.iconAsset,
+                    fit: BoxFit.contain,
                   ),
                 ),
                 const SizedBox(width: 14),
@@ -3064,20 +3074,18 @@ class _EmulatorsTabState extends State<EmulatorsTab> {
                             children: [
                               Row(
                                 children: [
-                                  ClipRRect(
-                                    borderRadius: BorderRadius.circular(10),
-                                    child: Image.network(
-                                      emu.icon,
-                                      width: 48,
-                                      height: 48,
-                                      fit: BoxFit.cover,
-                                      headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-                                      errorBuilder: (_, __, ___) => Container(
-                                        width: 48,
-                                        height: 48,
-                                        color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
-                                        child: AppSvgIcon('memory', color: RecompTheme.primary(context)),
-                                      ),
+                                  Container(
+                                    width: 44,
+                                    height: 44,
+                                    padding: const EdgeInsets.all(5),
+                                    decoration: BoxDecoration(
+                                      color: RecompTheme.cardBg(context),
+                                      borderRadius: BorderRadius.circular(10),
+                                      border: Border.all(color: RecompTheme.border(context)),
+                                    ),
+                                    child: SvgPicture.asset(
+                                      emu.iconAsset,
+                                      fit: BoxFit.contain,
                                     ),
                                   ),
                                   const SizedBox(width: 12),
@@ -3710,13 +3718,13 @@ class _LibraryTabState extends State<LibraryTab> {
                       contentPadding: const EdgeInsets.symmetric(vertical: 4, horizontal: 4),
                       leading: ClipRRect(
                         borderRadius: BorderRadius.circular(6),
-                        child: Image.network(
-                          game.cover,
+                        child: CachedBoxartImage(
+                          url: game.cover,
+                          gameId: game.id,
                           width: 44,
                           height: 60,
                           fit: BoxFit.cover,
-                          headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-                          errorBuilder: (_, __, ___) => Container(
+                          fallbackBuilder: () => Container(
                             width: 44,
                             height: 60,
                             color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnight,
@@ -3724,7 +3732,7 @@ class _LibraryTabState extends State<LibraryTab> {
                           ),
                         ),
                       ),
-                      title: Text(game.name, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14, color: RecompTheme.text(context))),
+                      title: Text(game.name, textDirection: TextDirection.ltr, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: RecompTheme.text(context))),
                       subtitle: Text('${game.originFormatted} • ${game.type}', style: TextStyle(color: RecompTheme.textMuted(context), fontSize: 12)),
                       trailing: ElevatedButton.icon(
                         style: ElevatedButton.styleFrom(
@@ -3922,15 +3930,15 @@ class _LibraryTabState extends State<LibraryTab> {
                     // Cover Image
                     ClipRRect(
                       borderRadius: BorderRadius.circular(8),
-                      child: Image.network(
-                        game.cover,
-                        width: 65,
-                        height: 90,
+                      child: CachedBoxartImage(
+                        url: game.cover,
+                        gameId: game.id,
+                        width: 60,
+                        height: 84,
                         fit: BoxFit.cover,
-                        headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-                        errorBuilder: (_, __, ___) => Container(
-                          width: 65,
-                          height: 90,
+                        fallbackBuilder: () => Container(
+                          width: 60,
+                          height: 84,
                           color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
                           child: AppSvgIcon('gamepad', color: RecompTheme.primary(context)),
                         ),
@@ -4049,21 +4057,21 @@ class _LibraryTabState extends State<LibraryTab> {
             contentPadding: const EdgeInsets.all(12),
             leading: ClipRRect(
               borderRadius: BorderRadius.circular(8),
-              child: Image.network(
-                g.cover,
-                width: 50,
-                height: 70,
+              child: CachedBoxartImage(
+                url: g.cover,
+                gameId: g.id,
+                width: 48,
+                height: 66,
                 fit: BoxFit.cover,
-                headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-                errorBuilder: (_, __, ___) => Container(
-                  width: 50,
-                  height: 70,
+                fallbackBuilder: () => Container(
+                  width: 48,
+                  height: 66,
                   color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
                   child: AppSvgIcon('gamepad', color: RecompTheme.textMuted(context)),
                 ),
               ),
             ),
-            title: Text(g.name, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14, color: RecompTheme.text(context))),
+            title: Text(g.name, textDirection: TextDirection.ltr, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: RecompTheme.text(context))),
             subtitle: Text('${g.originFormatted} • ${g.version}', style: TextStyle(color: RecompTheme.textMuted(context))),
             trailing: IconButton(
               icon: AppSvgIcon('bookmark', color: RecompTheme.primary(context)),
@@ -4285,22 +4293,39 @@ class GameDetailScreen extends StatelessWidget {
         child: CustomScrollView(
         slivers: [
           SliverAppBar(
-            expandedHeight: 240,
+            expandedHeight: 205,
             pinned: true,
+            leading: Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: IconButton(
+                style: IconButton.styleFrom(
+                  backgroundColor: Colors.black.withOpacity(0.45),
+                  shape: const CircleBorder(),
+                ),
+                icon: const AppSvgIcon('arrow_back', color: Colors.white, size: 18),
+                onPressed: () => Navigator.of(context).pop(),
+              ),
+            ),
             flexibleSpace: FlexibleSpaceBar(
               background: Stack(
                 fit: StackFit.expand,
                 children: [
-                  CachedBoxartImage(url: game.hero.isNotEmpty ? game.hero : game.cover, gameId: game.id, fit: BoxFit.cover, fallbackBuilder: () => Container(color: RecompTheme.midnightAlt)),
+                  CachedBoxartImage(
+                    url: game.hero.isNotEmpty ? game.hero : game.cover,
+                    gameId: game.id,
+                    fit: BoxFit.cover,
+                    fallbackBuilder: () => Container(color: RecompTheme.midnightAlt),
+                  ),
                   Container(
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
                         begin: Alignment.topCenter,
                         end: Alignment.bottomCenter,
+                        stops: const [0.0, 0.55, 1.0],
                         colors: [
+                          Colors.black.withOpacity(0.32),
                           Colors.transparent,
-                          RecompTheme.isLight(context) ? Colors.white.withOpacity(0.85) : RecompTheme.midnight.withOpacity(0.9),
-                          RecompTheme.isLight(context) ? Colors.white : RecompTheme.midnight,
+                          Theme.of(context).scaffoldBackgroundColor,
                         ],
                       ),
                     ),
@@ -4309,26 +4334,42 @@ class GameDetailScreen extends StatelessWidget {
               ),
             ),
             actions: [
-              IconButton(
-                icon: AppSvgIcon(isInstalled ? 'gamepad' : 'gamepad', color: isInstalled ? RecompTheme.primary(context) : (RecompTheme.isLight(context) ? const Color(0xFF0F172A) : Colors.white)),
-                tooltip: isInstalled ? 'Installed' : 'Mark Installed',
-                onPressed: onToggleInstalled,
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 3),
+                child: IconButton(
+                  style: IconButton.styleFrom(
+                    backgroundColor: Colors.black.withOpacity(0.45),
+                    shape: const CircleBorder(),
+                  ),
+                  icon: AppSvgIcon('gamepad', size: 18, color: isInstalled ? RecompTheme.primary(context) : Colors.white),
+                  tooltip: isInstalled ? 'Installed' : 'Mark Installed',
+                  onPressed: onToggleInstalled,
+                ),
               ),
-              IconButton(
-                icon: AppSvgIcon(isBookmarked ? 'bookmark_fill' : 'bookmark', color: isBookmarked ? RecompTheme.primary(context) : (RecompTheme.isLight(context) ? const Color(0xFF0F172A) : Colors.white)),
-                tooltip: isBookmarked ? 'Bookmarked' : 'Bookmark',
-                onPressed: onToggleBookmark,
+              Padding(
+                padding: const EdgeInsets.fromLTRB(3, 8, 8, 8),
+                child: IconButton(
+                  style: IconButton.styleFrom(
+                    backgroundColor: Colors.black.withOpacity(0.45),
+                    shape: const CircleBorder(),
+                  ),
+                  icon: AppSvgIcon(isBookmarked ? 'bookmark_fill' : 'bookmark', size: 18, color: isBookmarked ? RecompTheme.primary(context) : Colors.white),
+                  tooltip: isBookmarked ? 'Bookmarked' : 'Bookmark',
+                  onPressed: onToggleBookmark,
+                ),
               ),
             ],
           ),
           SliverToBoxAdapter(
             child: Padding(
-              padding: const EdgeInsets.all(20),
+              padding: const EdgeInsets.fromLTRB(16, 10, 16, 20),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Badges
-                  Row(
+                  // Wrapping Badges (Zero Horizontal Clipping!)
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 6,
                     children: [
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
@@ -4338,10 +4379,10 @@ class GameDetailScreen extends StatelessWidget {
                         ),
                         child: Text(
                           game.originFormatted,
-                          style: TextStyle(color: RecompTheme.primaryText(context), fontSize: 11, fontWeight: FontWeight.w800),
+                          textDirection: TextDirection.ltr,
+                          style: TextStyle(color: RecompTheme.primaryText(context), fontSize: 10.5, fontWeight: FontWeight.w800),
                         ),
                       ),
-                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
                         decoration: BoxDecoration(
@@ -4357,16 +4398,16 @@ class GameDetailScreen extends StatelessWidget {
                         ),
                         child: Text(
                           game.customPackageName != null ? 'Community' : 'Master Verified',
+                          textDirection: TextDirection.ltr,
                           style: TextStyle(
                             color: game.customPackageName != null
                                 ? Colors.purpleAccent
                                 : RecompTheme.primary(context),
-                            fontSize: 11,
+                            fontSize: 10.5,
                             fontWeight: FontWeight.w800,
                           ),
                         ),
                       ),
-                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
                         decoration: BoxDecoration(
@@ -4376,12 +4417,11 @@ class GameDetailScreen extends StatelessWidget {
                         ),
                         child: Text(
                           game.type,
-                          style: TextStyle(color: RecompTheme.text(context), fontSize: 11, fontWeight: FontWeight.w600),
+                          textDirection: TextDirection.ltr,
+                          style: TextStyle(color: RecompTheme.text(context), fontSize: 10.5, fontWeight: FontWeight.w600),
                         ),
                       ),
-                      const SizedBox(width: 8),
-                      if (game.turnipRecommended) ...[
-                        const SizedBox(width: 8),
+                      if (game.turnipRecommended)
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
                           decoration: BoxDecoration(
@@ -4389,13 +4429,11 @@ class GameDetailScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(color: RecompTheme.turnipGold),
                           ),
-                          child: const Text(
-                            'Turnip Rec.',
-                            style: TextStyle(color: RecompTheme.turnipGold, fontSize: 11, fontWeight: FontWeight.w700),
+                          child: Text(
+                            AppL10n.tr('Turnip Rec.'),
+                            style: const TextStyle(color: RecompTheme.turnipGold, fontSize: 10.5, fontWeight: FontWeight.w700),
                           ),
                         ),
-                      ],
-                      const SizedBox(width: 8),
                       if (game.isAlpha)
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
@@ -4404,7 +4442,7 @@ class GameDetailScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(color: Colors.amber),
                           ),
-                          child: Text('${AppL10n.tr('Alpha')}', style: const TextStyle(color: Colors.amber, fontSize: 11, fontWeight: FontWeight.w700)),
+                          child: Text(AppL10n.tr('Alpha'), style: const TextStyle(color: Colors.amber, fontSize: 10.5, fontWeight: FontWeight.w700)),
                         )
                       else if (game.isInDev)
                         Container(
@@ -4414,7 +4452,7 @@ class GameDetailScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(color: Colors.orange),
                           ),
-                          child: Text('${AppL10n.tr('In Dev')}', style: const TextStyle(color: Colors.orange, fontSize: 11, fontWeight: FontWeight.w700)),
+                          child: Text(AppL10n.tr('In Dev'), style: const TextStyle(color: Colors.orange, fontSize: 10.5, fontWeight: FontWeight.w700)),
                         )
                       else
                         Container(
@@ -4424,41 +4462,47 @@ class GameDetailScreen extends StatelessWidget {
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(color: RecompTheme.successGreen),
                           ),
-                          child: Text('${AppL10n.tr('Playable')}', style: const TextStyle(color: RecompTheme.successGreen, fontSize: 11, fontWeight: FontWeight.w700)),
+                          child: Text(AppL10n.tr('Playable'), style: const TextStyle(color: RecompTheme.successGreen, fontSize: 10.5, fontWeight: FontWeight.w700)),
                         ),
                     ],
                   ),
 
-                  const SizedBox(height: 12),
+                  const SizedBox(height: 10),
 
-                  // Title
+                  // Title & Author (Zero Overflow!)
                   Text(
                     game.name,
-                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: RecompTheme.text(context)),
+                    textDirection: TextDirection.ltr,
+                    style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: RecompTheme.text(context)),
                   ),
                   const SizedBox(height: 4),
-                  Row(
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 4,
+                    crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
                       Text(
-                        'Maintained by ${game.author}',
-                        style: TextStyle(fontSize: 13, color: RecompTheme.textMuted(context)),
+                        'by ${game.author}',
+                        textDirection: TextDirection.ltr,
+                        style: TextStyle(fontSize: 12, color: RecompTheme.textMuted(context)),
                       ),
-                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                         decoration: BoxDecoration(
-                          color: RecompTheme.border(context).withOpacity(0.5),
-                          borderRadius: BorderRadius.circular(4),
+                          color: RecompTheme.cardBg(context),
+                          borderRadius: BorderRadius.circular(5),
+                          border: Border.all(color: RecompTheme.border(context)),
                         ),
                         child: Text(
                           '${game.version} • ${game.updatedAt}',
-                          style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: RecompTheme.text(context)),
+                          textDirection: TextDirection.ltr,
+                          style: TextStyle(fontSize: 10.5, fontWeight: FontWeight.w700, color: RecompTheme.text(context)),
                         ),
                       ),
                     ],
                   ),
 
-                  const SizedBox(height: 20),
+                  const SizedBox(height: 14),
 
                   // Installed / Launcher Box
                   Container(
@@ -4591,15 +4635,16 @@ class GameDetailScreen extends StatelessWidget {
                               ],
                             ),
                           ),
-                          const SizedBox(height: 10),
+                          const SizedBox(height: 8),
                           AnimatedBuilder(
                             animation: CompanionStore.instance,
                             builder: (context, _) {
                               final curStars = CompanionStore.instance.ratings[game.id] ?? 0;
                               final inCompare = CompanionStore.instance.compareIds.contains(game.id);
+                              final isAr = appLanguageNotifier.value == 'ar';
                               return Wrap(
-                                spacing: 8,
-                                runSpacing: 8,
+                                spacing: 6,
+                                runSpacing: 6,
                                 crossAxisAlignment: WrapCrossAlignment.center,
                                 children: [
                                   Row(
@@ -4609,26 +4654,27 @@ class GameDetailScreen extends StatelessWidget {
                                       return InkWell(
                                         onTap: () => CompanionStore.instance.setRating(game.id, n),
                                         child: Padding(
-                                          padding: const EdgeInsets.symmetric(horizontal: 2),
-                                          child: AppSvgIcon(n <= curStars ? 'star_fill' : 'star', size: 18, color: Colors.amber),
+                                          padding: const EdgeInsets.symmetric(horizontal: 1.5),
+                                          child: AppSvgIcon(n <= curStars ? 'star_fill' : 'star', size: 16, color: Colors.amber),
                                         ),
                                       );
                                     }),
                                   ),
                                   ActionChip(
-                                    avatar: const AppSvgIcon('qr', size: 14),
-                                    label: const Text('QR Share', style: TextStyle(fontSize: 11.5)),
+                                    visualDensity: VisualDensity.compact,
+                                    avatar: const AppSvgIcon('qr', size: 13),
+                                    label: const Text('QR', style: TextStyle(fontSize: 11)),
                                     onPressed: () {
                                       showDialog(
                                         context: context,
                                         builder: (_) => AlertDialog(
-                                          title: Text(game.name, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                                          title: Text(game.name, textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800)),
                                           content: Column(
                                             mainAxisSize: MainAxisSize.min,
                                             children: [
-                                              QrCodeSvgWidget(data: 'https://moopuu.github.io/droid-recomp/#game/${game.id}', size: 180),
-                                              const SizedBox(height: 10),
-                                              const Text('Scan with any Android camera', style: TextStyle(fontSize: 12)),
+                                              QrCodeSvgWidget(data: 'https://moopuu.github.io/droid-recomp/#game/${game.id}', size: 170),
+                                              const SizedBox(height: 8),
+                                              Text(isAr ? 'امسح الرمز بكاميرا الهاتف' : 'Scan with any Android camera', style: const TextStyle(fontSize: 12)),
                                             ],
                                           ),
                                         ),
@@ -4636,18 +4682,23 @@ class GameDetailScreen extends StatelessWidget {
                                     },
                                   ),
                                   ActionChip(
-                                    avatar: const AppSvgIcon('compare', size: 14),
-                                    label: Text(inCompare ? 'In Compare' : '+ Compare', style: const TextStyle(fontSize: 11.5)),
+                                    visualDensity: VisualDensity.compact,
+                                    avatar: const AppSvgIcon('compare', size: 13),
+                                    label: Text(
+                                      inCompare ? (isAr ? 'في المقارنة' : 'Compared') : (isAr ? 'مقارنة' : 'Compare'),
+                                      style: const TextStyle(fontSize: 11),
+                                    ),
                                     onPressed: () {
                                       CompanionStore.instance.toggleCompare(game.id);
                                       ScaffoldMessenger.of(context).showSnackBar(
-                                        SnackBar(content: Text(inCompare ? 'Removed from Compare' : 'Added to Compare Matrix')),
+                                        SnackBar(content: Text(inCompare ? (isAr ? 'أزيلت من المقارنة' : 'Removed from Compare') : (isAr ? 'أضيفت للمقارنة' : 'Added to Compare'))),
                                       );
                                     },
                                   ),
                                   ActionChip(
-                                    avatar: const AppSvgIcon('pin', size: 14),
-                                    label: Text(appLanguageNotifier.value == 'ar' ? 'تثبيت بالرئيسية' : 'Pin Shortcut', style: const TextStyle(fontSize: 11.5)),
+                                    visualDensity: VisualDensity.compact,
+                                    avatar: const AppSvgIcon('pin', size: 13),
+                                    label: Text(isAr ? 'اختصار' : 'Shortcut', style: const TextStyle(fontSize: 11)),
                                     onPressed: () async {
                                       const ch = MethodChannel('com.droidrecomp/launcher');
                                       await ch.invokeMethod('pinGameShortcut', {
@@ -4665,26 +4716,29 @@ class GameDetailScreen extends StatelessWidget {
                       );
                     },
                   ),
-                  const SizedBox(height: 16),
+                  const SizedBox(height: 12),
 
-                  // Action Buttons (In-App Smart APK Installer, Browser Download & Obtainium)
+                  // Compact Single-Line Action Buttons (Zero 2-Line Wrapping!)
                   if (game.repo.contains('/'))
                     Padding(
-                      padding: const EdgeInsets.only(bottom: 10),
+                      padding: const EdgeInsets.only(bottom: 8),
                       child: SizedBox(
                         width: double.infinity,
+                        height: 40,
                         child: ElevatedButton.icon(
                           style: ElevatedButton.styleFrom(
                             backgroundColor: RecompTheme.successGreen,
-                            foregroundColor: const Color(0xFF07111A),
-                            padding: const EdgeInsets.symmetric(vertical: 13),
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(horizontal: 14),
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
                           ),
                           onPressed: () => _showInAppApkInstallSheet(context, game),
-                          icon: const AppSvgIcon('download', size: 18),
+                          icon: const AppSvgIcon('download', size: 16, color: Colors.white),
                           label: Text(
-                            appLanguageNotifier.value == 'ar' ? 'التحميل والتثبيت المباشر من داخل التطبيق' : 'Direct In-App APK Download & Install',
-                            style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13),
+                            appLanguageNotifier.value == 'ar' ? 'تثبيت APK مباشر من داخل التطبيق' : 'Direct In-App APK Install',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5),
                           ),
                         ),
                       ),
@@ -4694,32 +4748,49 @@ class GameDetailScreen extends StatelessWidget {
                     children: [
                       if (game.apkUrl.isNotEmpty)
                         Expanded(
-                          child: ElevatedButton.icon(
-                            style: ElevatedButton.styleFrom(
-                              backgroundColor: RecompTheme.primary(context),
-                              foregroundColor: RecompTheme.primaryText(context),
-                              padding: const EdgeInsets.symmetric(vertical: 14),
-                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+                          child: SizedBox(
+                            height: 38,
+                            child: ElevatedButton.icon(
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: RecompTheme.primary(context),
+                                foregroundColor: RecompTheme.primaryText(context),
+                                padding: const EdgeInsets.symmetric(horizontal: 10),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
+                              ),
+                              onPressed: () => launchUrl(Uri.parse(game.apkUrl), mode: LaunchMode.externalApplication),
+                              icon: AppSvgIcon('download', size: 15, color: RecompTheme.primaryText(context)),
+                              label: Text(
+                                AppL10n.tr('Direct APK'),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
+                              ),
                             ),
-                            onPressed: () => launchUrl(Uri.parse(game.apkUrl), mode: LaunchMode.externalApplication),
-                            icon: const AppSvgIcon('download', size: 18),
-                            label: Text(AppL10n.tr('Download APK (ARM64)'), style: TextStyle(fontWeight: FontWeight.w800)),
                           ),
                         ),
-                      const SizedBox(width: 10),
+                      if (game.apkUrl.isNotEmpty && game.obtainiumUrl.isNotEmpty)
+                        const SizedBox(width: 8),
                       if (game.obtainiumUrl.isNotEmpty)
                         Expanded(
-                          child: OutlinedButton.icon(
-                            style: OutlinedButton.styleFrom(
-                              foregroundColor: RecompTheme.btnSoftText(context),
-                              backgroundColor: RecompTheme.btnSoftBg(context),
-                              padding: const EdgeInsets.symmetric(vertical: 14),
-                              side: BorderSide(color: RecompTheme.primary(context).withOpacity(0.35)),
-                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+                          child: SizedBox(
+                            height: 38,
+                            child: OutlinedButton.icon(
+                              style: OutlinedButton.styleFrom(
+                                foregroundColor: RecompTheme.btnSoftText(context),
+                                backgroundColor: RecompTheme.btnSoftBg(context),
+                                padding: const EdgeInsets.symmetric(horizontal: 10),
+                                side: BorderSide(color: RecompTheme.primary(context).withOpacity(0.35)),
+                                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
+                              ),
+                              onPressed: () => launchUrl(Uri.parse(game.obtainiumUrl), mode: LaunchMode.externalApplication),
+                              icon: AppSvgIcon('sync', size: 15, color: RecompTheme.primary(context)),
+                              label: Text(
+                                AppL10n.tr('Obtainium'),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
+                              ),
                             ),
-                            onPressed: () => launchUrl(Uri.parse(game.obtainiumUrl), mode: LaunchMode.externalApplication),
-                            icon: AppSvgIcon('sync', size: 18, color: RecompTheme.primary(context)),
-                            label: Text(AppL10n.tr('1-Click Obtainium Sync'), style: TextStyle(fontWeight: FontWeight.w700)),
                           ),
                         ),
                     ],
@@ -5110,21 +5181,21 @@ class GameSearchDelegate extends SearchDelegate<RecompGame?> {
         return ListTile(
           leading: ClipRRect(
             borderRadius: BorderRadius.circular(6),
-            child: Image.network(
-              g.cover,
+            child: CachedBoxartImage(
+              url: g.cover,
+              gameId: g.id,
               width: 40,
               height: 55,
               fit: BoxFit.cover,
-              headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
-              errorBuilder: (_, __, ___) => Container(
+              fallbackBuilder: () => Container(
                 width: 40,
                 height: 55,
                 color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
-                child: AppSvgIcon('gamepad', color: RecompTheme.textMuted(context), size: 24),
+                child: AppSvgIcon('gamepad', color: RecompTheme.textMuted(context), size: 22),
               ),
             ),
           ),
-          title: Text(g.name, style: TextStyle(fontWeight: FontWeight.w700, color: RecompTheme.text(context))),
+          title: Text(g.name, textDirection: TextDirection.ltr, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, color: RecompTheme.text(context))),
           subtitle: Text('${g.originFormatted} • ${g.type}', style: TextStyle(color: RecompTheme.textMuted(context))),
           onTap: () {
             close(context, g);

@@ -140,7 +140,7 @@ class _CachedBoxartImageState extends State<CachedBoxartImage> {
         errorBuilder: (_, __, ___) => widget.fallbackBuilder(),
       );
     }
-    if (_failed) {
+    if (_failed || !widget.url.startsWith('http')) {
       return widget.fallbackBuilder();
     }
     return Image.network(

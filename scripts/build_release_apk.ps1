@@ -7,6 +7,7 @@ $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $projectRoot = Split-Path -Parent $scriptDir
 $appDir = Join-Path $projectRoot "droid_recomp_app"
 $targetApk = Join-Path $projectRoot "DroidRecomp-v1.0.0-release.apk"
+$versionedApk = Join-Path $projectRoot "DroidRecomp-v5.3.0-release.apk"
 
 Set-Location $appDir
 Write-Host "Building Flutter release APK..."
@@ -15,8 +16,9 @@ Write-Host "Building Flutter release APK..."
 if ($LASTEXITCODE -eq 0) {
     Write-Host "Build succeeded! Copying APK to workspace root..."
     Copy-Item "build\app\outputs\flutter-apk\app-release.apk" $targetApk -Force
-    $size = (Get-Item $targetApk).Length / 1MB
-    Write-Host ("Copied release APK to root! Size: {0:N2} MB" -f $size)
+    Copy-Item "build\app\outputs\flutter-apk\app-release.apk" $versionedApk -Force
+    $size = (Get-Item $versionedApk).Length / 1MB
+    Write-Host ("Copied v5.3.0 release APK to root! Size: {0:N2} MB" -f $size)
 } else {
     Write-Error "Flutter build failed with exit code $LASTEXITCODE"
     exit 1

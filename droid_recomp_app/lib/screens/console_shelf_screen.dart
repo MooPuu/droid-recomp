@@ -105,11 +105,15 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
             ),
             title: Row(
               children: [
-                AppSvgIcon('gamepad', color: accent, size: 20),
+                AppSvgIcon('gamepad', color: accent, size: 19),
                 const SizedBox(width: 8),
-                Text(
-                  isAr ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
-                  style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16.5, color: ink),
+                Expanded(
+                  child: Text(
+                    isAr ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(fontWeight: FontWeight.w900, fontSize: 15.5, color: ink),
+                  ),
                 ),
               ],
             ),
@@ -147,6 +151,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                       decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(999)),
                                       child: Text(
                                         current.originFormatted.toString(),
+                                        textDirection: TextDirection.ltr,
                                         style: TextStyle(color: Theme.of(context).colorScheme.onPrimary, fontWeight: FontWeight.w900, fontSize: 10.5),
                                       ),
                                     ),
@@ -154,6 +159,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                     Expanded(
                                       child: Text(
                                         '${current.version} • ${current.engine}',
+                                        textDirection: TextDirection.ltr,
                                         maxLines: 1,
                                         overflow: TextOverflow.ellipsis,
                                         style: TextStyle(color: muted, fontSize: 11.5, fontWeight: FontWeight.w600),
@@ -164,9 +170,10 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                 const SizedBox(height: 5),
                                 Text(
                                   current.name.toString(),
+                                  textDirection: TextDirection.ltr,
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: ink),
+                                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: ink),
                                 ),
                                 const SizedBox(height: 3),
                                 Text(
@@ -205,48 +212,55 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                   ),
 
                 Expanded(
-                  child: ListView.builder(
-                    controller: _scrollController,
-                    scrollDirection: Axis.horizontal,
-                    padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-                    itemCount: list.length,
-                    itemBuilder: (context, idx) {
-                      final g = list[idx];
-                      final focused = idx == _selectedIndex;
-                      return GestureDetector(
-                        onTap: () {
-                          setState(() => _selectedIndex = idx);
-                          _activateCurrent();
-                        },
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 180),
-                          width: focused ? 152 : 134,
-                          margin: const EdgeInsets.only(right: 12),
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(16),
-                            border: Border.all(color: focused ? accent : Colors.white.withOpacity(0.35), width: focused ? 3.0 : 1.2),
-                            boxShadow: [
-                              BoxShadow(
-                                color: focused ? accent.withOpacity(0.35) : Colors.black.withOpacity(0.22),
-                                blurRadius: focused ? 20 : 10,
-                                offset: const Offset(0, 6),
-                              ),
-                            ],
-                          ),
-                          child: ClipRRect(
-                            borderRadius: BorderRadius.circular(14),
-                            child: Stack(
-                              fit: StackFit.expand,
-                              children: [
-                                CachedBoxartImage(
-                                  url: g.cover.toString(),
-                                  gameId: g.id.toString(),
-                                  fit: BoxFit.cover,
-                                  fallbackBuilder: () => Container(
-                                    color: Theme.of(context).cardColor,
-                                    child: Center(child: AppSvgIcon('gamepad', color: ink, size: 32)),
+                  child: LayoutBuilder(
+                    builder: (context, constraints) {
+                      final shelfHeight = constraints.maxHeight.clamp(150.0, 248.0);
+                      final baseW = shelfHeight * 0.67;
+                      return Center(
+                        child: SizedBox(
+                          height: shelfHeight,
+                          child: ListView.builder(
+                            controller: _scrollController,
+                            scrollDirection: Axis.horizontal,
+                            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                            itemCount: list.length,
+                            itemBuilder: (context, idx) {
+                              final g = list[idx];
+                              final focused = idx == _selectedIndex;
+                              return GestureDetector(
+                                onTap: () {
+                                  setState(() => _selectedIndex = idx);
+                                  _activateCurrent();
+                                },
+                                child: AnimatedContainer(
+                                  duration: const Duration(milliseconds: 180),
+                                  width: focused ? baseW * 1.07 : baseW,
+                                  margin: const EdgeInsets.symmetric(horizontal: 6),
+                                  decoration: BoxDecoration(
+                                    borderRadius: BorderRadius.circular(16),
+                                    border: Border.all(color: focused ? accent : Colors.white.withOpacity(0.35), width: focused ? 3.0 : 1.2),
+                                    boxShadow: [
+                                      BoxShadow(
+                                        color: focused ? accent.withOpacity(0.35) : Colors.black.withOpacity(0.22),
+                                        blurRadius: focused ? 20 : 10,
+                                        offset: const Offset(0, 6),
+                                      ),
+                                    ],
                                   ),
-                                ),
+                                  child: ClipRRect(
+                                    borderRadius: BorderRadius.circular(14),
+                                    child: Stack(
+                                      fit: StackFit.expand,
+                                      children: [
+                                        CachedBoxartImage(
+                                          url: g.cover.toString(),
+                                          gameId: g.id.toString(),
+                                          fit: BoxFit.cover,
+                                          fallbackBuilder: () => Container(
+                                            color: Theme.of(context).cardColor,
+                                            child: Center(child: AppSvgIcon('gamepad', color: ink, size: 32)),
+                                          ),
+                                        ),
                                 if (widget.installedIds.contains(g.id))
                                   Positioned(
                                     top: 8,
@@ -263,6 +277,10 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                               ],
                             ),
                           ),
+                        ),
+                      );
+                    },
+                  ),
                         ),
                       );
                     },

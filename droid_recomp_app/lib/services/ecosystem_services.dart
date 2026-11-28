@@ -196,9 +196,9 @@ class OtaSyncService {
   static const String catalogUrl = 'https://moopuu.github.io/droid-recomp/catalog.json';
   static const String emulatorsUrl = 'https://moopuu.github.io/droid-recomp/emulators.json';
   static const String appReleaseApi = 'https://api.github.com/repos/MooPuu/droid-recomp/releases/latest';
-  static const String currentAppVersion = 'v3.0.0';
+  static const String currentAppVersion = 'v5.3.0';
 
-  static File _cacheFile(String name) => File('${Directory.systemTemp.path}/droidrecomp_ota_$name');
+  static File _cacheFile(String name) => File('${Directory.systemTemp.path}/droidrecomp_ota_v530_$name');
 
   static Future<String?> readCachedJson(String name) async {
     try {
