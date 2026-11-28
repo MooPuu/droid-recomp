@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=5.1.0">
+  <link rel="stylesheet" href="styles.css?v=5.2.0">
 
   <style>
     #search-modal[hidden],
@@ -68,75 +68,128 @@
     <span class="lg-sphere lg-sphere-emerald"></span>
   </div>
 
-  <!-- FLOATING EXODEUI LIQUID GLASS CAPSULE HEADER -->
+  <!-- FLOATING EXODEUI LIQUID GLASS CAPSULE HEADER (COMPACT & DECLUTTERED) -->
   <header class="top-nav" id="top-nav">
     <div class="top-in">
       <a class="brand" href="#" data-nav="discover">
         <div class="brand-logo">
-          <img src="DroidRecomp Logo.svg" width="34" height="34" alt="DroidRecomp Logo" class="brand-logo-img">
+          <img src="DroidRecomp Logo.svg" width="28" height="28" alt="DroidRecomp Logo" class="brand-logo-img">
         </div>
         <span class="brand-name">Droid<b>Recomp</b></span>
       </a>
 
-      <!-- Capsule Tab Navigation -->
+      <!-- Core Capsule Tab Navigation + Compact 'More' Menu -->
       <nav class="main-nav desktop-only" aria-label="Main Navigation">
         <a href="#discover" data-nav="discover" class="nav-link on">Discover</a>
-        <a href="#all" data-nav="all" class="nav-link">All Recomps</a>
-        <a href="#engines" data-nav="engines" class="nav-link">Engines</a>
-        <a href="#radar" data-nav="radar" class="nav-link">Radar</a>
-        <a href="#analytics" data-nav="analytics" class="nav-link">Analytics</a>
+        <a href="#all" data-nav="all" class="nav-link">Recomps</a>
         <a href="#emulators" data-nav="emulators" class="nav-link">Emulators</a>
-        <a href="#tools" data-nav="tools" class="nav-link">Tools Hub</a>
         <a href="#library" data-nav="library" class="nav-link">Library <span class="badge-count" id="saved-count">0</span></a>
+
+        <div class="lg-dropdown-wrap" id="nav-more-wrap">
+          <button type="button" class="nav-link nav-more-trigger" id="nav-more-btn" aria-expanded="false" aria-haspopup="true">
+            <span id="nav-more-label">More</span>
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="lg-popover-menu" id="nav-more-menu" hidden>
+            <a href="#engines" data-nav="engines" class="lg-menu-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              <span data-i18n-nav="engines">Engines Explorer</span>
+            </a>
+            <a href="#radar" data-nav="radar" class="lg-menu-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="12" x2="19" y2="5"/></svg>
+              <span data-i18n-nav="radar">Release Radar</span>
+            </a>
+            <a href="#analytics" data-nav="analytics" class="lg-menu-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+              <span data-i18n-nav="analytics">Analytics & Charts</span>
+            </a>
+            <a href="#tools" data-nav="tools" class="lg-menu-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <span data-i18n-nav="tools">Tools Hub (24+)</span>
+            </a>
+            <a href="#how" data-nav="how" class="lg-menu-item">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span data-i18n-nav="how">Setup & ROM Guide</span>
+            </a>
+          </div>
+        </div>
       </nav>
 
-      <!-- Liquid Glass Capsule Actions (Pure SVG Icons) -->
+      <!-- Compact Liquid Glass Actions -->
       <div class="top-actions">
         <button type="button" class="search-trigger-btn desktop-only" id="search-open" aria-label="Search & Command Palette">
-          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2.2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <span class="search-placeholder desktop-only">Search or Command...</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" fill="none" stroke-width="2.2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <span class="search-placeholder desktop-only">Search...</span>
           <kbd class="search-shortcut desktop-only">Ctrl+K</kbd>
         </button>
 
         <div class="icon-controls-group">
-          <!-- Surprise Me Random Roulette -->
-          <button type="button" class="icon-chip" id="random-roulette-btn" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.spinRandomGame()" title="Surprise Me — Random Compatible Recomp" aria-label="Random Game">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg>
-          </button>
+          <!-- Liquid Glass 4-Theme Picker -->
+          <div class="lg-dropdown-wrap" id="theme-menu-wrap">
+            <button type="button" class="theme-pill-btn" id="theme-toggle" title="Switch Liquid Glass Theme" aria-label="Switch Theme" aria-expanded="false">
+              <span class="theme-swatch-dot" id="theme-active-dot"></span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"/></svg>
+              <span class="theme-pill-text desktop-only" id="theme-label">Theme</span>
+            </button>
+            <div class="lg-popover-menu lg-popover-right" id="theme-popover" hidden>
+              <div class="lg-menu-header" id="theme-menu-header">Liquid Glass Themes</div>
+              <button type="button" class="lg-menu-item theme-opt-btn" data-theme-opt="light">
+                <span class="theme-swatch swatch-light"></span>
+                <span>Light Glass</span>
+              </button>
+              <button type="button" class="lg-menu-item theme-opt-btn" data-theme-opt="midnight">
+                <span class="theme-swatch swatch-midnight"></span>
+                <span>Dark Midnight Glass</span>
+              </button>
+              <button type="button" class="lg-menu-item theme-opt-btn" data-theme-opt="oled">
+                <span class="theme-swatch swatch-oled"></span>
+                <span>OLED Black Glass</span>
+              </button>
+              <button type="button" class="lg-menu-item theme-opt-btn" data-theme-opt="emerald">
+                <span class="theme-swatch swatch-emerald"></span>
+                <span>Cyber Emerald Glass</span>
+              </button>
+            </div>
+          </div>
 
           <!-- Language Switcher -->
           <button type="button" class="icon-chip lang-toggle-chip" id="lang-toggle" title="Switch Language / تغيير اللغة" aria-label="Switch Language">
-            <svg class="globe-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="globe-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"></circle>
               <line x1="2" y1="12" x2="22" y2="12"></line>
               <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
             </svg>
           </button>
 
-          <!-- UI Mode Switcher -->
-          <button type="button" class="icon-chip desktop-only" id="ui-mode-toggle" title="Switch UI Mode" aria-label="Switch UI Mode">
-            <svg viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-            <span id="ui-mode-label" class="sr-only">Mobile UI</span>
-          </button>
-
-          <!-- Obtainium Pack Export CTA -->
-          <button type="button" class="icon-chip desktop-only" id="btn-obtainium-pack" title="Get Obtainium Sync Pack" aria-label="Obtainium Sync">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            <span class="sr-only">Obtainium Sync</span>
-          </button>
+          <!-- Consolidated Quick Actions Menu (No Header Clutter!) -->
+          <div class="lg-dropdown-wrap" id="quick-actions-wrap">
+            <button type="button" class="icon-chip" id="quick-actions-btn" title="Quick Actions & Downloads" aria-label="Quick Actions" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="19" cy="12" r="1.5" fill="currentColor"/></svg>
+            </button>
+            <div class="lg-popover-menu lg-popover-right" id="quick-actions-menu" hidden>
+              <a class="lg-menu-item" href="https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span id="qa-get-apk">Download Android APK</span>
+              </a>
+              <button type="button" class="lg-menu-item" id="random-roulette-btn" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.spinRandomGame()">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg>
+                <span id="qa-random">Surprise Me (Random)</span>
+              </button>
+              <button type="button" class="lg-menu-item" id="btn-obtainium-pack">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span id="qa-obtainium">Obtainium Sync Pack</span>
+              </button>
+              <a class="lg-menu-item" href="#submit" data-nav="submit">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                <span id="qa-submit">Submit New Port</span>
+              </a>
+              <button type="button" class="lg-menu-item desktop-only" id="ui-mode-toggle">
+                <svg viewBox="0 0 24 24" width="15" height="15" stroke="currentColor" fill="none" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                <span id="ui-mode-label">Mobile UI Preview</span>
+              </button>
+            </div>
+          </div>
         </div>
-
-        <!-- Download Android APK Button -->
-        <a class="btn btn-apk-nav desktop-only" href="https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk" target="_blank" rel="noopener" title="Download Android APK">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span class="desktop-only">Get APK</span>
-        </a>
-
-        <!-- Submit Recomp CTA -->
-        <a class="btn btn-primary" href="#submit" data-nav="submit" title="Submit Port to Catalog">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          <span class="desktop-only">Submit</span>
-        </a>
       </div>
     </div>
 
@@ -321,12 +374,12 @@
   </footer>
 
   <div id="gamepad-hud" class="gamepad-hud" hidden></div>
-  <script src="svg_icons.js?v=5.1.0"></script>
-  <script src="catalog.js?v=5.1.0"></script>
-  <script src="emulators.js?v=5.1.0"></script>
-  <script src="package_registry.js?v=5.1.0"></script>
-  <script src="hashes.js?v=5.1.0"></script>
-  <script src="web_features.js?v=5.1.0"></script>
-  <script src="app.js?v=5.1.0"></script>
+  <script src="svg_icons.js?v=5.2.0"></script>
+  <script src="catalog.js?v=5.2.0"></script>
+  <script src="emulators.js?v=5.2.0"></script>
+  <script src="package_registry.js?v=5.2.0"></script>
+  <script src="hashes.js?v=5.2.0"></script>
+  <script src="web_features.js?v=5.2.0"></script>
+  <script src="app.js?v=5.2.0"></script>
 </body>
 </html>

@@ -5,7 +5,10 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-/// Pure W3C SVG Vector Icon Widget & Exclusive ExodeUI Liquid Glass UI Kit Components.
+/// Active Liquid Glass Theme Notifier ('light', 'midnight', 'oled', 'emerald')
+final ValueNotifier<String> appThemeNotifier = ValueNotifier<String>('light');
+
+/// Pure W3C SVG Vector Icon Widget & Multi-Theme ExodeUI Liquid Glass UI Kit Components.
 class AppSvgIcon extends StatelessWidget {
   final String name;
   final double size;
@@ -72,11 +75,14 @@ class AppSvgIcon extends StatelessWidget {
     'sort': '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="15" y2="12"/><line x1="3" y1="18" x2="9" y2="18"/>',
     'tools': '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
     'bag': '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+    'more': '<circle cx="5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="19" cy="12" r="1.5" fill="currentColor"/>',
+    'palette': '<circle cx="13.5" cy="6.5" r="1" fill="currentColor"/><circle cx="17.5" cy="10.5" r="1" fill="currentColor"/><circle cx="8.5" cy="7.5" r="1" fill="currentColor"/><circle cx="6.5" cy="12.5" r="1" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.5-.68 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/>',
+    'moon': '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
   };
 
   @override
   Widget build(BuildContext context) {
-    final effectiveColor = color ?? IconTheme.of(context).color ?? const Color(0xFF0B1320);
+    final effectiveColor = color ?? IconTheme.of(context).color ?? Theme.of(context).colorScheme.onSurface;
     final hex = '#${(effectiveColor.value & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}';
     final body = (_svgBodies[name] ?? _svgBodies['sparkles']!).replaceAll('currentColor', hex);
     final rawSvg =
@@ -122,67 +128,83 @@ class _LiquidGlassBackdropState extends State<LiquidGlassBackdrop> with SingleTi
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: _ctrl,
-      builder: (context, child) {
-        final t = _ctrl.value;
-        final dx1 = math.sin(t * math.pi) * 26;
-        final dy1 = math.cos(t * math.pi) * 22;
-        return Stack(
-          fit: StackFit.expand,
-          children: [
-            Container(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [
-                    Color(0xFFF6EFE6),
-                    Color(0xFFF2EAE0),
-                    Color(0xFFEAF1F8),
-                  ],
+    if (!widget.enabled) return widget.child;
+    return ValueListenableBuilder<String>(
+      valueListenable: appThemeNotifier,
+      builder: (context, themeKey, _) {
+        final List<Color> canvasColors;
+        final double sphereScale;
+        switch (themeKey) {
+          case 'midnight':
+            canvasColors = const [Color(0xFF060C18), Color(0xFF0B162C), Color(0xFF081224)];
+            sphereScale = 0.34;
+            break;
+          case 'oled':
+            canvasColors = const [Color(0xFF000000), Color(0xFF020306), Color(0xFF000000)];
+            sphereScale = 0.18;
+            break;
+          case 'emerald':
+            canvasColors = const [Color(0xFF03100C), Color(0xFF07221A), Color(0xFF041813)];
+            sphereScale = 0.34;
+            break;
+          default:
+            canvasColors = const [Color(0xFFF6EFE6), Color(0xFFF2EAE0), Color(0xFFEAF1F8)];
+            sphereScale = 0.76;
+        }
+        return AnimatedBuilder(
+          animation: _ctrl,
+          builder: (context, child) {
+            final t = _ctrl.value;
+            final dx1 = math.sin(t * math.pi) * 26;
+            final dy1 = math.cos(t * math.pi) * 22;
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                Container(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: canvasColors,
+                    ),
+                  ),
                 ),
-              ),
-            ),
-            // Coral-Orange Sphere (Top-Left)
-            Positioned(
-              top: -70 + dy1,
-              left: -80 + dx1,
-              child: _sphere(300, const Color(0xFFFF6833), const Color(0xFFF45520)),
-            ),
-            // Iris-Violet Sphere (Top-Right)
-            Positioned(
-              top: -50 - dy1,
-              right: -75 - dx1,
-              child: _sphere(280, const Color(0xFF905CFF), const Color(0xFF7438F5)),
-            ),
-            // Cobalt-Azure Sphere (Center-Bottom — Signature ExodeUI Blue!)
-            Positioned(
-              bottom: -60 - dy1,
-              left: 40 - dx1,
-              child: _sphere(360, const Color(0xFF249BFF), const Color(0xFF007AFF)),
-            ),
-            // Sunny Gold Sphere (Bottom-Left)
-            Positioned(
-              bottom: -70 + dy1,
-              left: -60,
-              child: _sphere(210, const Color(0xFFFFE047), const Color(0xFFFFC700)),
-            ),
-            // Emerald Sphere (Bottom-Right)
-            Positioned(
-              bottom: -75,
-              right: -55 + dx1,
-              child: _sphere(200, const Color(0xFF3CD87E), const Color(0xFF24B864)),
-            ),
-            child!,
-          ],
+                Positioned(
+                  top: -70 + dy1,
+                  left: -80 + dx1,
+                  child: _sphere(290, const Color(0xFFFF6833), const Color(0xFFF45520), sphereScale),
+                ),
+                Positioned(
+                  top: -50 - dy1,
+                  right: -75 - dx1,
+                  child: _sphere(270, const Color(0xFF905CFF), const Color(0xFF7438F5), sphereScale),
+                ),
+                Positioned(
+                  bottom: -60 - dy1,
+                  left: 40 - dx1,
+                  child: _sphere(340, const Color(0xFF249BFF), const Color(0xFF007AFF), sphereScale),
+                ),
+                Positioned(
+                  bottom: -70 + dy1,
+                  left: -60,
+                  child: _sphere(200, const Color(0xFFFFE047), const Color(0xFFFFC700), sphereScale),
+                ),
+                Positioned(
+                  bottom: -75,
+                  right: -55 + dx1,
+                  child: _sphere(200, const Color(0xFF3CD87E), const Color(0xFF24B864), sphereScale),
+                ),
+                child!,
+              ],
+            );
+          },
+          child: widget.child,
         );
       },
-      child: widget.child,
     );
   }
 
-  Widget _sphere(double size, Color inner, Color mid) {
+  Widget _sphere(double size, Color inner, Color mid, double alphaScale) {
     return IgnorePointer(
       child: Container(
         width: size,
@@ -191,8 +213,8 @@ class _LiquidGlassBackdropState extends State<LiquidGlassBackdrop> with SingleTi
           shape: BoxShape.circle,
           gradient: RadialGradient(
             colors: [
-              inner.withOpacity(0.78),
-              mid.withOpacity(0.55),
+              inner.withOpacity((0.85 * alphaScale).clamp(0.0, 1.0)),
+              mid.withOpacity((0.60 * alphaScale).clamp(0.0, 1.0)),
               mid.withOpacity(0.0),
             ],
             stops: const [0.0, 0.62, 1.0],
@@ -203,7 +225,7 @@ class _LiquidGlassBackdropState extends State<LiquidGlassBackdrop> with SingleTi
   }
 }
 
-/// ExodeUI Liquid Glass Capsule Surface (Refractive Frosted Blur + Specular Rim)
+/// ExodeUI Liquid Glass Capsule Surface (Adapts across Light, Midnight, OLED & Emerald Glass!)
 class LiquidGlassCapsule extends StatelessWidget {
   final Widget child;
   final EdgeInsetsGeometry padding;
@@ -212,16 +234,33 @@ class LiquidGlassCapsule extends StatelessWidget {
   const LiquidGlassCapsule({
     super.key,
     required this.child,
-    this.padding = const EdgeInsets.all(14),
-    this.borderRadius = 22,
+    this.padding = const EdgeInsets.all(12),
+    this.borderRadius = 18,
   });
 
   @override
   Widget build(BuildContext context) {
+    final isLight = Theme.of(context).brightness == Brightness.light;
+    final themeKey = appThemeNotifier.value;
+    final List<Color> gradColors;
+    final Color rimColor;
+    if (isLight) {
+      gradColors = [Colors.white.withOpacity(0.74), Colors.white.withOpacity(0.44), Colors.white.withOpacity(0.62)];
+      rimColor = Colors.white.withOpacity(0.90);
+    } else if (themeKey == 'oled') {
+      gradColors = [const Color(0xFF181A22).withOpacity(0.82), const Color(0xFF0C0E14).withOpacity(0.68), const Color(0xFF14161E).withOpacity(0.76)];
+      rimColor = Colors.white.withOpacity(0.16);
+    } else if (themeKey == 'emerald') {
+      gradColors = [const Color(0xFF0E3026).withOpacity(0.74), const Color(0xFF071E18).withOpacity(0.54), const Color(0xFF0B2820).withOpacity(0.66)];
+      rimColor = const Color(0xFF6EE7B7).withOpacity(0.28);
+    } else {
+      gradColors = [const Color(0xFF162442).withOpacity(0.74), const Color(0xFF0D172C).withOpacity(0.54), const Color(0xFF121F3A).withOpacity(0.66)];
+      rimColor = const Color(0xFF93C5FD).withOpacity(0.25);
+    }
     return ClipRRect(
       borderRadius: BorderRadius.circular(borderRadius),
       child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
+        filter: ImageFilter.blur(sigmaX: 22, sigmaY: 22),
         child: Container(
           padding: padding,
           decoration: BoxDecoration(
@@ -229,18 +268,14 @@ class LiquidGlassCapsule extends StatelessWidget {
             gradient: LinearGradient(
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
-              colors: [
-                Colors.white.withOpacity(0.72),
-                Colors.white.withOpacity(0.42),
-                Colors.white.withOpacity(0.60),
-              ],
+              colors: gradColors,
             ),
-            border: Border.all(color: Colors.white.withOpacity(0.90), width: 1.5),
+            border: Border.all(color: rimColor, width: 1.2),
             boxShadow: [
               BoxShadow(
-                color: const Color(0xFF0F1E41).withOpacity(0.11),
-                blurRadius: 28,
-                offset: const Offset(0, 10),
+                color: Colors.black.withOpacity(isLight ? 0.09 : 0.36),
+                blurRadius: 22,
+                offset: const Offset(0, 8),
               ),
             ],
           ),
@@ -251,7 +286,7 @@ class LiquidGlassCapsule extends StatelessWidget {
   }
 }
 
-/// Signature ExodeUI Floating Pill Tab Bar + Detached Circular Search Orb (1:1 ExodeUI Liquid Glass UI Kit!)
+/// Compact ExodeUI Floating Pill Tab Bar + Detached Circular Search Orb (Multi-Theme Liquid Glass!)
 class ExodeFloatingGlassDock extends StatelessWidget {
   final int currentIndex;
   final List<({String icon, String label})> tabs;
@@ -268,38 +303,46 @@ class ExodeFloatingGlassDock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final isLight = Theme.of(context).brightness == Brightness.light;
+    final primary = Theme.of(context).colorScheme.primary;
+    final onSurf = Theme.of(context).colorScheme.onSurface;
+    final themeKey = appThemeNotifier.value;
+    final List<Color> barGrad = isLight
+        ? [Colors.white.withOpacity(0.72), Colors.white.withOpacity(0.42), Colors.white.withOpacity(0.60)]
+        : themeKey == 'oled'
+            ? [const Color(0xFF181A24).withOpacity(0.86), const Color(0xFF0A0C10).withOpacity(0.74), const Color(0xFF14161E).withOpacity(0.82)]
+            : themeKey == 'emerald'
+                ? [const Color(0xFF0C2E24).withOpacity(0.80), const Color(0xFF061B15).withOpacity(0.64), const Color(0xFF0A261E).withOpacity(0.74)]
+                : [const Color(0xFF14223E).withOpacity(0.80), const Color(0xFF0B1528).withOpacity(0.64), const Color(0xFF101D36).withOpacity(0.74)];
+    final Color rimColor = isLight ? Colors.white.withOpacity(0.92) : primary.withOpacity(0.28);
+
     return SafeArea(
       top: false,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+        padding: const EdgeInsets.fromLTRB(12, 0, 12, 8),
         child: Row(
           children: [
-            // Main Refractive Pill Tab Capsule
             Expanded(
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(999),
                 child: BackdropFilter(
-                  filter: ImageFilter.blur(sigmaX: 26, sigmaY: 26),
+                  filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
                   child: Container(
-                    height: 62,
-                    padding: const EdgeInsets.all(5),
+                    height: 54,
+                    padding: const EdgeInsets.all(4),
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(999),
                       gradient: LinearGradient(
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
-                        colors: [
-                          Colors.white.withOpacity(0.68),
-                          Colors.white.withOpacity(0.38),
-                          Colors.white.withOpacity(0.58),
-                        ],
+                        colors: barGrad,
                       ),
-                      border: Border.all(color: Colors.white.withOpacity(0.92), width: 1.5),
+                      border: Border.all(color: rimColor, width: 1.2),
                       boxShadow: [
                         BoxShadow(
-                          color: const Color(0xFF0F1E41).withOpacity(0.16),
-                          blurRadius: 28,
-                          offset: const Offset(0, 10),
+                          color: Colors.black.withOpacity(isLight ? 0.14 : 0.45),
+                          blurRadius: 24,
+                          offset: const Offset(0, 8),
                         ),
                       ],
                     ),
@@ -307,13 +350,13 @@ class ExodeFloatingGlassDock extends StatelessWidget {
                       children: List.generate(tabs.length, (i) {
                         final selected = i == currentIndex;
                         final item = tabs[i];
-                        final fg = selected ? const Color(0xFF007AFF) : const Color(0xFF0B1320);
+                        final fg = selected ? primary : onSurf;
                         return Expanded(
                           child: GestureDetector(
                             behavior: HitTestBehavior.opaque,
                             onTap: () => onSelectTab(i),
                             child: AnimatedContainer(
-                              duration: const Duration(milliseconds: 240),
+                              duration: const Duration(milliseconds: 220),
                               curve: Curves.easeOutCubic,
                               decoration: BoxDecoration(
                                 borderRadius: BorderRadius.circular(999),
@@ -321,34 +364,26 @@ class ExodeFloatingGlassDock extends StatelessWidget {
                                     ? LinearGradient(
                                         begin: Alignment.topCenter,
                                         end: Alignment.bottomCenter,
-                                        colors: [
-                                          Colors.white.withOpacity(0.95),
-                                          Colors.white.withOpacity(0.74),
-                                        ],
+                                        colors: isLight
+                                            ? [Colors.white.withOpacity(0.95), Colors.white.withOpacity(0.76)]
+                                            : [primary.withOpacity(0.26), primary.withOpacity(0.14)],
                                       )
                                     : null,
-                                border: selected ? Border.all(color: Colors.white, width: 1.2) : null,
-                                boxShadow: selected
-                                    ? [
-                                        BoxShadow(
-                                          color: const Color(0xFF0055CC).withOpacity(0.14),
-                                          blurRadius: 12,
-                                          offset: const Offset(0, 4),
-                                        ),
-                                      ]
+                                border: selected
+                                    ? Border.all(color: isLight ? Colors.white : primary.withOpacity(0.55), width: 1.1)
                                     : null,
                               ),
                               child: Column(
                                 mainAxisAlignment: MainAxisAlignment.center,
                                 children: [
-                                  AppSvgIcon(item.icon, size: 19, color: fg),
-                                  const SizedBox(height: 2),
+                                  AppSvgIcon(item.icon, size: 17, color: fg),
+                                  const SizedBox(height: 1.5),
                                   Text(
                                     item.label,
                                     maxLines: 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: TextStyle(
-                                      fontSize: 10.5,
+                                      fontSize: 9.8,
                                       fontWeight: selected ? FontWeight.w800 : FontWeight.w700,
                                       color: fg,
                                     ),
@@ -364,38 +399,33 @@ class ExodeFloatingGlassDock extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(width: 10),
-            // Detached Circular Liquid Glass Search Orb
+            const SizedBox(width: 8),
             GestureDetector(
               onTap: onSearchTap,
               child: ClipOval(
                 child: BackdropFilter(
-                  filter: ImageFilter.blur(sigmaX: 26, sigmaY: 26),
+                  filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
                   child: Container(
-                    width: 58,
-                    height: 58,
+                    width: 50,
+                    height: 50,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
                       gradient: LinearGradient(
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
-                        colors: [
-                          Colors.white.withOpacity(0.78),
-                          Colors.white.withOpacity(0.46),
-                          Colors.white.withOpacity(0.68),
-                        ],
+                        colors: barGrad,
                       ),
-                      border: Border.all(color: Colors.white.withOpacity(0.95), width: 1.5),
+                      border: Border.all(color: rimColor, width: 1.2),
                       boxShadow: [
                         BoxShadow(
-                          color: const Color(0xFF0F1E41).withOpacity(0.16),
-                          blurRadius: 24,
-                          offset: const Offset(0, 8),
+                          color: Colors.black.withOpacity(isLight ? 0.14 : 0.45),
+                          blurRadius: 20,
+                          offset: const Offset(0, 6),
                         ),
                       ],
                     ),
-                    child: const Center(
-                      child: AppSvgIcon('search', size: 22, color: Color(0xFF0B1320)),
+                    child: Center(
+                      child: AppSvgIcon('search', size: 19, color: onSurf),
                     ),
                   ),
                 ),

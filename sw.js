@@ -1,15 +1,15 @@
-const CACHE_NAME = 'droidrecomp-liquid-glass-v5.1.0';
+const CACHE_NAME = 'droidrecomp-liquid-glass-v5.2.0';
 const SHELL_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=5.1.0',
-  './svg_icons.js?v=5.1.0',
-  './catalog.js?v=5.1.0',
-  './emulators.js?v=5.1.0',
-  './package_registry.js?v=5.1.0',
-  './hashes.js?v=5.1.0',
-  './web_features.js?v=5.1.0',
-  './app.js?v=5.1.0',
+  './styles.css?v=5.2.0',
+  './svg_icons.js?v=5.2.0',
+  './catalog.js?v=5.2.0',
+  './emulators.js?v=5.2.0',
+  './package_registry.js?v=5.2.0',
+  './hashes.js?v=5.2.0',
+  './web_features.js?v=5.2.0',
+  './app.js?v=5.2.0',
   './manifest.json',
   './favicon.svg',
   './DroidRecomp Logo.svg'

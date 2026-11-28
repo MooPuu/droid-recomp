@@ -79,7 +79,7 @@ class _CompanionSuiteScreenState extends State<CompanionSuiteScreen> with Single
         ),
       ),
       body: LiquidGlassBackdrop(
-        enabled: isGlass,
+        enabled: true,
         child: TabBarView(
           controller: _tabController,
           children: [

@@ -74,8 +74,9 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
     final list = _items;
     final current = list.isNotEmpty ? list[_selectedIndex.clamp(0, list.length - 1)] : null;
     final isAr = widget.isAr;
-    const accent = Color(0xFF007AFF);
-    const ink = Color(0xFF0B1320);
+    final accent = Theme.of(context).colorScheme.primary;
+    final ink = Theme.of(context).colorScheme.onSurface;
+    final muted = Theme.of(context).brightness == Brightness.light ? const Color(0xFF42526B) : const Color(0xFF94A3B8);
 
     return CallbackShortcuts(
       bindings: {
@@ -96,21 +97,19 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
         focusNode: _rootFocus,
         autofocus: true,
         child: Scaffold(
-          backgroundColor: const Color(0xFFF4EDE4),
           appBar: AppBar(
-            backgroundColor: Colors.white.withOpacity(0.55),
             elevation: 0,
             leading: IconButton(
-              icon: const AppSvgIcon('arrow_back', color: ink, size: 20),
+              icon: AppSvgIcon('arrow_back', color: ink, size: 20),
               onPressed: () => Navigator.of(context).pop(),
             ),
             title: Row(
               children: [
-                const AppSvgIcon('gamepad', color: accent, size: 22),
+                AppSvgIcon('gamepad', color: accent, size: 20),
                 const SizedBox(width: 8),
                 Text(
-                  isAr ? 'وضع المنصة المحمولة (Liquid Glass)' : 'Handheld Console Mode',
-                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: ink),
+                  isAr ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
+                  style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16.5, color: ink),
                 ),
               ],
             ),
@@ -133,7 +132,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
               children: [
                 if (current != null)
                   Padding(
-                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 10),
+                    padding: const EdgeInsets.fromLTRB(16, 10, 16, 8),
                     child: LiquidGlassCapsule(
                       child: Row(
                         children: [
@@ -144,11 +143,11 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                 Row(
                                   children: [
                                     Container(
-                                      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
+                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2.5),
                                       decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(999)),
                                       child: Text(
                                         current.originFormatted.toString(),
-                                        style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 11),
+                                        style: TextStyle(color: Theme.of(context).colorScheme.onPrimary, fontWeight: FontWeight.w900, fontSize: 10.5),
                                       ),
                                     ),
                                     const SizedBox(width: 8),
@@ -157,47 +156,47 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                         '${current.version} • ${current.engine}',
                                         maxLines: 1,
                                         overflow: TextOverflow.ellipsis,
-                                        style: const TextStyle(color: Color(0xFF37475E), fontSize: 12, fontWeight: FontWeight.w600),
+                                        style: TextStyle(color: muted, fontSize: 11.5, fontWeight: FontWeight.w600),
                                       ),
                                     ),
                                   ],
                                 ),
-                                const SizedBox(height: 6),
+                                const SizedBox(height: 5),
                                 Text(
                                   current.name.toString(),
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: ink),
+                                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w900, color: ink),
                                 ),
-                                const SizedBox(height: 4),
+                                const SizedBox(height: 3),
                                 Text(
                                   (isAr && current.blurbAr.toString().isNotEmpty ? current.blurbAr : current.blurb).toString(),
                                   maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(fontSize: 12.5, color: Color(0xFF37475E)),
+                                  style: TextStyle(fontSize: 12, color: muted),
                                 ),
                               ],
                             ),
                           ),
-                          const SizedBox(width: 12),
+                          const SizedBox(width: 10),
                           ElevatedButton.icon(
                             style: ElevatedButton.styleFrom(
                               backgroundColor: accent,
-                              foregroundColor: Colors.white,
-                              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                              foregroundColor: Theme.of(context).colorScheme.onPrimary,
+                              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
                               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
                             ),
                             onPressed: () => _activateCurrent(launchIfInstalled: true),
                             icon: AppSvgIcon(
                               widget.installedIds.contains(current.id) ? 'play' : 'external',
-                              size: 16,
-                              color: Colors.white,
+                              size: 15,
+                              color: Theme.of(context).colorScheme.onPrimary,
                             ),
                             label: Text(
                               widget.installedIds.contains(current.id)
                                   ? (isAr ? 'تشغيل' : 'LAUNCH')
                                   : (isAr ? 'التفاصيل' : 'DETAILS'),
-                              style: const TextStyle(fontWeight: FontWeight.w900),
+                              style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 12),
                             ),
                           ),
                         ],
@@ -209,7 +208,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                   child: ListView.builder(
                     controller: _scrollController,
                     scrollDirection: Axis.horizontal,
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+                    padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
                     itemCount: list.length,
                     itemBuilder: (context, idx) {
                       final g = list[idx];
@@ -221,21 +220,21 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                         },
                         child: AnimatedContainer(
                           duration: const Duration(milliseconds: 180),
-                          width: focused ? 158 : 140,
-                          margin: const EdgeInsets.only(right: 14),
+                          width: focused ? 152 : 134,
+                          margin: const EdgeInsets.only(right: 12),
                           decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(18),
-                            border: Border.all(color: focused ? accent : Colors.white.withOpacity(0.9), width: focused ? 3.5 : 1.5),
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(color: focused ? accent : Colors.white.withOpacity(0.35), width: focused ? 3.0 : 1.2),
                             boxShadow: [
                               BoxShadow(
-                                color: focused ? accent.withOpacity(0.35) : const Color(0xFF0F1E41).withOpacity(0.12),
-                                blurRadius: focused ? 22 : 12,
+                                color: focused ? accent.withOpacity(0.35) : Colors.black.withOpacity(0.22),
+                                blurRadius: focused ? 20 : 10,
                                 offset: const Offset(0, 6),
                               ),
                             ],
                           ),
                           child: ClipRRect(
-                            borderRadius: BorderRadius.circular(15),
+                            borderRadius: BorderRadius.circular(14),
                             child: Stack(
                               fit: StackFit.expand,
                               children: [
@@ -244,8 +243,8 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                   gameId: g.id.toString(),
                                   fit: BoxFit.cover,
                                   fallbackBuilder: () => Container(
-                                    color: Colors.white70,
-                                    child: const Center(child: AppSvgIcon('gamepad', color: ink, size: 34)),
+                                    color: Theme.of(context).cardColor,
+                                    child: Center(child: AppSvgIcon('gamepad', color: ink, size: 32)),
                                   ),
                                 ),
                                 if (widget.installedIds.contains(g.id))

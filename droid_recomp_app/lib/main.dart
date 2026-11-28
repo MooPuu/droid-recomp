@@ -61,70 +61,166 @@ void main() async {
 // THEME & COLOR TOKENS (DroidRecomp Design System)
 // ============================================================================
 class RecompTheme {
-  // Exclusive ExodeUI Liquid Glass UI Kit Tokens
-  static const Color midnight = Color(0xFFF4EDE4);
-  static const Color midnightAlt = Color(0xBCEEF5FC);
+  // Multi-Theme ExodeUI Liquid Glass System: 'light', 'midnight', 'oled', 'emerald'
+  static const Color midnight = Color(0xFF08101E);
+  static const Color midnightAlt = Color(0xFF0E192D);
   static const Color cyan = Color(0xFF007AFF);
   static const Color steelBlue = Color(0xFF5856D6);
   static const Color frost = Color(0xFF0B1320);
-  static const Color muted = Color(0xFF37475E);
+  static const Color muted = Color(0xFF42526B);
   static const Color line = Color(0xE0FFFFFF);
   static const Color glass = Color(0x94FFFFFF);
   static const Color turnipGold = Color(0xFFD97706);
   static const Color successGreen = Color(0xFF0D9F58);
 
-  static bool isLight(BuildContext context) => true;
-  static Color text(BuildContext context) => frost;
-  static Color textMuted(BuildContext context) => muted;
-  static Color cardBg(BuildContext context) => Colors.white.withOpacity(0.60);
-  static Color cardFootBg(BuildContext context) => Colors.white.withOpacity(0.44);
-  static Color border(BuildContext context) => Colors.white.withOpacity(0.88);
-  static Color primary(BuildContext context) => cyan;
-  static Color primaryText(BuildContext context) => Colors.white;
-  static Color btnSoftBg(BuildContext context) => Colors.white.withOpacity(0.68);
-  static Color btnSoftText(BuildContext context) => const Color(0xFF0062CC);
-  static Color chipSelectedText(BuildContext context) => Colors.white;
+  static bool isLight(BuildContext context) => Theme.of(context).brightness == Brightness.light;
+  static Color text(BuildContext context) => Theme.of(context).colorScheme.onSurface;
+  static Color textMuted(BuildContext context) {
+    final k = appThemeNotifier.value;
+    if (k == 'light') return const Color(0xFF42526B);
+    if (k == 'emerald') return const Color(0xFF86EFAC);
+    if (k == 'oled') return const Color(0xFFA1A1AA);
+    return const Color(0xFF94A3B8);
+  }
+  static Color cardBg(BuildContext context) {
+    final k = appThemeNotifier.value;
+    if (k == 'light') return Colors.white.withOpacity(0.62);
+    if (k == 'oled') return const Color(0xFF12141C).withOpacity(0.80);
+    if (k == 'emerald') return const Color(0xFF09241C).withOpacity(0.68);
+    return const Color(0xFF101D36).withOpacity(0.68);
+  }
+  static Color cardFootBg(BuildContext context) {
+    final k = appThemeNotifier.value;
+    if (k == 'light') return Colors.white.withOpacity(0.46);
+    return Colors.black.withOpacity(0.28);
+  }
+  static Color border(BuildContext context) {
+    final k = appThemeNotifier.value;
+    if (k == 'light') return Colors.white.withOpacity(0.88);
+    if (k == 'emerald') return const Color(0xFF6EE7B7).withOpacity(0.26);
+    if (k == 'oled') return Colors.white.withOpacity(0.15);
+    return const Color(0xFF93C5FD).withOpacity(0.24);
+  }
+  static Color primary(BuildContext context) => Theme.of(context).colorScheme.primary;
+  static Color primaryText(BuildContext context) => isLight(context) ? Colors.white : const Color(0xFF04101A);
+  static Color btnSoftBg(BuildContext context) => isLight(context) ? Colors.white.withOpacity(0.72) : primary(context).withOpacity(0.16);
+  static Color btnSoftText(BuildContext context) => primary(context);
+  static Color chipSelectedText(BuildContext context) => primary(context);
 
-  static ThemeData get liquidGlassTheme {
+  static ThemeData get liquidGlassTheme => themeFor('light');
+
+  static ThemeData themeFor(String key) {
+    switch (key) {
+      case 'midnight':
+        return _buildGlassTheme(
+          brightness: Brightness.dark,
+          bg: const Color(0xFF08101E),
+          surface: const Color(0xCC101D36),
+          onSurface: const Color(0xFFF1F5F9),
+          accent: const Color(0xFF38BDF8),
+          secondary: const Color(0xFF6366F1),
+          appBarBg: const Color(0xB80B1528),
+          rim: const Color(0x3D93C5FD),
+          dialogBg: const Color(0xF00D182E),
+        );
+      case 'oled':
+        return _buildGlassTheme(
+          brightness: Brightness.dark,
+          bg: const Color(0xFF000000),
+          surface: const Color(0xD812141C),
+          onSurface: const Color(0xFFFAFAFA),
+          accent: const Color(0xFF34F2E8),
+          secondary: const Color(0xFF0EA5E9),
+          appBarBg: const Color(0xCC06080C),
+          rim: const Color(0x28FFFFFF),
+          dialogBg: const Color(0xF50A0C10),
+        );
+      case 'emerald':
+        return _buildGlassTheme(
+          brightness: Brightness.dark,
+          bg: const Color(0xFF041410),
+          surface: const Color(0xCC09241C),
+          onSurface: const Color(0xFFECFDF5),
+          accent: const Color(0xFF34D399),
+          secondary: const Color(0xFF0EA5E9),
+          appBarBg: const Color(0xBC061A14),
+          rim: const Color(0x426EE7B7),
+          dialogBg: const Color(0xF0061C16),
+        );
+      default:
+        return _buildGlassTheme(
+          brightness: Brightness.light,
+          bg: const Color(0xFFF4EDE4),
+          surface: const Color(0xCCFFFFFF),
+          onSurface: const Color(0xFF0B1320),
+          accent: const Color(0xFF007AFF),
+          secondary: const Color(0xFF5856D6),
+          appBarBg: const Color(0x9EFFFFFF),
+          rim: const Color(0xE0FFFFFF),
+          dialogBg: const Color(0xF2F6FAFF),
+        );
+    }
+  }
+
+  static ThemeData _buildGlassTheme({
+    required Brightness brightness,
+    required Color bg,
+    required Color surface,
+    required Color onSurface,
+    required Color accent,
+    required Color secondary,
+    required Color appBarBg,
+    required Color rim,
+    required Color dialogBg,
+  }) {
+    final isDark = brightness == Brightness.dark;
     return ThemeData(
-      brightness: Brightness.light,
-      scaffoldBackgroundColor: midnight,
-      cardColor: const Color(0x9EFFFFFF),
-      primaryColor: cyan,
-      colorScheme: const ColorScheme.light(
-        primary: cyan,
-        secondary: steelBlue,
-        surface: Color(0xCCFFFFFF),
-        onSurface: frost,
+      brightness: brightness,
+      visualDensity: VisualDensity.compact,
+      scaffoldBackgroundColor: bg,
+      cardColor: surface,
+      primaryColor: accent,
+      colorScheme: ColorScheme(
+        brightness: brightness,
+        primary: accent,
+        onPrimary: isDark ? const Color(0xFF04101A) : Colors.white,
+        secondary: secondary,
+        onSecondary: Colors.white,
+        error: const Color(0xFFFF3B30),
+        onError: Colors.white,
+        surface: surface,
+        onSurface: onSurface,
       ),
       cardTheme: CardTheme(
-        color: Colors.white.withOpacity(0.60),
+        color: surface,
         elevation: 0,
         shape: RoundedRectangleBorder(
-          borderRadius: const BorderRadius.all(Radius.circular(20)),
-          side: BorderSide(color: Colors.white.withOpacity(0.88), width: 1.4),
+          borderRadius: const BorderRadius.all(Radius.circular(16)),
+          side: BorderSide(color: rim, width: 1.2),
         ),
       ),
-      dialogBackgroundColor: const Color(0xF0F6FAFF),
+      dialogBackgroundColor: dialogBg,
       fontFamily: 'Roboto',
-      appBarTheme: const AppBarTheme(
-        backgroundColor: Color(0x96FFFFFF),
+      appBarTheme: AppBarTheme(
+        backgroundColor: appBarBg,
+        toolbarHeight: 50,
         elevation: 0,
         centerTitle: false,
-        iconTheme: IconThemeData(color: frost),
+        iconTheme: IconThemeData(color: onSurface, size: 19),
         titleTextStyle: TextStyle(
-          color: frost,
-          fontSize: 20,
+          color: onSurface,
+          fontSize: 17.5,
           fontWeight: FontWeight.w800,
-          letterSpacing: -0.5,
+          letterSpacing: -0.4,
         ),
       ),
       chipTheme: ChipThemeData(
-        backgroundColor: Colors.white.withOpacity(0.62),
-        selectedColor: Colors.white.withOpacity(0.95),
-        side: BorderSide(color: Colors.white.withOpacity(0.90), width: 1.2),
+        backgroundColor: surface,
+        selectedColor: isDark ? accent.withOpacity(0.24) : Colors.white.withOpacity(0.95),
+        side: BorderSide(color: rim, width: 1.1),
         shape: const StadiumBorder(),
-        labelStyle: const TextStyle(color: frost, fontWeight: FontWeight.w700),
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+        labelStyle: TextStyle(color: onSurface, fontWeight: FontWeight.w700, fontSize: 11.5),
       ),
     );
   }
@@ -678,18 +774,33 @@ class DroidRecompApp extends StatelessWidget {
       valueListenable: appLanguageNotifier,
       builder: (context, langCode, _) {
         final isArabic = langCode == 'ar';
-        return MaterialApp(
-          title: isArabic ? 'درويد ريكومب' : 'DroidRecomp',
-          debugShowCheckedModeBanner: false,
-          theme: RecompTheme.liquidGlassTheme,
-          locale: Locale(langCode),
-          builder: (context, child) {
-            return Directionality(
-              textDirection: isArabic ? TextDirection.rtl : TextDirection.ltr,
-              child: child!,
+        return ValueListenableBuilder<String>(
+          valueListenable: appThemeNotifier,
+          builder: (context, themeKey, _) {
+            final theme = RecompTheme.themeFor(themeKey);
+            final isDark = theme.brightness == Brightness.dark;
+            SystemChrome.setSystemUIOverlayStyle(
+              SystemUiOverlayStyle(
+                statusBarColor: Colors.transparent,
+                statusBarIconBrightness: isDark ? Brightness.light : Brightness.dark,
+                systemNavigationBarColor: theme.scaffoldBackgroundColor,
+                systemNavigationBarIconBrightness: isDark ? Brightness.light : Brightness.dark,
+              ),
+            );
+            return MaterialApp(
+              title: isArabic ? 'درويد ريكومب' : 'DroidRecomp',
+              debugShowCheckedModeBanner: false,
+              theme: theme,
+              locale: Locale(langCode),
+              builder: (context, child) {
+                return Directionality(
+                  textDirection: isArabic ? TextDirection.rtl : TextDirection.ltr,
+                  child: child!,
+                );
+              },
+              home: const MainNavigationScreen(),
             );
           },
-          home: const MainNavigationScreen(),
         );
       },
     );
@@ -760,6 +871,80 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     final prefs = await SharedPreferences.getInstance();
     final savedLang = prefs.getString('app_language') ?? 'en';
     appLanguageNotifier.value = savedLang;
+    final savedTheme = prefs.getString('app_theme') ?? 'light';
+    if (['light', 'midnight', 'oled', 'emerald'].contains(savedTheme)) {
+      appThemeNotifier.value = savedTheme;
+    }
+  }
+
+  Future<void> _setTheme(String key) async {
+    appThemeNotifier.value = key;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('app_theme', key);
+    if (mounted) setState(() {});
+  }
+
+  void _showThemePickerSheet() {
+    final isAr = appLanguageNotifier.value == 'ar';
+    final options = [
+      ('light', isAr ? 'زجاج فاتح (Light Glass)' : 'Light Glass', const Color(0xFFF4EDE4), const Color(0xFF007AFF)),
+      ('midnight', isAr ? 'زجاج ليلي (Midnight Glass)' : 'Dark Midnight Glass', const Color(0xFF08101E), const Color(0xFF38BDF8)),
+      ('oled', isAr ? 'زجاج أوليد أسود (OLED Glass)' : 'OLED Black Glass', const Color(0xFF000000), const Color(0xFF34F2E8)),
+      ('emerald', isAr ? 'زجاج زمردي (Emerald Glass)' : 'Cyber Emerald Glass', const Color(0xFF041410), const Color(0xFF34D399)),
+    ];
+    showModalBottomSheet(
+      context: context,
+      backgroundColor: Theme.of(context).dialogBackgroundColor,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(22))),
+      builder: (sheetCtx) {
+        return SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  isAr ? 'سمات Liquid Glass' : 'Liquid Glass Themes',
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: RecompTheme.text(context)),
+                ),
+                const SizedBox(height: 10),
+                ...options.map((opt) {
+                  final active = appThemeNotifier.value == opt.$1;
+                  return ListTile(
+                    dense: true,
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                    tileColor: active ? opt.$4.withOpacity(0.14) : null,
+                    leading: Container(
+                      width: 24,
+                      height: 24,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        gradient: LinearGradient(colors: [opt.$3, opt.$4]),
+                        border: Border.all(color: opt.$4, width: 1.5),
+                      ),
+                    ),
+                    title: Text(
+                      opt.$2,
+                      style: TextStyle(
+                        fontSize: 13.5,
+                        fontWeight: active ? FontWeight.w800 : FontWeight.w600,
+                        color: active ? opt.$4 : RecompTheme.text(context),
+                      ),
+                    ),
+                    trailing: active ? AppSvgIcon('check', size: 17, color: opt.$4) : null,
+                    onTap: () {
+                      Navigator.pop(sheetCtx);
+                      _setTheme(opt.$1);
+                    },
+                  );
+                }),
+              ],
+            ),
+          ),
+        );
+      },
+    );
   }
 
   Future<void> _toggleLanguage() async {
@@ -1367,10 +1552,12 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
     return Scaffold(
       appBar: AppBar(
+        toolbarHeight: 50,
+        titleSpacing: 12,
         title: Row(
           children: [
             Container(
-              padding: const EdgeInsets.all(4),
+              padding: const EdgeInsets.all(3.5),
               decoration: BoxDecoration(
                 color: RecompTheme.cardBg(context),
                 borderRadius: BorderRadius.circular(8),
@@ -1380,127 +1567,158 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                 borderRadius: BorderRadius.circular(4),
                 child: SvgPicture.asset(
                   'assets/logo.svg',
-                  width: 24,
-                  height: 24,
+                  width: 21,
+                  height: 21,
                   fit: BoxFit.contain,
                 ),
               ),
             ),
-            const SizedBox(width: 10),
+            const SizedBox(width: 8),
             RichText(
               text: TextSpan(
-                style: TextStyle(fontSize: 19, fontFamily: 'Roboto', color: RecompTheme.text(context)),
-                children: const [
-                  TextSpan(text: 'Droid', style: TextStyle(fontWeight: FontWeight.w500)),
-                  TextSpan(text: 'Recomp', style: TextStyle(fontWeight: FontWeight.w900, color: RecompTheme.cyan)),
+                style: TextStyle(fontSize: 17.5, fontFamily: 'Roboto', color: RecompTheme.text(context)),
+                children: [
+                  const TextSpan(text: 'Droid', style: TextStyle(fontWeight: FontWeight.w600)),
+                  TextSpan(text: 'Recomp', style: TextStyle(fontWeight: FontWeight.w900, color: RecompTheme.primary(context))),
                 ],
               ),
             ),
-
           ],
         ),
         actions: [
+          IconButton(
+            visualDensity: VisualDensity.compact,
+            onPressed: _showThemePickerSheet,
+            tooltip: appLanguageNotifier.value == 'ar' ? 'تغيير سمة الزجاج' : 'Switch Liquid Glass Theme',
+            icon: AppSvgIcon('glass', size: 18, color: RecompTheme.primary(context)),
+          ),
           ValueListenableBuilder<String>(
             valueListenable: appLanguageNotifier,
             builder: (context, langCode, _) {
               final isAr = langCode == 'ar';
-              final color = isAr ? const Color(0xFF10B981) : const Color(0xFF38BDF8);
-              return Container(
-                margin: const EdgeInsets.symmetric(horizontal: 4),
-                child: IconButton(
-                  onPressed: _toggleLanguage,
-                  tooltip: isAr ? 'Switch Language to English' : 'التحويل إلى العربية',
-                  icon: AppSvgIcon('globe', size: 20, color: color),
-                  style: IconButton.styleFrom(
-                    backgroundColor: color.withOpacity(0.12),
-                    side: BorderSide(color: color.withOpacity(0.45)),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-                  ),
-                ),
+              return IconButton(
+                visualDensity: VisualDensity.compact,
+                onPressed: _toggleLanguage,
+                tooltip: isAr ? 'Switch Language to English' : 'التحويل إلى العربية',
+                icon: AppSvgIcon('globe', size: 18, color: RecompTheme.text(context)),
               );
             },
           ),
-          IconButton(
-            icon: const AppSvgIcon('dice', size: 19),
-            tooltip: appLanguageNotifier.value == 'ar' ? 'اختر لي لعبة عشوائية' : 'Surprise Me — Random Compatible Port',
-            onPressed: () {
-              final pool = _allGames.where((g) => g.downloadStatus != 'source_only' && g.isPlayable).toList();
-              if (pool.isNotEmpty) {
-                pool.shuffle();
-                _openGameDetail(pool.first);
+          PopupMenuButton<String>(
+            tooltip: appLanguageNotifier.value == 'ar' ? 'المزيد والأدوات' : 'More & Companion Tools',
+            icon: AppSvgIcon('more', size: 19, color: RecompTheme.text(context)),
+            color: Theme.of(context).dialogBackgroundColor,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(16),
+              side: BorderSide(color: RecompTheme.border(context)),
+            ),
+            onSelected: (val) {
+              final isAr = appLanguageNotifier.value == 'ar';
+              if (val == 'suite') {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => CompanionSuiteScreen(
+                      allGames: _allGames,
+                      emulatorsCount: _allEmulators.length,
+                      installedIds: _installedIds,
+                      bookmarkedIds: _bookmarkedIds,
+                      isAr: isAr,
+                      onOpenDetail: (g) => _openGameDetail(g as RecompGame),
+                    ),
+                  ),
+                );
+              } else if (val == 'tools') {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => ToolsHubScreen(
+                      launcherChannel: _launcherChannel,
+                      isAr: isAr,
+                      onForceOtaSync: () async {
+                        await _runBackgroundOtaSync();
+                        await _loadBookmarks();
+                        await _loadInstalled();
+                      },
+                    ),
+                  ),
+                );
+              } else if (val == 'console') {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => ConsoleShelfScreen(
+                      allGames: _allGames,
+                      installedIds: _installedIds,
+                      isAr: isAr,
+                      onOpenDetail: (g) => _openGameDetail(g as RecompGame),
+                      onLaunchGame: (g) => _launchGame(g as RecompGame),
+                    ),
+                  ),
+                );
+              } else if (val == 'random') {
+                final pool = _allGames.where((g) => g.downloadStatus != 'source_only' && g.isPlayable).toList();
+                if (pool.isNotEmpty) {
+                  pool.shuffle();
+                  _openGameDetail(pool.first);
+                }
+              } else if (val == 'guide') {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => Scaffold(
+                      appBar: AppBar(
+                        title: Text(AppL10n.tr('Setup & ROM Guide'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
+                      ),
+                      body: const GuideTab(),
+                    ),
+                  ),
+                );
               }
             },
-          ),
-          IconButton(
-            icon: const AppSvgIcon('layers', size: 19),
-            tooltip: appLanguageNotifier.value == 'ar' ? 'المحركات والإحصائيات والمقارنة' : 'Engines, Radar, Analytics & Compare',
-            onPressed: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => CompanionSuiteScreen(
-                    allGames: _allGames,
-                    emulatorsCount: _allEmulators.length,
-                    installedIds: _installedIds,
-                    bookmarkedIds: _bookmarkedIds,
-                    isAr: appLanguageNotifier.value == 'ar',
-                    onOpenDetail: (g) => _openGameDetail(g as RecompGame),
-                  ),
+            itemBuilder: (ctx) {
+              final isAr = appLanguageNotifier.value == 'ar';
+              return [
+                PopupMenuItem(
+                  value: 'suite',
+                  child: Row(children: [
+                    AppSvgIcon('layers', size: 17, color: RecompTheme.primary(ctx)),
+                    const SizedBox(width: 10),
+                    Text(isAr ? 'المحركات والرادار والإحصائيات' : 'Engines, Radar & Analytics', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+                  ]),
                 ),
-              );
+                PopupMenuItem(
+                  value: 'tools',
+                  child: Row(children: [
+                    AppSvgIcon('tools', size: 17, color: RecompTheme.primary(ctx)),
+                    const SizedBox(width: 10),
+                    Text(isAr ? 'مركز الأدوات وفحص العتاد' : 'ROM Tools & Hardware Hub', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+                  ]),
+                ),
+                PopupMenuItem(
+                  value: 'console',
+                  child: Row(children: [
+                    AppSvgIcon('gamepad', size: 17, color: RecompTheme.primary(ctx)),
+                    const SizedBox(width: 10),
+                    Text(isAr ? 'وضع المنصة المحمولة' : 'Handheld Console Mode', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+                  ]),
+                ),
+                PopupMenuItem(
+                  value: 'random',
+                  child: Row(children: [
+                    AppSvgIcon('dice', size: 17, color: RecompTheme.primary(ctx)),
+                    const SizedBox(width: 10),
+                    Text(isAr ? 'اختر لي لعبة عشوائية' : 'Surprise Me (Random Port)', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+                  ]),
+                ),
+                PopupMenuItem(
+                  value: 'guide',
+                  child: Row(children: [
+                    AppSvgIcon('book', size: 17, color: RecompTheme.primary(ctx)),
+                    const SizedBox(width: 10),
+                    Text(AppL10n.tr('Setup & ROM Guide'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+                  ]),
+                ),
+              ];
             },
           ),
-          IconButton(
-            icon: const AppSvgIcon('gamepad'),
-            tooltip: appLanguageNotifier.value == 'ar' ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
-            onPressed: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => ConsoleShelfScreen(
-                    allGames: _allGames,
-                    installedIds: _installedIds,
-                    isAr: appLanguageNotifier.value == 'ar',
-                    onOpenDetail: (g) => _openGameDetail(g as RecompGame),
-                    onLaunchGame: (g) => _launchGame(g as RecompGame),
-                  ),
-                ),
-              );
-            },
-          ),
-          IconButton(
-            icon: const AppSvgIcon('tools'),
-            tooltip: appLanguageNotifier.value == 'ar' ? 'مركز الأدوات وفحص العتاد' : 'ROM Tools & Hardware Hub',
-            onPressed: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => ToolsHubScreen(
-                    launcherChannel: _launcherChannel,
-                    isAr: appLanguageNotifier.value == 'ar',
-                    onForceOtaSync: () async {
-                      await _runBackgroundOtaSync();
-                      await _loadBookmarks();
-                      await _loadInstalled();
-                    },
-                  ),
-                ),
-              );
-            },
-          ),
-          IconButton(
-            icon: const AppSvgIcon('book'),
-            tooltip: AppL10n.tr('Setup & ROM Guide'),
-            onPressed: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => Scaffold(
-                    appBar: AppBar(
-                      title: Text(AppL10n.tr('Setup & ROM Guide'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18)),
-                    ),
-                    body: const GuideTab(),
-                  ),
-                ),
-              );
-            },
-          ),
+          const SizedBox(width: 4),
         ],
       ),
       extendBody: true,
@@ -1625,12 +1843,12 @@ class _DiscoverTabState extends State<DiscoverTab> {
     final pcPorts = widget.games.where((g) => g.origin == 'pc_classic').toList();
 
     return ListView(
-      padding: const EdgeInsets.symmetric(vertical: 16),
+      padding: const EdgeInsets.symmetric(vertical: 10),
       children: [
-        // Featured Hero Carousel matching website
+        // Compact Featured Hero Carousel
         if (slides.isNotEmpty)
           SizedBox(
-            height: 330,
+            height: 220,
             child: Stack(
               children: [
                 PageView.builder(
@@ -1942,17 +2160,17 @@ class _DiscoverTabState extends State<DiscoverTab> {
 
   Widget _buildSectionHeader(BuildContext context, String title, {String? icon}) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 5),
       child: Row(
         children: [
           if (icon != null) ...[
-            AppSvgIcon(icon, color: RecompTheme.primary(context), size: 19),
-            const SizedBox(width: 8),
+            AppSvgIcon(icon, color: RecompTheme.primary(context), size: 16),
+            const SizedBox(width: 6),
           ],
           Expanded(
             child: Text(
               title,
-              style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: RecompTheme.text(context)),
+              style: TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: RecompTheme.text(context)),
             ),
           ),
         ],
@@ -1962,27 +2180,27 @@ class _DiscoverTabState extends State<DiscoverTab> {
 
   Widget _buildHorizontalRow(List<RecompGame> list, {bool showRank = false}) {
     return SizedBox(
-      height: 245,
+      height: 206,
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 12),
+        padding: const EdgeInsets.symmetric(horizontal: 10),
         itemCount: list.length,
         itemBuilder: (context, i) {
           final g = list[i];
           return GestureDetector(
             onTap: () => widget.onOpenDetail(g),
             child: Container(
-              width: 140,
-              margin: const EdgeInsets.symmetric(horizontal: 5),
+              width: 122,
+              margin: const EdgeInsets.symmetric(horizontal: 4),
               decoration: BoxDecoration(
                 color: RecompTheme.cardBg(context),
-                borderRadius: BorderRadius.circular(12),
+                borderRadius: BorderRadius.circular(11),
                 border: Border.all(color: RecompTheme.border(context)),
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black.withOpacity(0.06),
-                    blurRadius: 8,
-                    offset: const Offset(0, 3),
+                    blurRadius: 6,
+                    offset: const Offset(0, 2),
                   ),
                 ],
               ),
@@ -1992,17 +2210,17 @@ class _DiscoverTabState extends State<DiscoverTab> {
                   Stack(
                     children: [
                       ClipRRect(
-                        borderRadius: const BorderRadius.vertical(top: Radius.circular(11)),
+                        borderRadius: const BorderRadius.vertical(top: Radius.circular(10)),
                         child: CachedBoxartImage(
                           url: g.cover,
                           gameId: g.id,
-                          height: 175,
+                          height: 148,
                           width: double.infinity,
                           fit: BoxFit.cover,
                           fallbackBuilder: () => Container(
-                            height: 175,
+                            height: 148,
                             color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
-                            child: AppSvgIcon('gamepad', color: RecompTheme.textMuted(context), size: 36),
+                            child: AppSvgIcon('gamepad', color: RecompTheme.textMuted(context), size: 30),
                           ),
                         ),
                       ),

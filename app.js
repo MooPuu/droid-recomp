@@ -32,7 +32,9 @@
   }
   let librarySubTab = 'installed';
   let uiMode = localStorage.getItem('droidrecomp_uimode') || 'auto'; // 'auto', 'desktop', 'mobile'
-  // Exclusive ExodeUI Liquid Glass Design System
+  const VALID_THEMES = ['light', 'midnight', 'oled', 'emerald'];
+  let currentTheme = localStorage.getItem('droidrecomp_theme') || 'light';
+  if (!VALID_THEMES.includes(currentTheme)) currentTheme = 'light';
   let currentLang = localStorage.getItem('droidrecomp_lang') || 'en'; // 'en', 'ar'
   let isAr = (currentLang === 'ar');
 
@@ -316,21 +318,37 @@
 
   function updateNavTranslations() {
     // Desktop Nav
-    const navLinks = document.querySelectorAll('.main-nav .nav-link');
+    const navLinks = document.querySelectorAll('.main-nav .nav-link[data-nav]');
     navLinks.forEach(link => {
       const navKey = link.getAttribute('data-nav');
       if (navKey === 'discover') link.textContent = t('discover');
-      else if (navKey === 'all') link.textContent = t('browse');
+      else if (navKey === 'all') link.textContent = currentLang === 'ar' ? 'الألعاب' : 'Recomps';
       else if (navKey === 'emulators') link.textContent = t('emulators');
-      else if (navKey === 'top') link.textContent = t('topCharts');
-      else if (navKey === 'handheld') link.textContent = t('handhelds');
-      else if (navKey === 'tools') link.textContent = t('toolsHub');
-      else if (navKey === 'engines') link.textContent = t('enginesNav');
-      else if (navKey === 'radar') link.textContent = t('radarNav');
-      else if (navKey === 'analytics') link.textContent = t('analyticsNav');
-      else if (navKey === 'how') link.textContent = t('setupGuide');
       else if (navKey === 'library') link.innerHTML = `${t('library')} <span class="badge-count" id="saved-count">${savedGames.length}</span>`;
     });
+
+    const moreLabel = document.getElementById('nav-more-label');
+    if (moreLabel) moreLabel.textContent = currentLang === 'ar' ? 'المزيد' : 'More';
+    document.querySelectorAll('[data-i18n-nav]').forEach(el => {
+      const k = el.getAttribute('data-i18n-nav');
+      if (k === 'engines') el.textContent = t('enginesNav');
+      else if (k === 'radar') el.textContent = t('radarNav');
+      else if (k === 'analytics') el.textContent = t('analyticsNav');
+      else if (k === 'tools') el.textContent = t('toolsHub');
+      else if (k === 'how') el.textContent = t('setupGuide');
+    });
+
+    const qaApk = document.getElementById('qa-get-apk');
+    if (qaApk) qaApk.textContent = t('getApk');
+    const qaRandom = document.getElementById('qa-random');
+    if (qaRandom) qaRandom.textContent = currentLang === 'ar' ? 'اختر لي لعبة عشوائية' : 'Surprise Me (Random)';
+    const qaObt = document.getElementById('qa-obtainium');
+    if (qaObt) qaObt.textContent = t('obtainiumSync');
+    const qaSub = document.getElementById('qa-submit');
+    if (qaSub) qaSub.textContent = t('submitPort');
+    const thHead = document.getElementById('theme-menu-header');
+    if (thHead) thHead.textContent = currentLang === 'ar' ? 'سمات الزجاج السائل' : 'Liquid Glass Themes';
+    updateThemeBadge();
 
     // Mobile Nav
     const mItems = document.querySelectorAll('.mobile-nav .mobile-nav-item');
@@ -422,12 +440,38 @@
 
   }
 
-  function applyTheme() {
-    document.documentElement.removeAttribute('data-theme');
-    localStorage.removeItem('droidrecomp_theme');
+  const THEME_NAMES = {
+    light: { en: 'Light', ar: 'فاتح' },
+    midnight: { en: 'Midnight', ar: 'ليلي' },
+    oled: { en: 'OLED', ar: 'أوليد' },
+    emerald: { en: 'Emerald', ar: 'زمردي' }
+  };
+
+  function updateThemeBadge() {
+    if (themeLabel && THEME_NAMES[currentTheme]) {
+      themeLabel.textContent = THEME_NAMES[currentTheme][currentLang === 'ar' ? 'ar' : 'en'];
+    }
+    document.querySelectorAll('.theme-opt-btn').forEach(btn => {
+      btn.classList.toggle('on', btn.getAttribute('data-theme-opt') === currentTheme);
+    });
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      const bgMap = { light: '#F4EDE4', midnight: '#08101E', oled: '#000000', emerald: '#041410' };
+      metaTheme.setAttribute('content', bgMap[currentTheme] || '#F4EDE4');
+    }
   }
 
-  function toggleTheme() {}
+  function applyTheme() {
+    document.documentElement.setAttribute('data-theme', currentTheme);
+    localStorage.setItem('droidrecomp_theme', currentTheme);
+    updateThemeBadge();
+  }
+
+  function toggleTheme() {
+    const idx = VALID_THEMES.indexOf(currentTheme);
+    currentTheme = VALID_THEMES[(idx + 1) % VALID_THEMES.length];
+    applyTheme();
+  }
 
   // UI Mode (Mobile vs Desktop override)
   function applyUiMode() {
@@ -483,6 +527,11 @@
                       ((currentRoute === 'library' || currentRoute === 'saved') && (dnav === 'library' || dnav === 'saved'));
       el.classList.toggle('on', isMatch);
     });
+    const moreBtn = document.getElementById('nav-more-btn');
+    if (moreBtn) {
+      moreBtn.classList.toggle('on', ['engines', 'radar', 'analytics', 'tools', 'how'].includes(currentRoute));
+    }
+    document.querySelectorAll('.lg-popover-menu').forEach(m => m.setAttribute('hidden', ''));
 
     // Update Origin Pill States
     document.querySelectorAll('[data-origin]').forEach(el => {
@@ -1972,34 +2021,32 @@
             </div>
             ${game.apk_url ? `
               <a class="btn btn-primary btn-full" href="${game.apk_url}" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 <span>${downloadApkBtnText}</span>
               </a>
             ` : ''}
 
-            ${game.obtainium_url ? `
-              <a class="btn btn-secondary btn-full" href="${game.obtainium_url}" title="Add to Obtainium">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                <span>${obtainiumSyncBtnText}</span>
-              </a>
-            ` : ''}
-
-            <button type="button" class="btn btn-secondary btn-full" onclick="window.DroidRecomp.toggleSave('${game.id}', true)">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-              <span id="modal-save-label">${bookmarkBtnText}</span>
-            </button>
-
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
-              <button type="button" class="btn btn-secondary" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.openQrModal('${game.id}', '${escapeHtml(game.name)}')">
-                ${svgIcon('qr', 15)} <span>QR Share</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;">
+              ${game.obtainium_url ? `
+                <a class="btn btn-secondary" href="${game.obtainium_url}" title="Add to Obtainium" style="padding:0 8px;">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  <span>Obtainium</span>
+                </a>
+              ` : ''}
+              <button type="button" class="btn btn-secondary" style="${game.obtainium_url ? '' : 'grid-column:span 2;'}padding:0 8px;" onclick="window.DroidRecomp.toggleSave('${game.id}', true)">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                <span id="modal-save-label">${isSaved ? (isAr ? 'محفوظ' : 'Saved') : (isAr ? 'حفظ' : 'Save')}</span>
               </button>
-              <button type="button" class="btn btn-secondary" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.toggleCompare('${game.id}', event)">
-                ${svgIcon('compare', 15)} <span>${isAr ? 'مقارنة' : 'Compare'}</span>
+              <button type="button" class="btn btn-secondary" style="padding:0 8px;" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.openQrModal('${game.id}', '${escapeHtml(game.name)}')">
+                ${svgIcon('qr', 14)} <span>QR</span>
+              </button>
+              <button type="button" class="btn btn-secondary" style="padding:0 8px;" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.toggleCompare('${game.id}', event)">
+                ${svgIcon('compare', 14)} <span>${isAr ? 'مقارنة' : 'Compare'}</span>
+              </button>
+              <button type="button" class="btn btn-secondary" style="grid-column:span 2;padding:0 8px;" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.shareGameLink('${game.id}', '${escapeHtml(game.name)}')">
+                ${svgIcon('share', 14)} <span>${isAr ? 'مشاركة الرابط' : 'Share Link'}</span>
               </button>
             </div>
-            <button type="button" class="btn btn-secondary btn-full" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.shareGameLink('${game.id}', '${escapeHtml(game.name)}')">
-              ${svgIcon('share', 15)} <span>${isAr ? 'نسخ ومشاركة الرابط' : 'Share Direct Link'}</span>
-            </button>
             ${window.DroidRecompFeatures ? (() => {
               const bStat = window.DroidRecompFeatures.getBacklogStatus(game.id);
               const cols = Object.keys(window.DroidRecompFeatures.getCollections());
@@ -2168,7 +2215,7 @@
 
     if (fromModal) {
       const label = document.getElementById('modal-save-label');
-      if (label) label.textContent = savedGames.includes(id) ? 'In Your Library' : 'Bookmark to Library';
+      if (label) label.textContent = savedGames.includes(id) ? (currentLang === 'ar' ? 'محفوظ' : 'Saved') : (currentLang === 'ar' ? 'حفظ' : 'Save');
     } else if (currentRoute === 'saved') {
       renderSavedView();
     }
@@ -2446,14 +2493,46 @@
       });
     });
 
-    // Theme Toggle
-    if (themeToggle) {
-      themeToggle.addEventListener('click', toggleTheme);
+    // Dropdown Popovers ('More', 'Theme Picker', 'Quick Actions')
+    function setupPopover(btnId, menuId) {
+      const btn = document.getElementById(btnId);
+      const menu = document.getElementById(menuId);
+      if (!btn || !menu) return;
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const wasHidden = menu.hasAttribute('hidden');
+        document.querySelectorAll('.lg-popover-menu').forEach(m => m.setAttribute('hidden', ''));
+        if (wasHidden) menu.removeAttribute('hidden');
+      });
     }
+    setupPopover('nav-more-btn', 'nav-more-menu');
+    setupPopover('theme-toggle', 'theme-popover');
+    setupPopover('quick-actions-btn', 'quick-actions-menu');
+
+    document.querySelectorAll('.theme-opt-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const th = btn.getAttribute('data-theme-opt');
+        if (th && VALID_THEMES.includes(th)) {
+          currentTheme = th;
+          applyTheme();
+        }
+        document.querySelectorAll('.lg-popover-menu').forEach(m => m.setAttribute('hidden', ''));
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.lg-dropdown-wrap')) {
+        document.querySelectorAll('.lg-popover-menu').forEach(m => m.setAttribute('hidden', ''));
+      }
+    });
 
     // UI Mode Toggle
     if (uiModeToggle) {
-      uiModeToggle.addEventListener('click', toggleUiMode);
+      uiModeToggle.addEventListener('click', () => {
+        toggleUiMode();
+        document.querySelectorAll('.lg-popover-menu').forEach(m => m.setAttribute('hidden', ''));
+      });
     }
 
     // Obtainium Pack button

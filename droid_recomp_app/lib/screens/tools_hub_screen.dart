@@ -215,7 +215,7 @@ class _ToolsHubScreenState extends State<ToolsHubScreen> {
           ],
         ),
         body: LiquidGlassBackdrop(
-          enabled: isGlass,
+          enabled: true,
           child: ListView(
             padding: const EdgeInsets.all(16),
             children: [

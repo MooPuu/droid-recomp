@@ -3100,11 +3100,156 @@ html[dir="rtl"] .game-card-tags {
 
 
 /* ==========================================================================
-   EXODEUI LIQUID GLASS UI KIT — Global Wallpaper, Refraction & Capsule UX
+   EXODEUI LIQUID GLASS — 4-THEME ENGINE & COMPACT UI DENSITY SYSTEM
+   Themes: light (Light Glass), midnight (Dark Midnight Glass),
+           oled (OLED Black Glass), emerald (Cyber Emerald Glass)
    ========================================================================== */
+:root,
+html[data-theme="light"] {
+  --midnight: #F4EDE4;
+  --midnight-alt: #EAE3D9;
+  --frost: #0B1320;
+  --muted: #42526B;
+  --cyan: #007AFF;
+  --cyan-glow: rgba(0, 122, 255, 0.26);
+  --cyan-soft: rgba(0, 122, 255, 0.12);
+  --cyan-border: rgba(0, 122, 255, 0.35);
+  --line: rgba(15, 30, 65, 0.10);
+  --line-strong: rgba(255, 255, 255, 0.90);
+  --glass: rgba(255, 255, 255, 0.54);
+  --glass-hover: rgba(255, 255, 255, 0.78);
+  --card-bg: rgba(255, 255, 255, 0.56);
+  --modal-bg: rgba(248, 250, 255, 0.86);
+  --select-bg: rgba(255, 255, 255, 0.72);
+  --select-border: rgba(255, 255, 255, 0.92);
+  --select-opt-bg: #F8FAFC;
+  --brand: linear-gradient(180deg, #148EFF 0%, #007AFF 100%);
+  --brand-h: linear-gradient(135deg, #007AFF 0%, #5856D6 100%);
+  --btn-brand-text: #FFFFFF;
+  --lg-canvas: linear-gradient(145deg, #F6EFE6 0%, #EFE9DF 50%, #EAF1F8 100%);
+  --lg-surface: linear-gradient(150deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.44) 52%, rgba(255, 255, 255, 0.62) 100%);
+  --lg-surface-hover: linear-gradient(150deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.58) 52%, rgba(255, 255, 255, 0.76) 100%);
+  --lg-popover-bg: rgba(250, 252, 255, 0.88);
+  --lg-border: rgba(255, 255, 255, 0.88);
+  --lg-control-bg: rgba(255, 255, 255, 0.62);
+  --lg-pill-strip: rgba(255, 255, 255, 0.32);
+  --lg-pill-active: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.76) 100%);
+  --lg-pill-active-border: #FFFFFF;
+  --lg-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.95), inset 0 -1px 2px rgba(255, 255, 255, 0.50), 0 10px 28px -6px rgba(15, 30, 65, 0.12);
+  --lg-sphere-opacity: 0.78;
+}
+
+html[data-theme="midnight"] {
+  --midnight: #08101E;
+  --midnight-alt: #0E192D;
+  --frost: #F1F5F9;
+  --muted: #94A3B8;
+  --cyan: #38BDF8;
+  --cyan-glow: rgba(56, 189, 248, 0.28);
+  --cyan-soft: rgba(56, 189, 248, 0.14);
+  --cyan-border: rgba(56, 189, 248, 0.42);
+  --line: rgba(148, 163, 184, 0.16);
+  --line-strong: rgba(148, 197, 255, 0.26);
+  --glass: rgba(15, 26, 48, 0.62);
+  --glass-hover: rgba(24, 40, 72, 0.78);
+  --card-bg: rgba(15, 26, 48, 0.60);
+  --modal-bg: rgba(11, 20, 38, 0.88);
+  --select-bg: rgba(15, 26, 48, 0.78);
+  --select-border: rgba(148, 197, 255, 0.24);
+  --select-opt-bg: #0E192D;
+  --brand: linear-gradient(180deg, #38BDF8 0%, #0284C7 100%);
+  --brand-h: linear-gradient(135deg, #38BDF8 0%, #6366F1 100%);
+  --btn-brand-text: #04101E;
+  --lg-canvas: linear-gradient(145deg, #060C18 0%, #0B162C 52%, #081224 100%);
+  --lg-surface: linear-gradient(150deg, rgba(20, 34, 62, 0.68) 0%, rgba(12, 22, 42, 0.48) 52%, rgba(18, 30, 56, 0.62) 100%);
+  --lg-surface-hover: linear-gradient(150deg, rgba(28, 46, 82, 0.80) 0%, rgba(18, 32, 60, 0.60) 52%, rgba(24, 42, 76, 0.74) 100%);
+  --lg-popover-bg: rgba(12, 22, 42, 0.92);
+  --lg-border: rgba(148, 197, 255, 0.22);
+  --lg-control-bg: rgba(18, 32, 58, 0.68);
+  --lg-pill-strip: rgba(8, 15, 30, 0.46);
+  --lg-pill-active: linear-gradient(180deg, rgba(56, 189, 248, 0.26) 0%, rgba(37, 99, 235, 0.20) 100%);
+  --lg-pill-active-border: rgba(56, 189, 248, 0.55);
+  --lg-shadow: inset 0 1px 1.5px rgba(255, 255, 255, 0.16), inset 0 -1px 2px rgba(56, 189, 248, 0.08), 0 12px 30px -6px rgba(0, 0, 0, 0.55);
+  --lg-sphere-opacity: 0.30;
+}
+
+html[data-theme="oled"] {
+  --midnight: #000000;
+  --midnight-alt: #0A0C10;
+  --frost: #FAFAFA;
+  --muted: #A1A1AA;
+  --cyan: #34F2E8;
+  --cyan-glow: rgba(52, 242, 232, 0.28);
+  --cyan-soft: rgba(52, 242, 232, 0.14);
+  --cyan-border: rgba(52, 242, 232, 0.45);
+  --line: rgba(255, 255, 255, 0.11);
+  --line-strong: rgba(255, 255, 255, 0.20);
+  --glass: rgba(18, 20, 26, 0.76);
+  --glass-hover: rgba(28, 32, 40, 0.88);
+  --card-bg: rgba(14, 16, 22, 0.78);
+  --modal-bg: rgba(8, 10, 14, 0.92);
+  --select-bg: rgba(18, 20, 26, 0.88);
+  --select-border: rgba(255, 255, 255, 0.18);
+  --select-opt-bg: #0B0D12;
+  --brand: linear-gradient(180deg, #34F2E8 0%, #0EA5E9 100%);
+  --brand-h: linear-gradient(135deg, #34F2E8 0%, #3B82F6 100%);
+  --btn-brand-text: #020810;
+  --lg-canvas: #000000;
+  --lg-surface: linear-gradient(150deg, rgba(22, 24, 32, 0.78) 0%, rgba(10, 12, 16, 0.64) 52%, rgba(18, 20, 28, 0.74) 100%);
+  --lg-surface-hover: linear-gradient(150deg, rgba(32, 36, 46, 0.88) 0%, rgba(18, 20, 28, 0.74) 52%, rgba(28, 32, 42, 0.84) 100%);
+  --lg-popover-bg: rgba(10, 12, 16, 0.94);
+  --lg-border: rgba(255, 255, 255, 0.15);
+  --lg-control-bg: rgba(20, 22, 30, 0.80);
+  --lg-pill-strip: rgba(255, 255, 255, 0.05);
+  --lg-pill-active: linear-gradient(180deg, rgba(52, 242, 232, 0.24) 0%, rgba(14, 165, 233, 0.18) 100%);
+  --lg-pill-active-border: rgba(52, 242, 232, 0.55);
+  --lg-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.14), 0 12px 30px -6px rgba(0, 0, 0, 0.85);
+  --lg-sphere-opacity: 0.16;
+}
+
+html[data-theme="emerald"] {
+  --midnight: #041410;
+  --midnight-alt: #08221B;
+  --frost: #ECFDF5;
+  --muted: #86EFAC;
+  --cyan: #34D399;
+  --cyan-glow: rgba(52, 211, 153, 0.28);
+  --cyan-soft: rgba(52, 211, 153, 0.14);
+  --cyan-border: rgba(52, 211, 153, 0.45);
+  --line: rgba(110, 231, 183, 0.15);
+  --line-strong: rgba(110, 231, 183, 0.28);
+  --glass: rgba(8, 34, 27, 0.65);
+  --glass-hover: rgba(14, 52, 41, 0.80);
+  --card-bg: rgba(8, 34, 27, 0.62);
+  --modal-bg: rgba(6, 26, 20, 0.90);
+  --select-bg: rgba(10, 40, 32, 0.80);
+  --select-border: rgba(110, 231, 183, 0.26);
+  --select-opt-bg: #072019;
+  --brand: linear-gradient(180deg, #34D399 0%, #059669 100%);
+  --brand-h: linear-gradient(135deg, #34D399 0%, #0EA5E9 100%);
+  --btn-brand-text: #02140E;
+  --lg-canvas: linear-gradient(145deg, #03100C 0%, #07221A 52%, #041813 100%);
+  --lg-surface: linear-gradient(150deg, rgba(12, 46, 36, 0.70) 0%, rgba(6, 28, 22, 0.50) 52%, rgba(10, 40, 32, 0.64) 100%);
+  --lg-surface-hover: linear-gradient(150deg, rgba(18, 62, 49, 0.82) 0%, rgba(10, 38, 30, 0.62) 52%, rgba(16, 54, 42, 0.76) 100%);
+  --lg-popover-bg: rgba(6, 28, 22, 0.94);
+  --lg-border: rgba(110, 231, 183, 0.24);
+  --lg-control-bg: rgba(10, 42, 33, 0.70);
+  --lg-pill-strip: rgba(3, 18, 14, 0.48);
+  --lg-pill-active: linear-gradient(180deg, rgba(52, 211, 153, 0.28) 0%, rgba(16, 185, 129, 0.20) 100%);
+  --lg-pill-active-border: rgba(52, 211, 153, 0.58);
+  --lg-shadow: inset 0 1px 1.5px rgba(167, 243, 208, 0.18), 0 12px 30px -6px rgba(0, 0, 0, 0.60);
+  --lg-sphere-opacity: 0.30;
+}
+
 html, body {
-  background: #F4EDE4 !important;
-  color: #0B1320 !important;
+  background: var(--midnight) !important;
+  color: var(--frost) !important;
+}
+
+.filter-select option,
+.custom-form-select option {
+  background: var(--select-opt-bg);
+  color: var(--frost);
 }
 
 .backdrop {
@@ -3113,140 +3258,367 @@ html, body {
   pointer-events: none;
   z-index: -1;
   overflow: hidden;
-  background: linear-gradient(145deg, #F6EFE6 0%, #EFE9DF 50%, #EAF1F8 100%);
+  background: var(--lg-canvas);
 }
 
 .backdrop-img {
-  opacity: 0.16 !important;
-  filter: blur(70px) saturate(2.1) brightness(1.08) !important;
+  opacity: 0.14 !important;
+  filter: blur(70px) saturate(1.9) !important;
 }
 
-/* Bold ExodeUI Moving Color Spheres (so glass visibly bends what moves behind it!) */
 .lg-sphere {
   position: absolute;
   border-radius: 50%;
   pointer-events: none;
-  filter: blur(18px);
+  filter: blur(22px);
+  opacity: var(--lg-sphere-opacity);
   will-change: transform;
+  transition: opacity 0.4s ease;
 }
 
 .lg-sphere-azure {
-  width: 58vw;
-  height: 58vw;
-  max-width: 780px;
-  max-height: 780px;
+  width: 54vw; height: 54vw; max-width: 720px; max-height: 720px;
   background: radial-gradient(circle at 35% 35%, #249BFF 0%, #007AFF 62%, rgba(0, 122, 255, 0) 74%);
-  bottom: -18vw;
-  left: 22vw;
-  opacity: 0.86;
+  bottom: -18vw; left: 22vw;
   animation: lgFloat1 22s ease-in-out infinite alternate;
 }
-
 .lg-sphere-coral {
-  width: 46vw;
-  height: 46vw;
-  max-width: 620px;
-  max-height: 620px;
+  width: 42vw; height: 42vw; max-width: 560px; max-height: 560px;
   background: radial-gradient(circle at 40% 40%, #FF703B 0%, #F45520 62%, rgba(244, 85, 32, 0) 74%);
-  top: -12vw;
-  left: -10vw;
-  opacity: 0.84;
+  top: -12vw; left: -10vw;
   animation: lgFloat2 26s ease-in-out infinite alternate;
 }
-
 .lg-sphere-violet {
-  width: 44vw;
-  height: 44vw;
-  max-width: 590px;
-  max-height: 590px;
+  width: 40vw; height: 40vw; max-width: 540px; max-height: 540px;
   background: radial-gradient(circle at 40% 40%, #905CFF 0%, #7438F5 62%, rgba(116, 56, 245, 0) 74%);
-  top: -10vw;
-  right: -8vw;
-  opacity: 0.82;
+  top: -10vw; right: -8vw;
   animation: lgFloat3 24s ease-in-out infinite alternate;
 }
-
 .lg-sphere-gold {
-  width: 32vw;
-  height: 32vw;
-  max-width: 420px;
-  max-height: 420px;
+  width: 28vw; height: 28vw; max-width: 380px; max-height: 380px;
   background: radial-gradient(circle at 50% 50%, #FFE047 0%, #FFC700 62%, rgba(255, 199, 0, 0) 74%);
-  bottom: -10vw;
-  left: -6vw;
-  opacity: 0.80;
+  bottom: -10vw; left: -6vw;
   animation: lgFloat2 20s ease-in-out infinite alternate-reverse;
 }
-
 .lg-sphere-emerald {
-  width: 30vw;
-  height: 30vw;
-  max-width: 390px;
-  max-height: 390px;
+  width: 28vw; height: 28vw; max-width: 380px; max-height: 380px;
   background: radial-gradient(circle at 50% 50%, #3CD87E 0%, #24B864 62%, rgba(36, 184, 100, 0) 74%);
-  bottom: -12vw;
-  right: -6vw;
-  opacity: 0.78;
+  bottom: -12vw; right: -6vw;
   animation: lgFloat1 25s ease-in-out infinite alternate-reverse;
 }
 
-@keyframes lgFloat1 {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  100% { transform: translate3d(-45px, -35px, 0) scale(1.06); }
-}
-@keyframes lgFloat2 {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  100% { transform: translate3d(50px, 40px, 0) scale(1.05); }
-}
-@keyframes lgFloat3 {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  100% { transform: translate3d(-40px, 45px, 0) scale(1.07); }
-}
+@keyframes lgFloat1 { 0% { transform: translate3d(0,0,0) scale(1); } 100% { transform: translate3d(-40px,-30px,0) scale(1.05); } }
+@keyframes lgFloat2 { 0% { transform: translate3d(0,0,0) scale(1); } 100% { transform: translate3d(45px,35px,0) scale(1.04); } }
+@keyframes lgFloat3 { 0% { transform: translate3d(0,0,0) scale(1); } 100% { transform: translate3d(-35px,40px,0) scale(1.06); } }
 
-/* Floating Capsule Top Navbar */
+/* COMPACT FLOATING CAPSULE TOP NAVBAR (Zero Clipping!) */
 .top-nav {
   position: sticky !important;
-  top: 12px !important;
-  margin: 12px auto 0 !important;
-  max-width: calc(var(--wrap) - 28px) !important;
-  border-radius: 30px !important;
-  background: linear-gradient(155deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 55%, rgba(255, 255, 255, 0.52) 100%) !important;
-  backdrop-filter: blur(28px) saturate(210%) brightness(1.05) !important;
-  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.05) !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
-  box-shadow:
-    inset 0 2px 3px rgba(255, 255, 255, 0.96),
-    inset 0 -1.5px 3px rgba(255, 255, 255, 0.50),
-    0 14px 36px -6px rgba(15, 30, 65, 0.14) !important;
+  top: 8px !important;
+  margin: 8px auto 0 !important;
+  max-width: calc(var(--wrap) - 24px) !important;
+  border-radius: 24px !important;
+  overflow: visible !important;
+  background: var(--lg-surface) !important;
+  backdrop-filter: blur(28px) saturate(210%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(210%) !important;
+  border: 1.2px solid var(--lg-border) !important;
+  box-shadow: var(--lg-shadow) !important;
 }
 
-/* Inner Capsule Tab Strip & Elevated Milky-White Active Pill (ExodeUI Signature!) */
+.top-in {
+  height: 52px !important;
+  padding: 0 14px !important;
+  gap: 10px !important;
+}
+
+.brand {
+  gap: 8px !important;
+  margin-inline-end: 6px !important;
+}
+.brand-logo-img {
+  width: 28px !important;
+  height: 28px !important;
+}
+.brand-name {
+  font-size: 1.15rem !important;
+}
+
 .main-nav {
-  background: rgba(255, 255, 255, 0.28);
-  padding: 4px;
+  background: var(--lg-pill-strip);
+  padding: 3px;
+  gap: 3px !important;
   border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow: inset 0 1px 2px rgba(15, 30, 65, 0.06);
+  border: 1px solid var(--lg-border);
 }
 
 .nav-link {
-  color: #0B1320 !important;
+  color: var(--frost) !important;
+  font-size: 0.81rem !important;
   font-weight: 700 !important;
+  padding: 5px 11px !important;
   border-radius: 9999px !important;
   border: 1px solid transparent !important;
 }
 
 .nav-link:hover {
-  background: rgba(255, 255, 255, 0.48) !important;
+  background: var(--glass-hover) !important;
 }
 
 .nav-link.on {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.72) 100%) !important;
-  color: #007AFF !important;
-  border: 1px solid rgba(255, 255, 255, 0.98) !important;
-  box-shadow:
-    inset 0 1.5px 1px #FFFFFF,
-    0 4px 14px rgba(0, 80, 190, 0.15) !important;
+  background: var(--lg-pill-active) !important;
+  color: var(--cyan) !important;
+  border: 1px solid var(--lg-pill-active-border) !important;
+  box-shadow: 0 3px 10px var(--cyan-soft) !important;
+}
+
+/* Frosted Liquid Glass Dropdown Popovers ('More', 'Theme', 'Quick Actions') */
+.lg-dropdown-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lg-popover-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 205px;
+  padding: 6px;
+  border-radius: 16px;
+  z-index: 1200;
+  background: var(--lg-popover-bg) !important;
+  backdrop-filter: blur(28px) saturate(210%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(210%) !important;
+  border: 1.2px solid var(--lg-border) !important;
+  box-shadow: var(--lg-shadow), 0 18px 40px rgba(0, 0, 0, 0.28) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lg-popover-menu[hidden] {
+  display: none !important;
+}
+
+.lg-popover-right {
+  left: auto;
+  right: 0;
+}
+
+body.rtl-mode .lg-popover-right {
+  right: auto;
+  left: 0;
+}
+
+.lg-menu-header {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  padding: 5px 10px 4px;
+}
+
+.lg-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 10px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--frost);
+  text-align: start;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.lg-menu-item:hover,
+.lg-menu-item.on {
+  background: var(--cyan-soft);
+  color: var(--cyan);
+}
+
+/* Theme Picker Pill & Swatches */
+.theme-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 33px;
+  padding: 0 11px;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--lg-control-bg) !important;
+  border: 1.2px solid var(--lg-border) !important;
+  color: var(--frost) !important;
+  box-shadow: var(--lg-shadow);
+}
+.theme-pill-btn:hover {
+  border-color: var(--cyan) !important;
+  color: var(--cyan) !important;
+}
+.theme-swatch-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 6px var(--cyan-glow);
+}
+.theme-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+}
+.swatch-light { background: linear-gradient(135deg, #F4EDE4 30%, #007AFF 100%); border-color: rgba(11,19,32,0.25); }
+.swatch-midnight { background: linear-gradient(135deg, #08101E 30%, #38BDF8 100%); }
+.swatch-oled { background: linear-gradient(135deg, #000000 35%, #34F2E8 100%); }
+.swatch-emerald { background: linear-gradient(135deg, #041410 30%, #34D399 100%); }
+
+/* Compact Header Controls & Buttons */
+.top-actions { gap: 6px !important; }
+.icon-controls-group { gap: 5px !important; }
+.search-trigger-btn {
+  height: 33px !important;
+  padding: 0 11px !important;
+  font-size: 0.79rem !important;
+  max-width: 185px;
+}
+.search-placeholder {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.icon-chip {
+  width: 33px !important;
+  height: 33px !important;
+}
+.btn {
+  height: 33px !important;
+  padding: 0 13px !important;
+  font-size: 0.80rem !important;
+  gap: 6px !important;
+}
+
+/* Compact Viewport, Hero, Shelves, Grids & Modal Actions */
+.main-view {
+  padding: 14px var(--gut) 32px !important;
+}
+
+.hero-slider {
+  border-radius: 22px !important;
+  margin-bottom: 22px !important;
+  border: 1.2px solid var(--lg-border) !important;
+  box-shadow: var(--lg-shadow) !important;
+}
+
+.hero-slide {
+  min-height: 235px !important;
+  padding: clamp(18px, 3vw, 28px) !important;
+}
+
+.hero-tags {
+  gap: 6px !important;
+  margin-bottom: 10px !important;
+}
+
+.tag {
+  font-size: 0.66rem !important;
+  padding: 2px 8px !important;
+}
+
+.hero-title {
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem) !important;
+  margin-bottom: 6px !important;
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+}
+
+.hero-lead {
+  font-size: 0.86rem !important;
+  margin-bottom: 14px !important;
+  color: rgba(248, 250, 252, 0.92) !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero-tags .tag {
+  background: rgba(15, 23, 42, 0.48) !important;
+  backdrop-filter: blur(12px);
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+.hero-tags .tag-origin {
+  background: var(--brand-h) !important;
+  color: #FFFFFF !important;
+}
+
+.section-row {
+  margin-top: 20px !important;
+}
+.section-head {
+  margin-bottom: 10px !important;
+}
+.section-title {
+  font-size: 1.12rem !important;
+  gap: 7px !important;
+}
+.rowscroll {
+  gap: 11px !important;
+  padding-bottom: 10px !important;
+}
+.poster-card {
+  flex: 0 0 136px !important;
+  border-radius: 14px !important;
+}
+.poster-info {
+  padding: 7px 9px !important;
+}
+.poster-title {
+  font-size: 0.79rem !important;
+}
+.poster-sub {
+  font-size: 0.68rem !important;
+}
+
+.filter-bar {
+  padding: 9px 12px !important;
+  gap: 8px !important;
+  margin-bottom: 16px !important;
+  border-radius: 14px !important;
+}
+.filter-group {
+  gap: 7px !important;
+}
+.filter-label {
+  font-size: 0.70rem !important;
+}
+.filter-select {
+  font-size: 0.77rem !important;
+  padding: 4px 8px !important;
+}
+.sub-nav-in {
+  padding: 6px 14px !important;
+}
+.pill {
+  font-size: 0.76rem !important;
+  padding: 4px 11px !important;
+}
+
+.games-grid {
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)) !important;
+  gap: 12px !important;
+  margin-bottom: 26px !important;
+}
+
+.modal-sidebar-card {
+  padding: 14px !important;
+  gap: 7px !important;
 }
 
 /* Refractive Liquid Glass Surfaces Across All Cards, Bars, Sheets & Dialogs */
@@ -3268,16 +3640,12 @@ html, body {
 .gamepad-hud,
 .live-release-card,
 .turnip-rec-box {
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.68) 0%, rgba(255, 255, 255, 0.40) 52%, rgba(255, 255, 255, 0.58) 100%) !important;
-  backdrop-filter: blur(28px) saturate(210%) brightness(1.04) !important;
-  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.04) !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.86) !important;
-  box-shadow:
-    inset 0 2px 2.5px rgba(255, 255, 255, 0.96),
-    inset 0 -1.5px 3px rgba(255, 255, 255, 0.52),
-    0 16px 38px -8px rgba(15, 30, 65, 0.14),
-    0 2px 6px rgba(15, 30, 65, 0.04) !important;
-  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background 0.28s ease;
+  background: var(--lg-surface) !important;
+  backdrop-filter: blur(26px) saturate(200%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(200%) !important;
+  border: 1.2px solid var(--lg-border) !important;
+  box-shadow: var(--lg-shadow) !important;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background 0.25s ease;
 }
 
 .game-card:hover,
@@ -3286,14 +3654,11 @@ html, body {
 .tool-card:hover,
 .engine-card:hover,
 .radar-item:hover {
-  transform: translateY(-4px) scale(1.008);
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.54) 52%, rgba(255, 255, 255, 0.72) 100%) !important;
-  box-shadow:
-    inset 0 2px 3px #FFFFFF,
-    0 22px 46px -10px rgba(0, 102, 255, 0.20) !important;
+  transform: translateY(-3px);
+  background: var(--lg-surface-hover) !important;
+  border-color: var(--cyan-border) !important;
 }
 
-/* Tactile Press State (ExodeUI Spring Physics) */
 .btn:active,
 .pill:active,
 .icon-chip:active,
@@ -3301,7 +3666,7 @@ html, body {
 .exode-search-orb:active,
 .game-card:active,
 .poster-card:active {
-  transform: scale(0.965) !important;
+  transform: scale(0.97) !important;
 }
 
 /* Capsule Pills, Controls & Secondary Buttons */
@@ -3314,42 +3679,19 @@ html, body {
 .filter-select,
 .custom-form-input,
 .custom-form-select {
-  background: rgba(255, 255, 255, 0.58) !important;
+  background: var(--lg-control-bg) !important;
   backdrop-filter: blur(18px) saturate(190%);
   -webkit-backdrop-filter: blur(18px) saturate(190%);
-  border: 1.2px solid rgba(255, 255, 255, 0.88) !important;
-  color: #0B1320 !important;
-  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.94), 0 4px 12px rgba(15, 30, 65, 0.07);
+  border: 1.1px solid var(--lg-border) !important;
+  color: var(--frost) !important;
 }
 
 .pill.on,
 .emulators-filter-pill.active,
 .library-tab-btn.active {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.78) 100%) !important;
-  color: #007AFF !important;
-  border-color: #FFFFFF !important;
-  box-shadow: inset 0 1.5px 1px #FFFFFF, 0 6px 16px rgba(0, 122, 255, 0.20) !important;
-}
-
-/* Hero Banner Readability Over Artwork */
-.hero-slider {
-  border-radius: 28px !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
-  box-shadow: 0 20px 48px -12px rgba(15, 30, 65, 0.22) !important;
-}
-
-.hero-content h1,
-.hero-title,
-.hero-lead {
-  color: #FFFFFF !important;
-  text-shadow: 0 2px 14px rgba(11, 19, 32, 0.65);
-}
-
-.hero-tags .tag {
-  background: rgba(255, 255, 255, 0.24) !important;
-  backdrop-filter: blur(14px);
-  color: #FFFFFF !important;
-  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  background: var(--lg-pill-active) !important;
+  color: var(--cyan) !important;
+  border-color: var(--lg-pill-active-border) !important;
 }
 
 /* EXODEUI SIGNATURE FLOATING BOTTOM PILL TAB BAR + DETACHED SEARCH ORB */
@@ -3359,19 +3701,19 @@ html, body {
 
 @media (max-width: 900px) {
   body {
-    padding-bottom: 96px !important;
+    padding-bottom: 84px !important;
   }
   .exode-dock-wrap {
     position: fixed;
-    bottom: 14px;
+    bottom: 10px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 900;
     display: flex;
     align-items: center;
-    gap: 10px;
-    width: calc(100vw - 24px);
-    max-width: 500px;
+    gap: 8px;
+    width: calc(100vw - 20px);
+    max-width: 460px;
     pointer-events: none;
   }
   .exode-dock-wrap > * {
@@ -3380,20 +3722,17 @@ html, body {
   .mobile-nav {
     position: static !important;
     flex: 1;
-    height: 62px !important;
-    padding: 5px !important;
+    height: 54px !important;
+    padding: 4px !important;
     border-radius: 9999px !important;
     display: flex !important;
     align-items: center;
     justify-content: space-around;
-    background: linear-gradient(155deg, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.36) 55%, rgba(255, 255, 255, 0.56) 100%) !important;
-    backdrop-filter: blur(28px) saturate(220%) brightness(1.05) !important;
-    -webkit-backdrop-filter: blur(28px) saturate(220%) brightness(1.05) !important;
-    border: 1.5px solid rgba(255, 255, 255, 0.90) !important;
-    box-shadow:
-      inset 0 2px 3px rgba(255, 255, 255, 0.98),
-      inset 0 -1.5px 3px rgba(255, 255, 255, 0.55),
-      0 14px 34px rgba(15, 30, 65, 0.18) !important;
+    background: var(--lg-surface) !important;
+    backdrop-filter: blur(28px) saturate(210%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(210%) !important;
+    border: 1.2px solid var(--lg-border) !important;
+    box-shadow: var(--lg-shadow) !important;
   }
   .mobile-nav-item {
     flex: 1;
@@ -3404,32 +3743,29 @@ html, body {
     align-items: center;
     justify-content: center;
     gap: 2px;
-    color: #0B1320 !important;
+    color: var(--frost) !important;
     font-weight: 700 !important;
-    font-size: 0.68rem !important;
-    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    font-size: 0.65rem !important;
   }
   .mobile-nav-item.on {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.72) 100%) !important;
-    color: #007AFF !important;
-    box-shadow: inset 0 1.5px 1px #FFFFFF, 0 4px 12px rgba(0, 90, 210, 0.16);
+    background: var(--lg-pill-active) !important;
+    color: var(--cyan) !important;
+    border: 1px solid var(--lg-pill-active-border);
   }
   .exode-search-orb {
-    width: 58px;
-    height: 58px;
+    width: 50px;
+    height: 50px;
     border-radius: 50%;
     flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #0B1320;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.44) 60%, rgba(255, 255, 255, 0.66) 100%) !important;
-    backdrop-filter: blur(28px) saturate(220%) !important;
-    -webkit-backdrop-filter: blur(28px) saturate(220%) !important;
-    border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
-    box-shadow:
-      inset 0 2px 3px #FFFFFF,
-      0 12px 28px rgba(15, 30, 65, 0.18) !important;
+    color: var(--frost);
+    background: var(--lg-surface) !important;
+    backdrop-filter: blur(28px) saturate(210%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(210%) !important;
+    border: 1.2px solid var(--lg-border) !important;
+    box-shadow: var(--lg-shadow) !important;
   }
 }
 
@@ -3438,7 +3774,7 @@ body.mobile-mode .exode-dock-wrap {
 }
 
 .foot {
-  margin: 40px auto 24px !important;
-  max-width: calc(var(--wrap) - 28px);
-  border-radius: 28px !important;
+  margin: 28px auto 18px !important;
+  max-width: calc(var(--wrap) - 24px);
+  border-radius: 22px !important;
 }
