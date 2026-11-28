@@ -1,7 +1,7 @@
 name: droid_recomp_app
 description: "DroidRecomp — Native Console & PC Recompilations for Android"
 publish_to: 'none'
-version: 1.0.0+1
+version: 2.0.0+2
 
 environment:
   sdk: ^3.5.3
@@ -23,5 +23,7 @@ flutter:
   assets:
     - assets/catalog.json
     - assets/emulators.json
+    - assets/package_registry.json
+    - assets/hashes.json
     - assets/logo.png
 

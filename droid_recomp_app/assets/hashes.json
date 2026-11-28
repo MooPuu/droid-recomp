@@ -1,0 +1,156 @@
+{
+  "version": "2.9.0",
+  "updated": "2026-11-28T10:45:00Z",
+  "n64_magic": {
+    "80371240": {
+      "format": "z64 (Big-Endian Native)",
+      "valid": true,
+      "note": "Valid native Big-Endian .z64 format ready for N64Recomp!"
+    },
+    "37804012": {
+      "format": "v64 (Byte-Swapped)",
+      "valid": false,
+      "note": "Byte-swapped .v64 ROM detected! Use the built-in N64 .z64 Converter tool to convert before playing."
+    },
+    "40123780": {
+      "format": "n64 (Little-Endian Word-Swapped)",
+      "valid": false,
+      "note": "Word-swapped .n64 ROM detected! Use the built-in N64 .z64 Converter tool to convert before playing."
+    }
+  },
+  "known_dumps": [
+    {
+      "game_ids": [
+        "zelda-majora-s-mask-2-ship",
+        "2-ship-2-harkinian-2s2h"
+      ],
+      "title": "The Legend of Zelda: Majora's Mask (USA) v1.0",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "d6133ace5afaa0882cf214cf88daba39e266c078",
+      "md5": "2a0a8acb61538235bc1094d297fb6556",
+      "size_bytes": 33554432
+    },
+    {
+      "game_ids": [
+        "zelda-ocarina-of-time-shipwright"
+      ],
+      "title": "The Legend of Zelda: Ocarina of Time (USA) v1.0",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "ad69c91157f6705e8ab06c79fe08aad47bb57ba7",
+      "md5": "5bd1fe107bf8106b2ab6650abecd54d6",
+      "size_bytes": 33554432
+    },
+    {
+      "game_ids": [
+        "zelda-ocarina-of-time-shipwright"
+      ],
+      "title": "The Legend of Zelda: Ocarina of Time (Europe / PAL GC Master Quest Debug)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "cee6bc3c2a634b41728f2af8da54d9bf8cc14099",
+      "md5": "f0b7f35375f9cc8ca1b2d59d78e35405",
+      "size_bytes": 67108864
+    },
+    {
+      "game_ids": [
+        "super-mario-64-ghostship"
+      ],
+      "title": "Super Mario 64 (USA)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce",
+      "md5": "20b854b239203baf6c961b850a4a51a2",
+      "size_bytes": 8388608
+    },
+    {
+      "game_ids": [
+        "banjo-kazooie-recomp"
+      ],
+      "title": "Banjo-Kazooie (USA) v1.0",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "1fe1632098865f639e22c11b9a81ee8f29c75d7a",
+      "md5": "b29599651a13f681c9923d69354bf4a3",
+      "size_bytes": 16777216
+    },
+    {
+      "game_ids": [
+        "mario-kart-64-spaghettikart"
+      ],
+      "title": "Mario Kart 64 (USA)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "579c48e211ae952530ffc8738709f078d5dd215e",
+      "md5": "3a67d9986f54eb282924fca4cd5f6dff",
+      "size_bytes": 12582912
+    },
+    {
+      "game_ids": [
+        "f-zero-x"
+      ],
+      "title": "F-Zero X (USA)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "eebdf246072579c1eb1ffc8221e28a5a1847e969",
+      "md5": "753437d0d811d12ef318e0f1a736f2a3",
+      "size_bytes": 16777216
+    },
+    {
+      "game_ids": [
+        "pokemon-snap"
+      ],
+      "title": "Pokemon Snap (USA)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "dc9fd0a8c8b6f01c8b02821c074a5ca55e72f058",
+      "md5": "4795d842a56be2a33a51218229795b7a",
+      "size_bytes": 16777216
+    },
+    {
+      "game_ids": [
+        "paper-mario"
+      ],
+      "title": "Paper Mario (USA)",
+      "system": "Nintendo 64",
+      "ext": ".z64",
+      "sha1": "3837f44cda784b466c9a2d99df70d77c322b97a0",
+      "md5": "a722f8161ff489943191330bf8416496",
+      "size_bytes": 41943040
+    },
+    {
+      "game_ids": [
+        "super-metroid"
+      ],
+      "title": "Super Metroid (JU) [!]",
+      "system": "SNES",
+      "ext": ".sfc / .smc",
+      "sha1": "da957f0d63d14cb441d215462904c4fa8519c613",
+      "md5": "21f3e98df4780ee1c667b84e57d88675",
+      "size_bytes": 3145728
+    },
+    {
+      "game_ids": [
+        "the-legend-of-zelda-a-link-to-the-past"
+      ],
+      "title": "The Legend of Zelda: A Link to the Past (USA)",
+      "system": "SNES",
+      "ext": ".sfc / .smc",
+      "sha1": "6d4f10a8b10e10dbe624cb23cf03b88bb8252973",
+      "md5": "608c22b8ff930c62dc2de54bcd6eba72",
+      "size_bytes": 1048576
+    },
+    {
+      "game_ids": [
+        "diablo-1-devilutionx"
+      ],
+      "title": "Diablo 1 Retail MPQ (DIABDAT.MPQ)",
+      "system": "Classic PC",
+      "ext": ".mpq",
+      "sha1": "eab532ef10f1b921b9d99b1f1c1d18a4bf1b15a5",
+      "md5": "68f049866b44688a7af65ba766bef75a",
+      "size_bytes": 517500229
+    }
+  ]
+}

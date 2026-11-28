@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="styles.css?v=2.9.0">
+  <link rel="stylesheet" href="styles.css?v=3.0.0">
 
   <!-- Immediate Critical Display Guard (Never allow overlays to render on load) -->
   <style>
@@ -78,6 +78,7 @@
         <a href="#emulators" data-nav="emulators" class="nav-link">Emulators</a>
         <a href="#top" data-nav="top" class="nav-link">Top Charts</a>
         <a href="#handheld" data-nav="handheld" class="nav-link">Handhelds</a>
+        <a href="#tools" data-nav="tools" class="nav-link">Tools Hub</a>
         <a href="#how" data-nav="how" class="nav-link">Setup Guide</a>
         <a href="#library" data-nav="library" class="nav-link">Library <span class="badge-count" id="saved-count">0</span></a>
       </nav>
@@ -288,6 +289,7 @@
         </div>
         <div class="foot-col">
           <h4 id="foot-col-tools">Tools & Legal</h4>
+          <a href="#tools" id="foot-link-tools">ROM Tools & .z64 Converter</a>
           <a href="#how" id="foot-link-how">How to Setup ROMs</a>
           <a href="#obtainium" id="foot-obtainium-link">Obtainium JSON Pack</a>
           <a href="#submit" id="foot-link-submit">Submit New Port</a>
@@ -301,8 +303,12 @@
     </div>
   </footer>
 
-  <script src="catalog.js?v=2.9.0"></script>
-  <script src="emulators.js?v=2.9.0"></script>
-  <script src="app.js?v=2.9.0"></script>
+  <div id="gamepad-hud" class="gamepad-hud" hidden></div>
+  <script src="catalog.js?v=3.0.0"></script>
+  <script src="emulators.js?v=3.0.0"></script>
+  <script src="package_registry.js?v=3.0.0"></script>
+  <script src="hashes.js?v=3.0.0"></script>
+  <script src="web_features.js?v=3.0.0"></script>
+  <script src="app.js?v=3.0.0"></script>
 </body>
 </html>

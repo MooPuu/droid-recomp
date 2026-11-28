@@ -18,3 +18,9 @@ droid_recomp_app/android/local.properties
 # System & OS Files
 .DS_Store
 Thumbs.db
+
+# Android Production Signing Secrets (Never commit private keys)
+*.jks
+*.keystore
+droid_recomp_app/android/key.properties
+droid_recomp_app/android/app/keystore/

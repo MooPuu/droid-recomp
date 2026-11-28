@@ -2,15 +2,17 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:droid_recomp_app/main.dart';
+import 'package:droid_recomp_app/services/ecosystem_services.dart';
 
 void main() {
-  test('Check if catalog.json loads and parses', () {
+  test('Check if catalog.json and emulators.json load and parse cleanly', () {
     final file = File('assets/catalog.json');
     expect(file.existsSync(), isTrue);
     final jsonStr = file.readAsStringSync();
     final data = json.decode(jsonStr);
     final apps = data['apps'] as List<dynamic>;
-    
+    expect(apps.length, greaterThanOrEqualTo(500));
+
     int success = 0;
     for (int i = 0; i < apps.length; i++) {
       try {
@@ -35,6 +37,7 @@ void main() {
     expect(emuFile.existsSync(), isTrue);
     final emuData = json.decode(emuFile.readAsStringSync());
     final emus = emuData['emulators'] as List<dynamic>;
+    expect(emus.length, greaterThanOrEqualTo(60));
     for (int i = 0; i < emus.length; i++) {
       try {
         final e = EmulatorApp.fromJson(emus[i]);
@@ -45,7 +48,75 @@ void main() {
     }
   });
 
-  test('Check AppL10n translations', () {
+  test('Check package_registry.json and hashes.json ecosystem resources', () {
+    final pkgFile = File('assets/package_registry.json');
+    expect(pkgFile.existsSync(), isTrue);
+    final pkgJson = json.decode(pkgFile.readAsStringSync()) as Map<String, dynamic>;
+    final gamesMap = pkgJson['games'] as Map<String, dynamic>;
+    final emusMap = pkgJson['emulators'] as Map<String, dynamic>;
+    expect(gamesMap.length, greaterThanOrEqualTo(500));
+    expect(emusMap.length, greaterThanOrEqualTo(50));
+
+    final hashFile = File('assets/hashes.json');
+    expect(hashFile.existsSync(), isTrue);
+    final hashJson = json.decode(hashFile.readAsStringSync()) as Map<String, dynamic>;
+    final n64Magic = hashJson['n64_magic'] as Map<String, dynamic>;
+    final knownDumps = hashJson['known_dumps'] as List<dynamic>;
+    expect(n64Magic.containsKey('80371240'), isTrue);
+    expect(n64Magic.containsKey('37804012'), isTrue);
+    expect(n64Magic.containsKey('40123780'), isTrue);
+    expect(knownDumps.length, greaterThanOrEqualTo(10));
+  });
+
+  test('Check DeviceHardwareInfo compatibility engine and APK asset resolver', () {
+    const adrenoHw = DeviceHardwareInfo(
+      manufacturer: 'AYN',
+      model: 'Odin 2',
+      soc: 'QCOM SM8550',
+      gpuRenderer: 'Adreno (TM) 740',
+      totalRamMb: 12288,
+      sdkInt: 34,
+      androidRelease: '14',
+    );
+    expect(adrenoHw.isAdreno, isTrue);
+    final optimalVerdict = adrenoHw.evaluateGame(
+      origin: 'x360',
+      turnipRecommended: true,
+      isAlphaOrDev: false,
+      isAr: false,
+    );
+    expect(optimalVerdict.label.contains('Optimal'), isTrue);
+
+    const maliLowRamHw = DeviceHardwareInfo(
+      manufacturer: 'Generic',
+      model: 'Phone',
+      soc: 'MT6895',
+      gpuRenderer: 'Mali-G610 MC6',
+      totalRamMb: 6144,
+      sdkInt: 33,
+      androidRelease: '13',
+    );
+    expect(maliLowRamHw.isAdreno, isFalse);
+    final heavyVerdictAr = maliLowRamHw.evaluateGame(
+      origin: 'switch',
+      turnipRecommended: true,
+      isAlphaOrDev: true,
+      isAr: true,
+    );
+    expect(heavyVerdictAr.label.contains('Adreno'), isTrue);
+
+    final picked = DirectApkInstallerService.pickBestApkAsset({
+      'assets': [
+        {'name': 'Game-Windows-x64.zip', 'browser_download_url': 'https://example.com/win.zip'},
+        {'name': 'Game-Android-x86_64.apk', 'browser_download_url': 'https://example.com/x86.apk'},
+        {'name': 'Game-Android-arm64-v8a.apk', 'browser_download_url': 'https://example.com/arm64.apk'},
+      ]
+    });
+    expect(picked, isNotNull);
+    expect(picked!['name'], equals('Game-Android-arm64-v8a.apk'));
+  });
+
+  test('Check AppL10n translations & strict Arabic terminology', () {
     expect(AppL10n.tr('Discover'), equals('Discover'));
     expect(AppL10n.tr('▶ LAUNCH GAME'), equals('▶ LAUNCH GAME'));
     expect(AppL10n.tr('Android Recomp Setup Guide'), equals('Android Recomp Setup Guide'));

@@ -1,0 +1,11 @@
+DroidRecomp is an open-source catalog, 1-tap game launcher, hardware inspector, and ROM verification toolkit for native ARM64 Android static recompilations, decompilations, clean-room source ports, and curated emulators.
+
+Key Features:
+• 506+ Verified Native Ports & Static Recompilations across 26 console & PC platforms.
+• 60 Curated Android Emulators & Mesa Turnip GPU Driver Suites.
+• Over-The-Air (OTA) Cloud Catalog Sync & Direct In-App GitHub APK Installer.
+• Live SoC / Adreno GPU / RAM Hardware Compatibility Verdicts.
+• Built-in Streaming ROM/ISO SHA-1/MD5/CRC32 Verifier & N64 (.v64/.n64 → .z64) Byte-Swapper.
+• Handheld Console Shelf Mode with Full D-Pad / Controller Navigation.
+• Complete English & Arabic (RTL) Localization + Midnight, Light & Pure OLED Themes.
+• 100% Legal Clean-Room BYOR Architecture — Zero copyrighted ROMs or commercial assets hosted.

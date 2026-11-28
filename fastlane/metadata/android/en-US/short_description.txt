@@ -1,0 +1,1 @@
+Open-source launcher, catalog & ROM toolkit for 506+ native Android ports & emulators.

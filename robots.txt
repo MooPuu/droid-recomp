@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moopuu.github.io/droid-recomp/sitemap.xml

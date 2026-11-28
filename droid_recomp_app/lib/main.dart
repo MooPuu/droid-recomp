@@ -4,6 +4,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'services/ecosystem_services.dart';
+import 'widgets/cached_boxart.dart';
+import 'screens/tools_hub_screen.dart';
+import 'screens/console_shelf_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -807,10 +811,39 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     super.initState();
     _loadTheme();
     _loadLanguage();
+    EcosystemRegistry.instance.ensureLoaded();
+    DeviceHardwareInfo.detect(_launcherChannel).then((_) {
+      if (mounted) setState(() {});
+    });
     _loadCatalog();
     _loadEmulators();
     _loadBookmarks();
     _loadInstalled();
+    _runBackgroundOtaSync();
+  }
+
+  Future<void> _runBackgroundOtaSync() async {
+    final synced = await OtaSyncService.syncLatestFromCloud();
+    if (!mounted) return;
+    if (synced.catalogJson != null) {
+      try {
+        final data = json.decode(synced.catalogJson!);
+        final apps = data['apps'] as List<dynamic>? ?? [];
+        if (apps.isNotEmpty) {
+          final catalogList = apps.map((a) => RecompGame.fromJson(a)).toList();
+          setState(() => _allGames = [..._customGames, ...catalogList]);
+        }
+      } catch (_) {}
+    }
+    if (synced.emulatorsJson != null) {
+      try {
+        final data = json.decode(synced.emulatorsJson!);
+        final list = data['emulators'] as List<dynamic>? ?? [];
+        if (list.isNotEmpty) {
+          setState(() => _allEmulators = list.map((e) => EmulatorApp.fromJson(e)).toList());
+        }
+      } catch (_) {}
+    }
   }
 
   Future<void> _loadTheme() async {
@@ -860,7 +893,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         } catch (_) {}
       }
 
-      final jsonString = await rootBundle.loadString('assets/catalog.json');
+      final cachedCatalog = await OtaSyncService.readCachedJson('catalog.json');
+      final jsonString = cachedCatalog ?? await rootBundle.loadString('assets/catalog.json');
       final data = json.decode(jsonString);
       final apps = data['apps'] as List<dynamic>? ?? [];
       final catalogList = apps.map((a) => RecompGame.fromJson(a)).toList();
@@ -900,7 +934,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
   Future<void> _loadEmulators() async {
     try {
-      final jsonString = await rootBundle.loadString('assets/emulators.json');
+      final cachedEmus = await OtaSyncService.readCachedJson('emulators.json');
+      final jsonString = cachedEmus ?? await rootBundle.loadString('assets/emulators.json');
       final data = json.decode(jsonString);
       final list = data['emulators'] as List<dynamic>? ?? [];
       setState(() {
@@ -1072,8 +1107,12 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
       }
     }
 
-    final knownList = _knownPackageVariants[game.id];
-    if (knownList != null) {
+    final registryList = EcosystemRegistry.instance.gamePackages[game.id];
+    final knownList = <String>[
+      ...?registryList,
+      ...(_knownPackageVariants[game.id] ?? const <String>[]),
+    ];
+    if (knownList.isNotEmpty) {
       for (final kp in knownList) {
         for (final a in deviceApps) {
           if (a['packageName']?.toString().toLowerCase() == kp.toLowerCase()) {
@@ -1522,6 +1561,42 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                 icon: Icon(icon, color: iconColor),
                 tooltip: 'Theme: $label (Tap to switch)',
                 onPressed: _cycleTheme,
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.gamepad_outlined),
+            tooltip: appLanguageNotifier.value == 'ar' ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => ConsoleShelfScreen(
+                    allGames: _allGames,
+                    installedIds: _installedIds,
+                    isAr: appLanguageNotifier.value == 'ar',
+                    onOpenDetail: (g) => _openGameDetail(g as RecompGame),
+                    onLaunchGame: (g) => _launchGame(g as RecompGame),
+                  ),
+                ),
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.build_circle_outlined),
+            tooltip: appLanguageNotifier.value == 'ar' ? 'مركز الأدوات وفحص العتاد' : 'ROM Tools & Hardware Hub',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => ToolsHubScreen(
+                    launcherChannel: _launcherChannel,
+                    isAr: appLanguageNotifier.value == 'ar',
+                    onForceOtaSync: () async {
+                      await _runBackgroundOtaSync();
+                      await _loadBookmarks();
+                      await _loadInstalled();
+                    },
+                  ),
+                ),
               );
             },
           ),
@@ -2032,13 +2107,12 @@ class _DiscoverTabState extends State<DiscoverTab> {
                     children: [
                       ClipRRect(
                         borderRadius: const BorderRadius.vertical(top: Radius.circular(11)),
-                        child: Image.network(
-                          g.cover,
-                          headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
+                        child: CachedBoxartImage(
+                          url: g.cover,
                           height: 175,
                           width: double.infinity,
                           fit: BoxFit.cover,
-                          errorBuilder: (_, __, ___) => Container(
+                          fallbackBuilder: () => Container(
                             height: 175,
                             color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
                             child: Icon(Icons.videogame_asset, color: RecompTheme.textMuted(context), size: 36),
@@ -2376,13 +2450,12 @@ class _BrowseTabState extends State<BrowseTab> {
                         contentPadding: const EdgeInsets.all(10),
                         leading: ClipRRect(
                           borderRadius: BorderRadius.circular(8),
-                          child: Image.network(
-                            game.cover,
-                            headers: const {'User-Agent': 'Mozilla/5.0 (Linux; Android 14)'},
+                          child: CachedBoxartImage(
+                            url: game.cover,
                             width: 50,
                             height: 70,
                             fit: BoxFit.cover,
-                            errorBuilder: (_, __, ___) => Container(
+                            fallbackBuilder: () => Container(
                               width: 50,
                               height: 70,
                               color: RecompTheme.isLight(context) ? const Color(0xFFE2E8F0) : RecompTheme.midnightAlt,
@@ -4382,9 +4455,55 @@ class GameDetailScreen extends StatelessWidget {
                     ),
                   ),
 
+                  const SizedBox(height: 12),
+                  Builder(
+                    builder: (ctx) {
+                      final verdict = DeviceHardwareInfo.current.evaluateGame(
+                        origin: game.origin,
+                        turnipRecommended: game.turnipRecommended,
+                        isAlphaOrDev: game.isAlpha || game.isInDev,
+                        isAr: appLanguageNotifier.value == 'ar',
+                      );
+                      return Container(
+                        width: double.infinity,
+                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                        decoration: BoxDecoration(
+                          color: verdict.color.withOpacity(0.14),
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: verdict.color.withOpacity(0.45)),
+                        ),
+                        child: Text(
+                          verdict.label,
+                          style: TextStyle(color: verdict.color, fontWeight: FontWeight.w800, fontSize: 12.5),
+                        ),
+                      );
+                    },
+                  ),
                   const SizedBox(height: 16),
 
-                  // Action Buttons (APK & Obtainium)
+                  // Action Buttons (In-App Smart APK Installer, Browser Download & Obtainium)
+                  if (game.repo.contains('/'))
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: RecompTheme.successGreen,
+                            foregroundColor: const Color(0xFF07111A),
+                            padding: const EdgeInsets.symmetric(vertical: 13),
+                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+                          ),
+                          onPressed: () => _showInAppApkInstallSheet(context, game),
+                          icon: const Icon(Icons.system_update_alt, size: 18),
+                          label: Text(
+                            appLanguageNotifier.value == 'ar' ? 'التحميل والتثبيت المباشر من داخل التطبيق' : 'Direct In-App APK Download & Install',
+                            style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13),
+                          ),
+                        ),
+                      ),
+                    ),
+
                   Row(
                     children: [
                       if (game.apkUrl.isNotEmpty)
@@ -4435,7 +4554,7 @@ class GameDetailScreen extends StatelessWidget {
                   // Features List
                   Text(appLanguageNotifier.value == 'ar' ? 'الميزات والتحسينات الرئيسية' : 'Key Features & Enhancements', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: RecompTheme.text(context))),
                   const SizedBox(height: 10),
-                  ...game.features.map(
+                  ...((appLanguageNotifier.value == 'ar' && game.featuresAr.isNotEmpty) ? game.featuresAr : game.features).map(
                     (f) => Padding(
                       padding: const EdgeInsets.symmetric(vertical: 4),
                       child: Row(
@@ -4467,6 +4586,59 @@ class GameDetailScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 4),
                         Text(game.needs, style: TextStyle(color: RecompTheme.text(context), fontSize: 12, height: 1.4)),
+                        const SizedBox(height: 12),
+                        Builder(
+                          builder: (ctx) {
+                            final pkg = linkedPackage ?? EcosystemRegistry.instance.primaryPackageFor(game.id);
+                            final pathStr = '/Android/data/$pkg/files/';
+                            final isAr = appLanguageNotifier.value == 'ar';
+                            return Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  isAr ? 'مجلد ملفات اللعبة على الهاتف:' : 'Target Scoped Storage Folder:',
+                                  style: TextStyle(color: RecompTheme.textMuted(context), fontSize: 11, fontWeight: FontWeight.w700),
+                                ),
+                                const SizedBox(height: 4),
+                                SelectableText(pathStr, style: TextStyle(fontFamily: 'monospace', fontSize: 11.5, color: RecompTheme.primary(context))),
+                                const SizedBox(height: 8),
+                                Wrap(
+                                  spacing: 8,
+                                  children: [
+                                    OutlinedButton.icon(
+                                      onPressed: () {
+                                        Clipboard.setData(ClipboardData(text: pathStr));
+                                        ScaffoldMessenger.of(context).showSnackBar(
+                                          SnackBar(content: Text(isAr ? '📋 تم نسخ المسار' : '📋 Folder path copied!')),
+                                        );
+                                      },
+                                      icon: const Icon(Icons.copy, size: 14),
+                                      label: Text(isAr ? 'نسخ المسار' : 'Copy Path', style: const TextStyle(fontSize: 11.5)),
+                                    ),
+                                    OutlinedButton.icon(
+                                      onPressed: () {
+                                        const MethodChannel('com.droidrecomp/launcher').invokeMethod('openAppDataFolder', {'packageName': pkg});
+                                      },
+                                      icon: const Icon(Icons.folder_open, size: 14),
+                                      label: Text(isAr ? 'فتح مجلد الملفات' : 'Open Data Folder', style: const TextStyle(fontSize: 11.5)),
+                                    ),
+                                    OutlinedButton.icon(
+                                      onPressed: () {
+                                        final url = 'https://moopuu.github.io/droid-recomp/#game/${game.id}';
+                                        Clipboard.setData(ClipboardData(text: url));
+                                        ScaffoldMessenger.of(context).showSnackBar(
+                                          SnackBar(content: Text(isAr ? '🔗 تم نسخ رابط اللعبة' : '🔗 Direct share link copied!')),
+                                        );
+                                      },
+                                      icon: const Icon(Icons.share, size: 14),
+                                      label: Text(isAr ? 'مشاركة الرابط' : 'Share Link', style: const TextStyle(fontSize: 11.5)),
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            );
+                          },
+                        ),
                       ],
                     ),
                   ),
@@ -4512,6 +4684,155 @@ class GameDetailScreen extends StatelessWidget {
           Text(value, style: TextStyle(fontWeight: FontWeight.w700, color: RecompTheme.text(context), fontSize: 12)),
         ],
       ),
+    );
+  }
+
+  void _showInAppApkInstallSheet(BuildContext context, RecompGame game) {
+    final isAr = appLanguageNotifier.value == 'ar';
+    const chan = MethodChannel('com.droidrecomp/launcher');
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: RecompTheme.midnightAlt,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      builder: (sheetCtx) {
+        bool loadingRel = true;
+        bool downloading = false;
+        double progress = 0.0;
+        String statusText = isAr ? 'جاري البحث عن حزمة APK في GitHub...' : 'Resolving latest ARM64 .apk on GitHub...';
+        Map<String, dynamic>? rel;
+        Map<String, dynamic>? apkAsset;
+        bool started = false;
+
+        return StatefulBuilder(
+          builder: (ctx, setSheet) {
+            if (!started) {
+              started = true;
+              DirectApkInstallerService.fetchLatestGithubRelease(game.repo).then((r) {
+                if (!ctx.mounted) return;
+                setSheet(() {
+                  loadingRel = false;
+                  rel = r;
+                  apkAsset = r != null ? DirectApkInstallerService.pickBestApkAsset(r) : null;
+                  if (apkAsset == null) {
+                    statusText = isAr
+                        ? 'لم يتم العثور على ملف .apk مباشر في أحدث إصدار — يمكنك فتح صفحة الإصدارات.'
+                        : 'No direct .apk asset in latest release — open Releases page below.';
+                  }
+                });
+              });
+            }
+
+            return Padding(
+              padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '⚡ ${game.name}',
+                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: Colors.white),
+                  ),
+                  const SizedBox(height: 8),
+                  if (loadingRel)
+                    Row(
+                      children: [
+                        const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
+                        const SizedBox(width: 10),
+                        Expanded(child: Text(statusText, style: const TextStyle(color: Colors.white70, fontSize: 13))),
+                      ],
+                    )
+                  else if (apkAsset != null) ...[
+                    Text(
+                      '📦 ${apkAsset!['name']} (${((apkAsset!['size'] as num? ?? 0) / (1024 * 1024)).toStringAsFixed(2)} MB)',
+                      style: const TextStyle(color: Color(0xFF34F2E8), fontWeight: FontWeight.w700, fontSize: 13),
+                    ),
+                    if (rel?['body'] != null && rel!['body'].toString().trim().isNotEmpty) ...[
+                      const SizedBox(height: 8),
+                      Container(
+                        constraints: const BoxConstraints(maxHeight: 140),
+                        padding: const EdgeInsets.all(10),
+                        decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(8)),
+                        child: SingleChildScrollView(
+                          child: Text(rel!['body'].toString(), style: const TextStyle(fontSize: 11.5, color: Colors.white70)),
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 14),
+                    if (downloading) ...[
+                      LinearProgressIndicator(value: progress > 0 ? progress : null, color: const Color(0xFF10B981)),
+                      const SizedBox(height: 6),
+                      Text(statusText, style: const TextStyle(fontSize: 12, color: Colors.white70)),
+                    ] else
+                      SizedBox(
+                        width: double.infinity,
+                        child: ElevatedButton.icon(
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: const Color(0xFF10B981),
+                            foregroundColor: Colors.black,
+                            padding: const EdgeInsets.symmetric(vertical: 13),
+                          ),
+                          icon: const Icon(Icons.install_mobile),
+                          label: Text(
+                            isAr ? 'تحميل وتثبيت الآن' : 'Download & Install Now',
+                            style: const TextStyle(fontWeight: FontWeight.w900),
+                          ),
+                          onPressed: () async {
+                            final canInst = await chan.invokeMethod<bool>('canInstallPackages') ?? true;
+                            if (!canInst) {
+                              await chan.invokeMethod('requestInstallPermission');
+                              return;
+                            }
+                            setSheet(() {
+                              downloading = true;
+                              statusText = isAr ? 'جاري التنزيل...' : 'Downloading APK...';
+                            });
+                            try {
+                              final savedPath = await DirectApkInstallerService.downloadApkWithProgress(
+                                url: apkAsset!['browser_download_url'].toString(),
+                                fileName: apkAsset!['name'].toString(),
+                                onProgress: (rec, tot) {
+                                  if (!ctx.mounted) return;
+                                  setSheet(() {
+                                    progress = tot > 0 ? rec / tot : 0.0;
+                                    statusText = '${(rec / (1024 * 1024)).toStringAsFixed(1)} MB / ${tot > 0 ? (tot / (1024 * 1024)).toStringAsFixed(1) : "?"} MB';
+                                  });
+                                },
+                              );
+                              if (ctx.mounted) Navigator.pop(ctx);
+                              await chan.invokeMethod('installApk', {'filePath': savedPath});
+                            } catch (e) {
+                              if (ctx.mounted) {
+                                setSheet(() {
+                                  downloading = false;
+                                  statusText = 'Error: $e';
+                                });
+                              }
+                            }
+                          },
+                        ),
+                      ),
+                  ] else ...[
+                    Text(statusText, style: const TextStyle(color: Colors.white70, fontSize: 13)),
+                    const SizedBox(height: 12),
+                    SizedBox(
+                      width: double.infinity,
+                      child: OutlinedButton.icon(
+                        onPressed: () {
+                          Navigator.pop(ctx);
+                          launchUrl(Uri.parse(game.apkUrl.isNotEmpty ? game.apkUrl : game.repoUrl), mode: LaunchMode.externalApplication);
+                        },
+                        icon: const Icon(Icons.open_in_new),
+                        label: Text(isAr ? 'فتح صفحة الإصدارات في المتصفح' : 'Open Releases Page in Browser'),
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            );
+          },
+        );
+      },
     );
   }
 }

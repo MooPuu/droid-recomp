@@ -19,4 +19,5 @@ if ($LASTEXITCODE -eq 0) {
     Write-Host ("Copied release APK to root! Size: {0:N2} MB" -f $size)
 } else {
     Write-Error "Flutter build failed with exit code $LASTEXITCODE"
+    exit 1
 }

@@ -24,7 +24,7 @@
   <img src="./docs/assets/app_showcase.png" alt="DroidRecomp Native Android App Showcase" width="940" />
 </p>
 
-[**🌐 Launch Live Web App**](https://moopuu.github.io/droid-recomp/) • [**📲 Download APK (v1.0.0)**](https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk) • [**🎮 Browse Recomps**](https://moopuu.github.io/droid-recomp/#all) • [**⚡ Emulators Hub**](https://moopuu.github.io/droid-recomp/#emulators) • [**🛠️ Submit Port**](https://moopuu.github.io/droid-recomp/#submit) • [**📥 Obtainium Pack**](https://moopuu.github.io/droid-recomp/#obtainium)
+[**🌐 Launch Live Web App**](https://moopuu.github.io/droid-recomp/) • [**📲 Download APK**](https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk) • [**🎮 Browse Recomps**](https://moopuu.github.io/droid-recomp/#all) • [**⚡ Emulators Hub**](https://moopuu.github.io/droid-recomp/#emulators) • [**🧰 Tools Hub**](https://moopuu.github.io/droid-recomp/#tools) • [**🛠️ Submit Port**](https://moopuu.github.io/droid-recomp/#submit) • [**📥 Obtainium Pack**](https://moopuu.github.io/droid-recomp/#obtainium)
 
 ---
 
@@ -71,11 +71,30 @@ DroidRecomp indexes **500+ verified native Android ports and static recompilatio
       </ul>
     </td>
     <td width="50%">
-      <h3>🛠️ 1-Click Submission Portal</h3>
+      <h3>🛠️ 1-Click Submission Portal & OTA Sync</h3>
       <ul>
-        <li>Interactive community submission wizard with live real-time card preview.</li>
-        <li><b>1-Click GitHub Issue Generator:</b> Pre-populates a verified issue template with validated JSON.</li>
-        <li>Instant clipboard export and local library testing.</li>
+        <li><b>OTA Live Cloud Sync:</b> Android app syncs new catalog & emulator updates automatically over the air without reinstalling the APK.</li>
+        <li><b>In-App Direct APK Installer:</b> Resolves <code>arm64-v8a</code> GitHub Release APKs with live changelogs and triggers Android's native PackageInstaller.</li>
+        <li><b>1-Click GitHub Issue Generator:</b> Interactive submission wizard with live card preview and automated bot ingestion.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🧰 Built-in Utility & ROM Tools Hub</h3>
+      <ul>
+        <li><b>Streaming ROM / ISO Hash Verifier:</b> Chunked client-side CRC32, MD5 & SHA-1 checksum calculator matched against verified retail signatures (supports 4 GB+ dumps).</li>
+        <li><b>N64 <code>.z64</code> Byte-Swapper:</b> Instant local converter turning <code>.v64</code> / <code>.n64</code> dumps into Big-Endian <code>.z64</code> format required by N64Recomp ports.</li>
+        <li><b>Smart Turnip GPU Driver Matcher:</b> Auto-detects Adreno 6xx/7xx/8xx vs Mali/Xclipse GPUs and recommends exact Mesa Turnip driver builds + per-game compatibility verdicts.</li>
+        <li><b>Selective Obtainium Pack & Library Backup:</b> Export custom Obtainium JSON packs and backup/restore your entire library across devices.</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🕹️ Handheld Console Mode & Offline PWA</h3>
+      <ul>
+        <li><b>Full Gamepad Spatial Navigation:</b> Navigate cards, tabs, search, and game details using D-Pad/Left Stick + <code>A/B/X/Y/L1/R1</code> on AYN Odin 2, Retroid Pocket 5, and Razer Edge.</li>
+        <li><b>Landscape Console Shelf UI:</b> Dedicated horizontal shelf launcher view inside the Android app with dynamic controller HUD prompts.</li>
+        <li><b>Offline-Ready PWA & Deep Links:</b> Service Worker (<code>sw.js</code>) shell/boxart caching, chunked 506-card virtualized rendering, and shareable <code>#game/&lt;id&gt;</code> App Links.</li>
       </ul>
     </td>
   </tr>

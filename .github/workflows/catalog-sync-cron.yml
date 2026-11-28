@@ -1,0 +1,82 @@
+name: Automated Catalog & Release Metadata Sync
+
+on:
+  schedule:
+    # Runs every Monday and Thursday at 06:00 UTC
+    - cron: '0 6 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-catalog-versions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Refresh GitHub Release Versions & Stars
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - << 'EOF'
+          import json, os, urllib.request
+          from datetime import datetime, timezone
+
+          headers = {
+              "User-Agent": "DroidRecomp-CronBot/3.0",
+              "Accept": "application/vnd.github+json",
+          }
+          tok = os.environ.get("GH_TOKEN", "")
+          if tok:
+              headers["Authorization"] = f"Bearer {tok}"
+
+          with open("catalog.json", "r", encoding="utf-8") as f:
+              cat = json.load(f)
+
+          updated_count = 0
+          # Check top 80 active GitHub repositories per cron run to stay well under API limits
+          candidates = [a for a in cat.get("apps", []) if a.get("repo") and "/" in a["repo"]][:80]
+          for app in candidates:
+              repo = app["repo"]
+              try:
+                  req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/latest", headers=headers)
+                  with urllib.request.urlopen(req, timeout=8) as r:
+                      rel = json.loads(r.read().decode("utf-8"))
+                      tag = rel.get("tag_name") or ""
+                      pub = (rel.get("published_at") or "")[:10]
+                      if tag and tag != app.get("version"):
+                          app["version"] = tag
+                          updated_count += 1
+                      if pub and pub > app.get("updated_at", ""):
+                          app["updated_at"] = pub
+                          app["release_date"] = pub
+              except Exception:
+                  pass
+
+          if updated_count > 0:
+              cat["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+              with open("catalog.json", "w", encoding="utf-8") as f:
+                  json.dump(cat, f, indent=2, ensure_ascii=False)
+              with open("catalog.js", "w", encoding="utf-8") as f:
+                  f.write("// Auto-generated master catalog data for DroidRecomp\nwindow.RECOMP_CATALOG = " + json.dumps(cat, indent=2, ensure_ascii=False) + ";\n")
+              with open("droid_recomp_app/assets/catalog.json", "w", encoding="utf-8") as f:
+                  json.dump(cat, f, indent=2, ensure_ascii=False)
+          print(f"Updated {updated_count} release tags.")
+          EOF
+
+      - name: Commit & Push Changes if Updated
+        run: |
+          if [[ -n $(git status --porcelain) ]]; then
+            git config --global user.name "DroidRecomp Cron Bot"
+            git config --global user.email "bot@droidrecomp.org"
+            git add catalog.json catalog.js droid_recomp_app/assets/catalog.json
+            git commit -m "chore(catalog): automated release version sync"
+            git push origin main
+          fi

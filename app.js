@@ -136,6 +136,7 @@
       emulators: 'Emulators',
       topCharts: 'Top Charts',
       handhelds: 'Handhelds',
+      toolsHub: 'Tools Hub',
       setupGuide: 'Setup Guide',
       library: 'Library',
       searchPlaceholder: 'Search 500+ recomps & ports...',
@@ -207,6 +208,7 @@
       emulators: 'المحاكيات',
       topCharts: 'الأعلى تصنيفاً',
       handhelds: 'الأجهزة المحمولة',
+      toolsHub: 'مركز الأدوات',
       setupGuide: 'دليل التثبيت',
       library: 'المكتبة',
       searchPlaceholder: 'ابحث في أكثر من 500+ لعبة وبورت...',
@@ -312,6 +314,7 @@
       else if (navKey === 'emulators') link.textContent = t('emulators');
       else if (navKey === 'top') link.textContent = t('topCharts');
       else if (navKey === 'handheld') link.textContent = t('handhelds');
+      else if (navKey === 'tools') link.textContent = t('toolsHub');
       else if (navKey === 'how') link.textContent = t('setupGuide');
       else if (navKey === 'library') link.innerHTML = `${t('library')} <span class="badge-count" id="saved-count">${savedGames.length}</span>`;
     });
@@ -466,13 +469,17 @@
   function handleRoute() {
     const hash = window.location.hash.replace('#', '') || 'discover';
     
-    // Check if origin filter route e.g. #n64
-    const matchedOrigin = ['n64', 'x360', 'xbox', 'gc', 'wii', 'ps1', 'ps2', 'pc_classic', 'snes', 'gba'].find(o => o === hash);
+    // Check if origin filter route e.g. #n64, #3ds, #ps4
+    const allOriginIds = originsData.length ? originsData.map(o => o.id).filter(id => id !== 'all') : ['n64', 'x360', 'xbox', 'gc', 'wii', 'wiiu', 'ps1', 'ps2', 'ps3', 'ps4', 'psp', 'vita', 'pc_classic', 'snes', 'gba', 'gbc', 'gb', 'nds', '3ds', 'switch', 'dreamcast', 'saturn', 'genesis', 'arcade', 'nes', 'apple_arcade'];
+    const matchedOrigin = allOriginIds.find(o => o === hash);
     if (matchedOrigin) {
       currentRoute = 'all';
       activeOrigin = matchedOrigin;
     } else if (hash.startsWith('game/')) {
       const gameId = hash.split('/')[1];
+      if (!viewContent.innerHTML.trim()) {
+        renderCurrentView();
+      }
       openGameModal(gameId);
       return;
     } else {
@@ -517,6 +524,11 @@
         break;
       case 'handheld':
         renderHandheldView();
+        break;
+      case 'tools':
+        if (window.DroidRecompFeatures) {
+          window.DroidRecompFeatures.renderToolsHub(viewContent, currentLang, catalogData, emulatorsData);
+        }
         break;
       case 'how':
         renderHowView();
@@ -816,10 +828,9 @@
         </div>
       </div>
 
-      <!-- MAIN GAMES GRID -->
-      <div class="games-grid">
-        ${filtered.map(game => gameCard(game)).join('')}
-      </div>
+      <!-- MAIN GAMES GRID (Virtualized Chunk Rendering) -->
+      <div class="games-grid" id="all-games-grid"></div>
+      <div id="all-grid-sentinel" style="height: 24px;"></div>
 
       ${filtered.length === 0 ? `
         <div style="text-align: center; padding: 60px 20px; color: var(--muted);">
@@ -829,6 +840,18 @@
         </div>
       ` : ''}
     `;
+
+    if (window.DroidRecompFeatures && window.DroidRecompFeatures.mountChunkedGrid) {
+      window.DroidRecompFeatures.mountChunkedGrid(
+        document.getElementById('all-games-grid'),
+        document.getElementById('all-grid-sentinel'),
+        filtered,
+        gameCard
+      );
+    } else {
+      const gEl = document.getElementById('all-games-grid');
+      if (gEl) gEl.innerHTML = filtered.map(game => gameCard(game)).join('');
+    }
   }
 
   // =========================================================================
@@ -900,9 +923,12 @@
   function getPackageName(game) {
     if (!game) return 'com.recomp.app';
     if (game.package_name) return game.package_name;
-    if (KNOWN_PACKAGES[game.id]) return KNOWN_PACKAGES[game.id];
     const custom = localStorage.getItem('pkg_' + game.id);
     if (custom) return custom;
+    if (window.DROIDRECOMP_PACKAGES && window.DROIDRECOMP_PACKAGES.games && window.DROIDRECOMP_PACKAGES.games[game.id]?.length) {
+      return window.DROIDRECOMP_PACKAGES.games[game.id][0];
+    }
+    if (KNOWN_PACKAGES[game.id]) return KNOWN_PACKAGES[game.id];
     return 'com.recomp.' + game.id.replace(/[^a-zA-Z0-9]/g, '_');
   }
 
@@ -949,7 +975,7 @@
     }
     if (gameModal && !gameModal.hasAttribute('hidden')) {
       const g = catalogData.find(item => item.id === id);
-      if (g) openModal(id);
+      if (g) openGameModal(id);
     }
   }
 
@@ -1778,8 +1804,11 @@
             </div>
 
             <div style="background: rgba(244, 248, 252, 0.04); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px; margin-bottom: 16px;">
-              <strong style="color: var(--cyan); display: block; margin-bottom: 4px;">${targetStorageDirLabel}</strong>
-              <div style="font-family: monospace; font-size: 0.82rem; color: #fff; word-break: break-all;">/sdcard/Android/data/com.recomp.${game.id.replace(/-/g, '.')}/files/</div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+                <strong style="color: var(--cyan);">${targetStorageDirLabel}</strong>
+                <button type="button" class="btn btn-secondary" style="padding:3px 10px;font-size:0.74rem;" onclick="navigator.clipboard?.writeText('/sdcard/Android/data/${pkg}/files/'); window.DroidRecomp.toast && window.DroidRecomp.toast('📋 Copied target folder path!')">📋 ${isAr ? 'نسخ المسار' : 'Copy Path'}</button>
+              </div>
+              <div style="font-family: monospace; font-size: 0.82rem; color: #fff; word-break: break-all;">/sdcard/Android/data/${pkg}/files/</div>
             </div>
 
             <!-- LOCAL ROM HASH CHECKER IN MODAL -->
@@ -1806,6 +1835,7 @@
               </div>
               <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 14px;">Target architecture: <code>arm64-v8a</code>. Verified clean build with native graphics pipeline.</p>
               
+              <div id="live-github-release-box" style="margin-bottom: 12px;"></div>
               <div style="display: flex; gap: 10px; flex-wrap: wrap;">
                 ${game.apk_url ? `
                   <a class="btn btn-primary" href="${game.apk_url}" target="_blank" rel="noopener">
@@ -1865,6 +1895,16 @@
               <span id="modal-save-label">${bookmarkBtnText}</span>
             </button>
 
+            <button type="button" class="btn btn-secondary btn-full" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.shareGameLink('${game.id}', '${escapeHtml(game.name)}')">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <span>${isAr ? 'مشاركة رابط اللعبة' : 'Share Direct Link'}</span>
+            </button>
+
+            ${window.DroidRecompFeatures ? (() => {
+              const comp = window.DroidRecompFeatures.computeCompatibility(game, isAr);
+              return `<div style="padding:8px 10px;border-radius:8px;background:${comp.bg};color:${comp.color};font-size:0.78rem;font-weight:700;text-align:center;border:1px solid ${comp.color}44;">${comp.label}</div>`;
+            })() : ''}
+
             <!-- FACTS TABLE (ALWAYS STAYS IN ENGLISH AS REQUESTED) -->
             <dl style="margin-top: 10px;">
               <div class="fact-row"><dt>System</dt><dd>${englishOriginLabel(game.origin)}</dd></div>
@@ -1898,6 +1938,11 @@
     gameModal.classList.add('open');
     gameModal.style.setProperty('display', 'flex', 'important');
     document.body.style.overflow = 'hidden';
+    try { history.replaceState(null, '', `#game/${game.id}`); } catch (_) {}
+    document.title = `${game.name} — DroidRecomp`;
+    if (window.DroidRecompFeatures) {
+      window.DroidRecompFeatures.loadLiveRelease(game, isAr);
+    }
   }
 
   function closeModal() {
@@ -1905,6 +1950,10 @@
     gameModal.classList.remove('open');
     gameModal.style.setProperty('display', 'none', 'important');
     document.body.style.overflow = '';
+    document.title = 'DroidRecomp — Native Console & PC Recompilations for Android';
+    if (location.hash.startsWith('#game/')) {
+      try { history.replaceState(null, '', `#${currentRoute || 'discover'}`); } catch (_) {}
+    }
   }
 
   // =========================================================================
@@ -2025,6 +2074,9 @@
   // ROM SHA-1 HASH CALCULATOR (Local Web Crypto API)
   // =========================================================================
   async function verifyRomFile(file, gameId) {
+    if (window.DroidRecompFeatures && window.DroidRecompFeatures.verifyRomWithDatabase) {
+      return window.DroidRecompFeatures.verifyRomWithDatabase(file, gameId, gameId ? 'modal-rom-output' : 'rom-hash-output', currentLang === 'ar');
+    }
     if (!file) return;
     const out = document.getElementById(gameId ? 'modal-rom-output' : 'rom-hash-output');
     if (!out) return;
@@ -2484,6 +2536,8 @@
     },
     exportSavedToObtainium: exportObtainiumPack,
     verifyRomFile: verifyRomFile,
+    toast: showToast,
+    getActiveOrigin: function () { return activeOrigin; },
     handleSubmitPort: function (e) {
       e.preventDefault();
       alert('Thank you! Your submission has been received and queued for community controller & ARM64 verification.');
