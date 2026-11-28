@@ -17,6 +17,10 @@
   let filterStatus = 'all';
   let filterSort = 'popular';
   let filterTurnip = false;
+  let filterDownload = 'all';
+  let activeCollection = 'all';
+  let activeBacklogFilter = 'all';
+  const svgIcon = (n, sz = 14) => (window.DroidSvg && window.DroidSvg.icon) ? window.DroidSvg.icon(n, sz) : '';
   let heroTimer = null;
   let activeHeroIndex = 0;
   let savedGames = JSON.parse(localStorage.getItem('droidrecomp_saved') || '[]');
@@ -28,7 +32,8 @@
   }
   let librarySubTab = 'installed';
   let uiMode = localStorage.getItem('droidrecomp_uimode') || 'auto'; // 'auto', 'desktop', 'mobile'
-  let currentTheme = localStorage.getItem('droidrecomp_theme') || 'dark'; // 'dark', 'light', 'oled'
+  let currentTheme = localStorage.getItem('droidrecomp_theme') || 'dark';
+  if (currentTheme === 'light') currentTheme = 'glass';
   let currentLang = localStorage.getItem('droidrecomp_lang') || 'en'; // 'en', 'ar'
   let isAr = (currentLang === 'ar');
 
@@ -137,6 +142,9 @@
       topCharts: 'Top Charts',
       handhelds: 'Handhelds',
       toolsHub: 'Tools Hub',
+      enginesNav: 'Engines',
+      radarNav: 'Radar',
+      analyticsNav: 'Analytics',
       setupGuide: 'Setup Guide',
       library: 'Library',
       searchPlaceholder: 'Search 500+ recomps & ports...',
@@ -209,6 +217,9 @@
       topCharts: 'الأعلى تصنيفاً',
       handhelds: 'الأجهزة المحمولة',
       toolsHub: 'مركز الأدوات',
+      enginesNav: 'المحركات',
+      radarNav: 'الرادار',
+      analyticsNav: 'الإحصائيات',
       setupGuide: 'دليل التثبيت',
       library: 'المكتبة',
       searchPlaceholder: 'ابحث في أكثر من 500+ لعبة وبورت...',
@@ -315,6 +326,9 @@
       else if (navKey === 'top') link.textContent = t('topCharts');
       else if (navKey === 'handheld') link.textContent = t('handhelds');
       else if (navKey === 'tools') link.textContent = t('toolsHub');
+      else if (navKey === 'engines') link.textContent = t('enginesNav');
+      else if (navKey === 'radar') link.textContent = t('radarNav');
+      else if (navKey === 'analytics') link.textContent = t('analyticsNav');
       else if (navKey === 'how') link.textContent = t('setupGuide');
       else if (navKey === 'library') link.innerHTML = `${t('library')} <span class="badge-count" id="saved-count">${savedGames.length}</span>`;
     });
@@ -328,6 +342,7 @@
       if (navKey === 'discover') span.textContent = t('discover');
       else if (navKey === 'all') span.textContent = t('browse');
       else if (navKey === 'emulators') span.textContent = t('emulators');
+      else if (navKey === 'tools') span.textContent = t('toolsHub');
       else if (navKey === 'library') span.textContent = t('library');
       else if (item.id === 'mobile-search-btn') span.textContent = t('search');
     });
@@ -413,14 +428,14 @@
     localStorage.setItem('droidrecomp_theme', currentTheme);
 
     const icons = {
-      dark: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>', // Moon
-      light: '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>', // Sun
-      oled: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>' // Lightning
+      dark: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
+      glass: '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"/>',
+      oled: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>'
     };
 
     const labels = {
       dark: 'Midnight',
-      light: 'Light',
+      glass: 'Liquid Glass',
       oled: 'OLED'
     };
 
@@ -430,8 +445,8 @@
 
   function toggleTheme() {
     if (currentTheme === 'dark') {
-      currentTheme = 'light';
-    } else if (currentTheme === 'light') {
+      currentTheme = 'glass';
+    } else if (currentTheme === 'glass') {
       currentTheme = 'oled';
     } else {
       currentTheme = 'dark';
@@ -525,6 +540,21 @@
       case 'handheld':
         renderHandheldView();
         break;
+      case 'engines':
+        if (window.DroidRecompFeatures) {
+          window.DroidRecompFeatures.renderEnginesView(viewContent, currentLang, catalogData);
+        }
+        break;
+      case 'radar':
+        if (window.DroidRecompFeatures) {
+          window.DroidRecompFeatures.renderRadarView(viewContent, currentLang, catalogData);
+        }
+        break;
+      case 'analytics':
+        if (window.DroidRecompFeatures) {
+          window.DroidRecompFeatures.renderAnalyticsView(viewContent, currentLang, catalogData, emulatorsData);
+        }
+        break;
       case 'tools':
         if (window.DroidRecompFeatures) {
           window.DroidRecompFeatures.renderToolsHub(viewContent, currentLang, catalogData, emulatorsData);
@@ -587,7 +617,7 @@
               <div class="hero-tags">
                 <span class="tag tag-origin">${originLabel(game.origin)}</span>
                 <span class="tag">${game.type}</span>
-                ${game.graphics.turnip_recommended ? `<span class="tag tag-turnip">⚡ ${isAr ? 'موصى بـ Turnip' : 'Turnip Rec.'}</span>` : ''}
+                ${game.graphics.turnip_recommended ? `<span class="tag tag-turnip"> ${isAr ? 'موصى بـ Turnip' : 'Turnip Rec.'}</span>` : ''}
                 ${game.input.touch ? `<span class="tag tag-touch">${isAr ? 'يدعم اللمس' : 'Touch Ready'}</span>` : ''}
                 <span class="tag">${game.graphics.fps_target || 60} FPS</span>
               </div>
@@ -613,6 +643,15 @@
         </div>
       </section>
 
+      ${(window.DroidRecompFeatures && window.DroidRecompFeatures.getRecentPlayedGames(catalogData).length > 0) ? `
+      <section class="section-row" style="margin-bottom: 28px;">
+        <div class="section-head">
+          <h2 class="section-title">${svgIcon('clock', 20)} <span>${isAr ? 'متابعة اللعب مؤخراً' : 'Continue Playing'}</span></h2>
+        </div>
+        <div class="rowscroll">
+          ${window.DroidRecompFeatures.getRecentPlayedGames(catalogData).slice(0, 8).map(item => posterCard(item.game)).join('')}
+        </div>
+      </section>` : ''}
       <!-- TOP RANKED HORIZONTAL ROW -->
       <section class="section-row">
         <div class="section-head">
@@ -735,6 +774,13 @@
       filtered = filtered.filter(g => g.status === 'Active Alpha' || g.status === 'Alpha' || g.status === 'In Development');
     }
 
+    // Download Availability Filter
+    if (filterDownload === 'apk_ready') {
+      filtered = filtered.filter(g => g.download_status !== 'source_only');
+    } else if (filterDownload === 'source_only') {
+      filtered = filtered.filter(g => g.download_status === 'source_only');
+    }
+
     // Turnip Driver Filter
     if (filterTurnip) {
       filtered = filtered.filter(g => g.graphics && g.graphics.turnip_recommended);
@@ -790,18 +836,25 @@
           <span class="filter-label">${isAr ? 'الترتيب:' : 'Sort By:'}</span>
           <select class="filter-select" id="filter-sort-select" onchange="window.DroidRecomp.setSort(this.value)">
             <option value="popular" ${filterSort === 'popular' ? 'selected' : ''}>${isAr ? 'الأكثر تحميلاً' : 'Most Downloaded'}</option>
-            <option value="stars" ${filterSort === 'stars' ? 'selected' : ''}>${isAr ? 'الأعلى تقييماً (★)' : 'Highest Rated (★)'}</option>
+            <option value="stars" ${filterSort === 'stars' ? 'selected' : ''}>${isAr ? 'الأعلى تقييماً ()' : 'Highest Rated ()'}</option>
             <option value="recent" ${filterSort === 'recent' ? 'selected' : ''}>${isAr ? 'الأحدث تحديثاً' : 'Recently Updated'}</option>
             <option value="status" ${filterSort === 'status' ? 'selected' : ''}>${isAr ? 'الجاهزة للعب أولاً' : 'Playable First'}</option>
             <option value="name_asc" ${filterSort === 'name_asc' ? 'selected' : ''}>${isAr ? 'الاسم (A–Z)' : 'Title (A–Z)'}</option>
             <option value="name_desc" ${filterSort === 'name_desc' ? 'selected' : ''}>${isAr ? 'الاسم (Z–A)' : 'Title (Z–A)'}</option>
           </select>
 
+          <span class="filter-label">${isAr ? 'التنزيل:' : 'Download:'}</span>
+          <select class="filter-select" id="filter-dl-select" onchange="window.DroidRecomp.setDownloadFilter(this.value)">
+            <option value="all" ${filterDownload === 'all' ? 'selected' : ''}>${isAr ? 'الكل' : 'All Entries'} (${catalogData.length})</option>
+            <option value="apk_ready" ${filterDownload === 'apk_ready' ? 'selected' : ''}>${isAr ? 'APK جاهز للتحميل' : 'APK Ready'} (${catalogData.filter(x => x.download_status !== 'source_only').length})</option>
+            <option value="source_only" ${filterDownload === 'source_only' ? 'selected' : ''}>${isAr ? 'كود مصدري فقط' : 'Source / Build Required'} (${catalogData.filter(x => x.download_status === 'source_only').length})</option>
+          </select>
+
           <span class="filter-label">${isAr ? 'الحالة:' : 'Status:'}</span>
           <select class="filter-select" id="filter-status-select" onchange="window.DroidRecomp.setStatus(this.value)">
             <option value="all" ${filterStatus === 'all' ? 'selected' : ''}>${isAr ? 'جميع الحالات' : 'All Statuses'}</option>
-            <option value="playable" ${filterStatus === 'playable' ? 'selected' : ''}>${isAr ? '✓ جاهز للعب فقط' : '✓ Playable Only'}</option>
-            <option value="indev" ${filterStatus === 'indev' ? 'selected' : ''}>${isAr ? '⚡ قيد التطوير / ألفا' : '⚡ In Dev / Alpha'}</option>
+            <option value="playable" ${filterStatus === 'playable' ? 'selected' : ''}>${isAr ? 'جاهز للعب فقط' : 'Playable Only'}</option>
+            <option value="indev" ${filterStatus === 'indev' ? 'selected' : ''}>${isAr ? 'قيد التطوير / ألفا' : 'In Dev / Alpha'}</option>
           </select>
 
           <span class="filter-label">${isAr ? 'المعمارية:' : 'Architecture:'}</span>
@@ -823,7 +876,7 @@
         <div class="filter-group">
           <button type="button" class="filter-toggle ${filterTurnip ? 'on' : ''}" onclick="window.DroidRecomp.toggleTurnip()">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>${isAr ? 'تم اختبار تعريف Turnip ⚡' : 'Turnip Driver Tested'}</span>
+            <span>${isAr ? 'تم اختبار تعريف Turnip ' : 'Turnip Driver Tested'}</span>
           </button>
         </div>
       </div>
@@ -938,7 +991,8 @@
     if (!game) return;
     const pkg = getPackageName(game);
 
-    showToast(`🚀 Launching ${game.name}...`);
+    if (window.DroidRecompFeatures) window.DroidRecompFeatures.recordPlayLaunch(game.id);
+    showToast(`Launching ${game.name}...`);
 
     // On Android mobile devices, trigger intent URL
     const intentUri = `intent:#Intent;package=${pkg};category=android.intent.category.LAUNCHER;action=android.intent.action.MAIN;end`;
@@ -1052,8 +1106,8 @@
     const isAr = (currentLang === 'ar');
     const categories = [
       { id: 'all', label: isAr ? `جميع المحاكيات (${emulatorsData.length})` : `All Emulators (${emulatorsData.length})` },
-      { id: 'free', label: isAr ? '🎁 مجاني فقط' : '🎁 Free Only' },
-      { id: 'paid', label: isAr ? '💎 مدفوع / Pro' : '💎 Paid / Pro' },
+      { id: 'free', label: isAr ? ' مجاني فقط' : ' Free Only' },
+      { id: 'paid', label: isAr ? ' مدفوع / Pro' : ' Paid / Pro' },
       { id: 'ps2', label: 'PlayStation 2' },
       { id: 'ps3', label: 'PlayStation 3' },
       { id: 'switch', label: 'Nintendo Switch' },
@@ -1070,14 +1124,14 @@
       { id: 'ps1', label: 'PlayStation 1' },
       { id: 'dc_saturn', label: 'Dreamcast & Saturn' },
       { id: 'multi', label: 'Frontends & Multi' },
-      { id: 'drivers', label: isAr ? '⚡ تعريفات Turnip' : '⚡ Turnip Drivers' }
+      { id: 'drivers', label: isAr ? ' تعريفات Turnip' : ' Turnip Drivers' }
     ];
 
     viewContent.innerHTML = `
       <section class="emulators-header">
         <span class="emulators-badge">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          ${isAr ? 'حزمة محاكيات الأندرويد ⚡' : 'Android Emulation Suite'}
+          ${isAr ? 'حزمة محاكيات الأندرويد ' : 'Android Emulation Suite'}
         </span>
         <h1 class="emulators-title">${isAr ? 'مركز محاكيات الأندرويد' : 'Android Emulators Hub'}</h1>
         <p class="emulators-subtitle">
@@ -1132,7 +1186,7 @@
                 <span class="tag tag-origin">${escapeHtml(isAr ? ({'Console':'منصة ألعاب','Handheld':'جهاز محمول','PC Translation':'ترجمة حاسوب','Engine / Mobile':'محرك / جوال','Multi-System':'متعدد الأنظمة','GPU Driver':'تعريف رسومي'}[emu.category] || emu.category) : emu.category)}</span>
                 <span class="tag">${escapeHtml(emu.graphics_backend.split('/')[0].trim())}</span>
                 <span class="tag ${emu.is_paid ? 'tag-price-paid' : 'tag-price-free'}">${escapeHtml(isAr ? (emu.is_paid ? 'مدفوع' : 'مجاني') : (emu.license || (emu.is_paid ? 'Paid' : 'Free')))}</span>
-                ${emu.turnip_recommended ? `<span class="tag tag-turnip">⚡ ${isAr ? 'موصى بـ Turnip' : 'Turnip Rec.'}</span>` : ''}
+                ${emu.turnip_recommended ? `<span class="tag tag-turnip"> ${isAr ? 'موصى بـ Turnip' : 'Turnip Rec.'}</span>` : ''}
               </div>
 
               <p class="emulator-desc">${escapeHtml((isAr && emu.description_ar) ? emu.description_ar : emu.description)}</p>
@@ -1202,6 +1256,14 @@
               <span>${isAr ? 'في المفضلة' : 'Saved'}</span>
               <span class="library-tab-badge">${savedList.length}</span>
             </button>
+            <button type="button" class="library-tab-btn ${librarySubTab === 'collections' ? 'active' : ''}" onclick="window.DroidRecomp.setLibraryTab('collections')">
+              ${svgIcon('layers', 16)}
+              <span>${isAr ? 'المجموعات' : 'Collections'}</span>
+            </button>
+            <button type="button" class="library-tab-btn ${librarySubTab === 'backlog' ? 'active' : ''}" onclick="window.DroidRecomp.setLibraryTab('backlog')">
+              ${svgIcon('award', 16)}
+              <span>${isAr ? 'حالة التختيم' : 'Backlog'}</span>
+            </button>
           </div>
 
           <button type="button" class="btn btn-primary" onclick="window.DroidRecomp.openAddCustomGameModal()" title="Add Custom / Unlisted Game">
@@ -1216,7 +1278,35 @@
         </div>
       </div>
 
-      ${librarySubTab === 'installed' ? `
+      ${librarySubTab === 'collections' ? (() => {
+        const cols = (window.DroidRecompFeatures && window.DroidRecompFeatures.getCollections()) || {};
+        return `
+          <div style="margin-bottom:18px;display:flex;gap:10px;flex-wrap:wrap;">
+            <input type="text" id="new-col-input" class="custom-form-input" style="max-width:260px;" placeholder="${isAr ? 'اسم المجموعة الجديدة...' : 'New collection name...'}">
+            <button type="button" class="btn btn-primary" onclick="const v=document.getElementById('new-col-input').value; if(v){window.DroidRecompFeatures.createCollection(v); window.DroidRecomp.setLibraryTab('collections');}">
+              ${svgIcon('plus', 15)} <span>${isAr ? 'إنشاء مجموعة' : 'Create Shelf'}</span>
+            </button>
+          </div>
+          ${Object.entries(cols).map(([cName, ids]) => {
+            const cGames = ids.map(id => catalogData.find(g => g.id === id)).filter(Boolean);
+            return `
+              <div style="margin-bottom:28px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+                  <h3 style="font-size:1.2rem;font-weight:800;">${svgIcon('layers', 17)} ${escapeHtml(cName)} (${cGames.length})</h3>
+                  <button type="button" class="btn btn-secondary" style="padding:4px 10px;font-size:0.75rem;" onclick="window.DroidRecompFeatures.deleteCollection('${escapeHtml(cName)}'); window.DroidRecomp.setLibraryTab('collections');">${svgIcon('trash', 13)} Delete</button>
+                </div>
+                ${cGames.length ? `<div class="games-grid">${cGames.map(g => gameCard(g)).join('')}</div>` : `<p style="color:var(--muted);font-size:0.85rem;">Open any game modal to add titles to this shelf.</p>`}
+              </div>
+            `;
+          }).join('')}
+        `;
+      })() : librarySubTab === 'backlog' ? (() => {
+        const bmap = (window.DroidRecompFeatures && window.DroidRecompFeatures.getAllBacklogMap()) || {};
+        const entries = Object.entries(bmap).map(([id, st]) => ({ game: catalogData.find(g => g.id === id), status: st })).filter(x => x.game);
+        return entries.length ? `
+          <div class="games-grid">${entries.map(x => gameCard(x.game)).join('')}</div>
+        ` : `<div style="text-align:center;padding:50px;background:var(--glass);border-radius:18px;border:1px solid var(--line);"><h3>${isAr ? 'لم تحدد حالة أي لعبة بعد' : 'No Backlog Statuses Set Yet'}</h3><p style="color:var(--muted);">Open any game and set it to Want to Play, Playing, Completed, or Mastered.</p></div>`;
+      })() : librarySubTab === 'installed' ? `
         ${installedList.length > 0 ? `
           <div class="library-installed-grid">
             ${installedList.map(game => `
@@ -1227,7 +1317,7 @@
                     <div>
                       <h3 class="installed-card-title">${escapeHtml(game.name)}</h3>
                       <div class="installed-badge-row">
-                        <span class="badge-installed">${isAr ? '✓ مثبتة' : '✓ Installed'}</span>
+                        <span class="badge-installed">${isAr ? ' مثبتة' : ' Installed'}</span>
                         ${game.isCustom ? `<span class="badge-custom">${isAr ? 'لعبة مخصصة' : 'Custom Sideload'}</span>` : ''}
                         <span class="tag tag-origin" style="font-size: 0.65rem; padding: 1px 6px;">${originLabel(game.origin)}</span>
                       </div>
@@ -1645,10 +1735,10 @@
     const isAr = (currentLang === 'ar');
 
     const statusBadge = (game.status === 'Active Alpha' || game.status === 'Alpha')
-      ? `<span class="tag tag-status-alpha" style="font-size: 0.65rem; padding: 2px 6px;">⚡ ${isAr ? 'ألفا نشطة' : 'Active Alpha'}</span>`
+      ? `<span class="tag tag-status-alpha" style="font-size: 0.65rem; padding: 2px 6px;"> ${isAr ? 'ألفا نشطة' : 'Active Alpha'}</span>`
       : ((game.status === 'In Development')
-        ? `<span class="tag tag-status-indev" style="font-size: 0.65rem; padding: 2px 6px;">⚙ ${isAr ? 'قيد التطوير' : 'In Dev'}</span>`
-        : `<span class="tag tag-status-playable" style="font-size: 0.65rem; padding: 2px 6px;">✓ ${isAr ? 'جاهز للعب' : 'Playable'}</span>`);
+        ? `<span class="tag tag-status-indev" style="font-size: 0.65rem; padding: 2px 6px;"> ${isAr ? 'قيد التطوير' : 'In Dev'}</span>`
+        : `<span class="tag tag-status-playable" style="font-size: 0.65rem; padding: 2px 6px;"> ${isAr ? 'جاهز للعب' : 'Playable'}</span>`);
 
     return `
       <div class="game-card" onclick="window.DroidRecomp.openModal('${game.id}')">
@@ -1658,8 +1748,8 @@
             <div class="game-card-tags">
               <span class="tag tag-origin" style="font-size: 0.65rem; padding: 2px 7px;">${originLabel(game.origin)}</span>
               ${statusBadge}
-              ${game.isCustom ? '<span class="badge-custom">◈ Community</span>' : '<span class="badge-master">★ Master</span>'}
-              ${game.graphics && game.graphics.turnip_recommended ? `<span class="tag tag-turnip" style="font-size: 0.65rem; padding: 2px 6px;">Turnip ⚡</span>` : ''}
+              ${game.isCustom ? '<span class="badge-custom"> Community</span>' : '<span class="badge-master"> Master</span>'}
+              ${game.graphics && game.graphics.turnip_recommended ? `<span class="tag tag-turnip" style="font-size: 0.65rem; padding: 2px 6px;">Turnip </span>` : ''}
               ${game.input && game.input.touch ? `<span class="tag tag-touch" style="font-size: 0.65rem; padding: 2px 6px;">Touch</span>` : ''}
             </div>
             <h3 class="game-card-title">${rank ? `<b style="color:var(--cyan); margin-right: 4px;">#${rank}</b> ` : ''}${escapeHtml(game.name)}</h3>
@@ -1674,6 +1764,12 @@
             <span class="game-date">${formatGameDate(game.updated_at, isAr)}</span>
           </span>
           <div class="game-card-actions" onclick="event.stopPropagation()">
+            ${game.download_status === 'source_only'
+              ? `<span class="dl-badge-source" title="Source repository only">${isAr ? 'مصدر' : 'Source'}</span>`
+              : `<span class="dl-badge-ready" title="Verified Android APK">${svgIcon('download', 11)} APK${game.apk_size_mb ? ` ${game.apk_size_mb}M` : ''}</span>`}
+            <button type="button" class="btn-card-action" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.toggleCompare('${game.id}', event)" title="Compare Side-by-Side">
+              ${svgIcon('compare', 13)}
+            </button>
             <button type="button" class="btn-card-action" onclick="window.DroidRecomp.toggleSave('${game.id}')" title="Save to library">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             </button>
@@ -1731,7 +1827,7 @@
       ? (isAr ? 'في مكتبتك' : 'In Your Library')
       : (isAr ? 'إضافة للمكتبة' : 'Bookmark to Library');
     const markInstalledBtnText = isInstalled
-      ? (isAr ? '✓ تم التثبيت على الجهاز' : '✓ Installed on Device')
+      ? (isAr ? ' تم التثبيت على الجهاز' : ' Installed on Device')
       : (isAr ? '+ تحديد كمثبت' : '+ Mark as Installed');
     const unmarkBtnText = isAr ? 'إلغاء' : 'Unmark';
     const launchGameBtnText = isAr ? 'تشغيل اللعبة' : 'LAUNCH GAME';
@@ -1747,14 +1843,14 @@
           <div style="display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap;">
             <span class="tag tag-origin">${originLabel(game.origin)}</span>
             ${(game.status === 'Active Alpha' || game.status === 'Alpha')
-              ? `<span class="tag tag-status-alpha" style="padding: 4px 10px; font-size: 0.75rem;">⚡ ${isAr ? 'ألفا نشطة (قيد التطوير)' : 'Active Alpha'}</span>`
+              ? `<span class="tag tag-status-alpha" style="padding: 4px 10px; font-size: 0.75rem;"> ${isAr ? 'ألفا نشطة (قيد التطوير)' : 'Active Alpha'}</span>`
               : ((game.status === 'In Development')
-                ? `<span class="tag tag-status-indev" style="padding: 4px 10px; font-size: 0.75rem;">⚙ ${isAr ? 'قيد التطوير المستمر' : 'In Development'}</span>`
-                : `<span class="tag tag-status-playable" style="padding: 4px 10px; font-size: 0.75rem;">✓ ${isAr ? 'مؤكد قابل للعب' : 'Verified Playable'}</span>`)}
-            ${game.isCustom ? `<span class="badge-custom" style="padding: 4px 10px; font-size: 0.75rem;">${isAr ? '◈ مساهمات المجتمع' : '◈ Community Sideload'}</span>` : `<span class="badge-master" style="padding: 4px 10px; font-size: 0.75rem;">${isAr ? '★ دليل معتمد' : '★ Master Verified Catalog'}</span>`}
+                ? `<span class="tag tag-status-indev" style="padding: 4px 10px; font-size: 0.75rem;"> ${isAr ? 'قيد التطوير المستمر' : 'In Development'}</span>`
+                : `<span class="tag tag-status-playable" style="padding: 4px 10px; font-size: 0.75rem;"> ${isAr ? 'مؤكد قابل للعب' : 'Verified Playable'}</span>`)}
+            ${game.isCustom ? `<span class="badge-custom" style="padding: 4px 10px; font-size: 0.75rem;">${isAr ? ' مساهمات المجتمع' : ' Community Sideload'}</span>` : `<span class="badge-master" style="padding: 4px 10px; font-size: 0.75rem;">${isAr ? ' دليل معتمد' : ' Master Verified Catalog'}</span>`}
             <span class="tag">${game.type}</span>
             <span class="tag" style="background: rgba(255,255,255,0.06); color: var(--frost);">${game.version} • ${formatGameDate(game.updated_at, isAr)}</span>
-            ${game.graphics.turnip_recommended ? `<span class="tag tag-turnip">⚡ ${isAr ? 'يوصى بـ Turnip' : 'Adreno Turnip Rec.'}</span>` : ''}
+            ${game.graphics.turnip_recommended ? `<span class="tag tag-turnip"> ${isAr ? 'يوصى بـ Turnip' : 'Adreno Turnip Rec.'}</span>` : ''}
           </div>
           <h1 class="modal-title">${escapeHtml(game.name)}</h1>
           ${game.game && game.game !== game.name ? `<p class="modal-based">${isAr ? 'مبني على' : 'Rebuilt from'} <strong>${escapeHtml(game.game)}</strong></p>` : ''}
@@ -1806,10 +1902,33 @@
             <div style="background: rgba(244, 248, 252, 0.04); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px; margin-bottom: 16px;">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
                 <strong style="color: var(--cyan);">${targetStorageDirLabel}</strong>
-                <button type="button" class="btn btn-secondary" style="padding:3px 10px;font-size:0.74rem;" onclick="navigator.clipboard?.writeText('/sdcard/Android/data/${pkg}/files/'); window.DroidRecomp.toast && window.DroidRecomp.toast('📋 Copied target folder path!')">📋 ${isAr ? 'نسخ المسار' : 'Copy Path'}</button>
+                <button type="button" class="btn btn-secondary" style="padding:3px 10px;font-size:0.74rem;" onclick="navigator.clipboard?.writeText('/sdcard/Android/data/${pkg}/files/'); window.DroidRecomp.toast && window.DroidRecomp.toast(' Copied target folder path!')"> ${isAr ? 'نسخ المسار' : 'Copy Path'}</button>
               </div>
-              <div style="font-family: monospace; font-size: 0.82rem; color: #fff; word-break: break-all;">/sdcard/Android/data/${pkg}/files/</div>
+              <div style="font-family: monospace; font-size: 0.82rem; color: var(--frost); word-break: break-all;">/sdcard/Android/data/${pkg}/files/</div>
+              <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <code style="font-size:0.74rem;color:var(--muted);">adb push "./assets/." "/sdcard/Android/data/${pkg}/files/"</code>
+                <button type="button" class="btn btn-secondary" style="padding:3px 9px;font-size:0.72rem;" onclick="navigator.clipboard?.writeText('adb shell mkdir -p /sdcard/Android/data/${pkg}/files/ && adb push ./assets/. /sdcard/Android/data/${pkg}/files/'); window.DroidRecomp.toast && window.DroidRecomp.toast('Copied ADB push command!')">${svgIcon('terminal', 12)} Copy ADB</button>
+              </div>
             </div>
+            ${window.DroidRecompFeatures ? (() => {
+              const cfg = window.DroidRecompFeatures.getGameConfigLog(game.id);
+              return `
+                <div style="background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px;">
+                  <strong style="display:block;margin-bottom:8px;color:var(--cyan);font-size:0.88rem;">${svgIcon('sliders', 14)} ${isAr ? 'سجل إعداداتي وتعريف المعالج لهذه اللعبة' : 'My Working Driver, Resolution & Launch Notes'}</strong>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
+                    <input id="cfg-driver" class="custom-form-input" placeholder="Turnip v26.0 R19 / System" value="${escapeHtml(cfg.driver)}" style="font-size:0.78rem;padding:7px 10px;">
+                    <select id="cfg-scale" class="custom-form-select" style="font-size:0.78rem;padding:7px 10px;">
+                      ${['1x (720p)','2x (1080p)','3x (1440p)','4x (4K)'].map(s => `<option value="${s}" ${cfg.scale === s ? 'selected' : ''}>${s}</option>`).join('')}
+                    </select>
+                  </div>
+                  <textarea id="cfg-notes" class="custom-form-input" rows="2" placeholder="${isAr ? 'ملاحظات الأداء أو الإعدادات الخاصة...' : 'Custom launch flags, FPS cap, or performance notes...'}" style="font-size:0.78rem;margin-bottom:8px;">${escapeHtml(cfg.notes)}</textarea>
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <label style="font-size:0.78rem;color:var(--muted);display:flex;align-items:center;gap:6px;"><input type="checkbox" id="cfg-wide" ${cfg.widescreen ? 'checked' : ''}> 16:9 Widescreen Active</label>
+                    <button type="button" class="btn btn-primary" style="padding:5px 12px;font-size:0.76rem;" onclick="window.DroidRecompFeatures.saveGameConfigLog('${game.id}')">${svgIcon('check', 13)} Save Profile</button>
+                  </div>
+                </div>
+              `;
+            })() : ''}
 
             <!-- LOCAL ROM HASH CHECKER IN MODAL -->
             <div class="rom-checker-box">
@@ -1895,10 +2014,37 @@
               <span id="modal-save-label">${bookmarkBtnText}</span>
             </button>
 
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;">
+              <button type="button" class="btn btn-secondary" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.openQrModal('${game.id}', '${escapeHtml(game.name)}')">
+                ${svgIcon('qr', 15)} <span>QR Share</span>
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.toggleCompare('${game.id}', event)">
+                ${svgIcon('compare', 15)} <span>${isAr ? 'مقارنة' : 'Compare'}</span>
+              </button>
+            </div>
             <button type="button" class="btn btn-secondary btn-full" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.shareGameLink('${game.id}', '${escapeHtml(game.name)}')">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              <span>${isAr ? 'مشاركة رابط اللعبة' : 'Share Direct Link'}</span>
+              ${svgIcon('share', 15)} <span>${isAr ? 'نسخ ومشاركة الرابط' : 'Share Direct Link'}</span>
             </button>
+            ${window.DroidRecompFeatures ? (() => {
+              const bStat = window.DroidRecompFeatures.getBacklogStatus(game.id);
+              const cols = Object.keys(window.DroidRecompFeatures.getCollections());
+              return `
+                <div style="padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--glass);width:100%;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                    <span style="font-size:0.75rem;color:var(--muted);font-weight:700;">${isAr ? 'تقييمك:' : 'Your Rating:'}</span>
+                    <div id="modal-star-bar" class="star-rating-bar">${window.DroidRecompFeatures.renderStarButtons(game.id)}</div>
+                  </div>
+                  <select class="filter-select" style="width:100%;margin-bottom:6px;font-size:0.78rem;" onchange="window.DroidRecompFeatures.setBacklogStatus('${game.id}', this.value)">
+                    <option value="none" ${bStat === 'none' ? 'selected' : ''}>${isAr ? 'حالة التختيم: غير محدد' : 'Backlog: Not Set'}</option>
+                    <option value="Want to Play" ${bStat === 'Want to Play' ? 'selected' : ''}>Want to Play</option>
+                    <option value="Playing" ${bStat === 'Playing' ? 'selected' : ''}>Currently Playing</option>
+                    <option value="Completed" ${bStat === 'Completed' ? 'selected' : ''}>Completed</option>
+                    <option value="Mastered" ${bStat === 'Mastered' ? 'selected' : ''}>100% Mastered</option>
+                  </select>
+                  ${cols.length ? `<div style="display:flex;gap:4px;flex-wrap:wrap;">${cols.map(c => `<button type="button" class="tag-chip" style="font-size:0.7rem;padding:2px 8px;" onclick="window.DroidRecompFeatures.toggleGameInCollection('${game.id}', '${escapeHtml(c)}')">+ ${escapeHtml(c)}</button>`).join('')}</div>` : ''}
+                </div>
+              `;
+            })() : ''}
 
             ${window.DroidRecompFeatures ? (() => {
               const comp = window.DroidRecompFeatures.computeCompatibility(game, isAr);
@@ -1908,12 +2054,14 @@
             <!-- FACTS TABLE (ALWAYS STAYS IN ENGLISH AS REQUESTED) -->
             <dl style="margin-top: 10px;">
               <div class="fact-row"><dt>System</dt><dd>${englishOriginLabel(game.origin)}</dd></div>
-              <div class="fact-row"><dt>Port Type</dt><dd>${game.type}</dd></div>
+              <div class="fact-row"><dt>Engine</dt><dd>${escapeHtml(game.engine || game.type)}</dd></div>
+              <div class="fact-row"><dt>Download</dt><dd>${game.download_status === "source_only" ? "Source Repo" : "Verified APK"}</dd></div>
+              <div class="fact-row"><dt>Est. Perf</dt><dd>${window.DroidRecompFeatures ? escapeHtml(window.DroidRecompFeatures.estimatePerformance(game, false)) : "60 FPS"}</dd></div>
               <div class="fact-row"><dt>Min Android</dt><dd>${game.min_android || 'Android 8.0+'}</dd></div>
               <div class="fact-row"><dt>Input</dt><dd>${game.input.touch ? 'Touch + Gamepad' : 'Physical Gamepad'}</dd></div>
               <div class="fact-row"><dt>Renderer</dt><dd>${game.graphics.backend || 'Vulkan 1.3'}</dd></div>
               <div class="fact-row"><dt>Target FPS</dt><dd>${game.graphics.fps_target || 60} FPS</dd></div>
-              <div class="fact-row"><dt>Mesa Turnip</dt><dd>${game.graphics.turnip_recommended ? 'Recommended ⚡' : 'Standard'}</dd></div>
+              <div class="fact-row"><dt>Mesa Turnip</dt><dd>${game.graphics.turnip_recommended ? 'Recommended ' : 'Standard'}</dd></div>
               <div class="fact-row"><dt>Version</dt><dd>${game.version || 'v1.0'}</dd></div>
             </dl>
           </div>
@@ -1978,8 +2126,30 @@
 
   function renderSearchResults(query) {
     const q = query.trim().toLowerCase();
+    if (q.startsWith('>')) {
+      const cmds = [
+        { cmd: '>glass', label: 'Activate ExodeUI Liquid Glass Theme', run: "window.DroidRecomp.setThemeDirect('glass')" },
+        { cmd: '>midnight', label: 'Activate Midnight Dark Slate Theme', run: "window.DroidRecomp.setThemeDirect('dark')" },
+        { cmd: '>oled', label: 'Activate Pure AMOLED Black Theme', run: "window.DroidRecomp.setThemeDirect('oled')" },
+        { cmd: '>random', label: 'Surprise Me — Open Random Compatible Game', run: "document.getElementById('search-close').click(); window.DroidRecompFeatures.spinRandomGame()" },
+        { cmd: '>engines', label: 'Open Engine & Architecture Explorer', run: "document.getElementById('search-close').click(); location.hash='engines'" },
+        { cmd: '>radar', label: 'Open Release Radar Timeline', run: "document.getElementById('search-close').click(); location.hash='radar'" },
+        { cmd: '>analytics', label: 'Open Ecosystem Analytics & SVG Charts', run: "document.getElementById('search-close').click(); location.hash='analytics'" },
+        { cmd: '>tools', label: 'Open 20+ Companion Tools & BIOS/ROM Verifier', run: "document.getElementById('search-close').click(); location.hash='tools'" },
+      ].filter(c => c.cmd.includes(q) || c.label.toLowerCase().includes(q.slice(1)));
+      searchResults.innerHTML = cmds.map(c => `
+        <div class="search-item" onclick="${c.run}">
+          <div style="width:34px;height:34px;border-radius:8px;background:var(--cyan-soft);color:var(--cyan);display:flex;align-items:center;justify-content:center;">${svgIcon('terminal', 16)}</div>
+          <div class="search-item-info">
+            <div class="search-item-title">${c.label}</div>
+            <div class="search-item-meta"><code>${c.cmd}</code></div>
+          </div>
+        </div>
+      `).join('');
+      return;
+    }
     if (!q) {
-      searchResults.innerHTML = `<div style="text-align: center; padding: 30px; color: var(--muted); font-size: 0.9rem;">Type to search ${catalogData.length || '500+' } verified Android recompilations & ports...</div>`;
+      searchResults.innerHTML = `<div style="text-align: center; padding: 30px; color: var(--muted); font-size: 0.9rem;">Search ${catalogData.length} verified ports & 60 emulators, or type <code>&gt;</code> for quick commands...</div>`;
       return;
     }
 
@@ -2094,7 +2264,7 @@
       out.innerHTML = `
         <div style="color: #fff; margin-bottom: 4px;">File: <strong>${escapeHtml(file.name)}</strong></div>
         <div style="color: var(--cyan); word-break: break-all;">SHA-1: <strong>${hashHex}</strong></div>
-        <div style="color: var(--success); margin-top: 6px;">✓ Calculated locally without upload. Check if it matches requirements.</div>
+        <div style="color: var(--success); margin-top: 6px;"> Calculated locally without upload. Check if it matches requirements.</div>
       `;
     } catch (err) {
       out.style.color = 'var(--danger)';
@@ -2493,6 +2663,15 @@
       } else {
         renderAllView();
       }
+    },
+    setDownloadFilter: function (val) {
+      filterDownload = val;
+      renderAllView();
+    },
+    setThemeDirect: function (th) {
+      currentTheme = th;
+      applyTheme();
+      closeSearch();
     },
     setType: function (type) {
       filterType = type;

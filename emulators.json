@@ -9,7 +9,7 @@
       "system_name": "Sony PlayStation 2",
       "developer": "Trixarian & Community",
       "version": "v2.2n",
-      "icon": "https://github.com/Trixarian.png",
+      "icon": "icons/emulators/nethersx2.svg",
       "description": "The definitive PlayStation 2 emulator for Android, building upon AetherSX2. Removes intrusive ads and regressions while providing updated widescreen patches, controller mapping, and custom Turnip GPU driver support.",
       "features": [
         "Flawless PS2 hardware & Emotion Engine emulation",
@@ -36,7 +36,8 @@
         "إزالة الإعلانات بالكامل واستعادة واجهة المستخدم النظيفة",
         "دعم دقة العرض حتى 4K مع ترقية الإكساءات وتنعيم الحواف",
         "تعيين تلقائي لأذرع التحكم الخارجية ومقابض البلوتوث"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/nethersx2.svg"
     },
     {
       "id": "aethersx2",
@@ -45,7 +46,7 @@
       "system_name": "Sony PlayStation 2",
       "developer": "Tahlreth",
       "version": "v1.5-3668 (Alpha)",
-      "icon": "https://archive.org/services/img/aethersx2",
+      "icon": "icons/emulators/aethersx2.svg",
       "description": "The landmark original alpha release of AetherSX2 that revolutionized PlayStation 2 emulation on Android. Delivered full 60 FPS performance in Shadow of the Colossus, Burnout 3, and God of War on ARM64.",
       "features": [
         "Legendary PCSX2-derived recompiler for ARM64",
@@ -69,7 +70,8 @@
         "تشغيل ألعاب Sony PlayStation 2 بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/aethersx2.svg"
     },
     {
       "id": "play-ps2",
@@ -78,7 +80,7 @@
       "system_name": "Sony PlayStation 2",
       "developer": "Jean-Philip Desjardins",
       "version": "0.65+ Rolling",
-      "icon": "https://github.com/jpd002.png",
+      "icon": "icons/emulators/play-ps2.svg",
       "description": "An experimental, open-source PlayStation 2 emulator written in pure C++ focusing on high-level emulation and extreme multi-platform portability without requiring a BIOS dump to boot.",
       "features": [
         "100% open source under the MIT License",
@@ -103,7 +105,8 @@
         "يعمل بدون الحاجة إلى ملف BIOS أصلي للـ PS2",
         "متوافق مع مكتبات Vulkan و OpenGL",
         "تطوير نشط ومستمر على GitHub"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/play-ps2.svg"
     },
     {
       "id": "damon-ps2-pro",
@@ -112,7 +115,7 @@
       "system_name": "Sony PlayStation 2",
       "developer": "DamonPS2 Emulator Studio",
       "version": "v6.0+ Pro",
-      "icon": "https://github.com/damonplay.png",
+      "icon": "icons/emulators/damon-ps2-pro.svg",
       "description": "Commercial closed-source PlayStation 2 emulator available on the Google Play Store. Highly controversial in the emulation community due to past PCSX2 GPL code disputes and heavy ads in the free edition. NetherSX2 is universally recommended instead.",
       "features": [
         "Hardware accelerated PS2 Emotion Engine execution",
@@ -136,7 +139,8 @@
         "تشغيل ألعاب Sony PlayStation 2 بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/damon-ps2-pro.svg"
     },
     {
       "id": "aps3e",
@@ -145,7 +149,7 @@
       "system_name": "Sony PlayStation 3",
       "developer": "aenu1 & Contributors",
       "version": "v1.32+",
-      "icon": "https://github.com/aenu1.png",
+      "icon": "icons/emulators/aps3e.svg",
       "description": "Native Android PlayStation 3 emulator ported and optimized from the RPCS3 core for ARM64 mobile chipsets. Supports PS3 firmware installation, PKG/ISO loading, SPU LLVM recompilation, and Vulkan rendering.",
       "features": [
         "True PlayStation 3 Cell/RSX emulation natively on Android ARM64",
@@ -169,7 +173,8 @@
         "مترجم LLVM محسن لمعالجات Snapdragon 8 الرائدة",
         "دعم تثبيت ملفات النظام الرسمية وحزم الألعاب PKG و ISO",
         "معالجة رسومية عبر Vulkan مع دعم تعريفات Turnip"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/aps3e.svg"
     },
     {
       "id": "rpcsx-android",
@@ -178,7 +183,7 @@
       "system_name": "Sony PlayStation 3",
       "developer": "RPCSX Team (DH & Contributors)",
       "version": "v2025.04+ Alpha",
-      "icon": "https://github.com/RPCSX.png",
+      "icon": "icons/emulators/rpcsx-android.svg",
       "description": "Official PlayStation 3 Android emulator project created by core RPCS3/RPCSX engineers. Provides a clean Material 3 frontend, native JNI bridge, firmware manager, and custom Adreno GPU driver loading.",
       "features": [
         "Developed by core PlayStation emulation architects (RPCSX)",
@@ -202,7 +207,8 @@
         "مدير تعريفات AdrenoTools Turnip مدمج مباشرة في الإعدادات",
         "واجهة أندرويد عصرية وسلسة بدون أي إعلانات",
         "دعم كامل لأذرع DualSense و DualShock وأزرار اللمس"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/rpcsx-android.svg"
     },
     {
       "id": "sudachi",
@@ -211,7 +217,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Jarrod Norwell",
       "version": "v1.0.8+",
-      "icon": "https://github.com/jarrodnorwell.png",
+      "icon": "icons/emulators/sudachi.svg",
       "description": "Modern Nintendo Switch emulator for Android powered by ARM64 Native Code Execution (NCE). Features custom Turnip GPU driver loading, Docked 1080p and Handheld 720p scaling, and full controller calibration.",
       "features": [
         "Native Code Execution (NCE) on 64-bit ARM",
@@ -236,7 +242,8 @@
         "دعم كامل لتعريفات Mesa Turnip Vulkan لمعالجات Snapdragon",
         "تثبيت التحديثات وملفات DLC وتعديلات 60 FPS بسهولة",
         "دعم استشعار الحركة (الجيروسكوب) وأذرع تحكم Pro Controller"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/sudachi.svg"
     },
     {
       "id": "skyline",
@@ -245,7 +252,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Skyline Team (Mark, Bylaws, Lynx)",
       "version": "Edge v69 / v0.0.3",
-      "icon": "https://github.com/skyline-emu.png",
+      "icon": "icons/emulators/skyline.svg",
       "description": "Groundbreaking ARM-native Nintendo Switch emulator built from scratch for Android. Achieves incredible frame rates and battery efficiency on Snapdragon devices by executing Switch ARM64 instructions natively without JIT translation.",
       "features": [
         "Direct ARM64 hardware execution without dynamic recompilation overhead",
@@ -269,7 +276,8 @@
         "تشغيل ألعاب Nintendo Switch بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/skyline.svg"
     },
     {
       "id": "suyu",
@@ -278,7 +286,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Suyu Team & Contributors",
       "version": "v0.0.3+",
-      "icon": "https://github.com/suyu-emu.png",
+      "icon": "icons/emulators/suyu.svg",
       "description": "Open-source Nintendo Switch emulator continuation featuring improved UI, custom GPU driver management, controller profile saving, and stability enhancements for Android devices.",
       "features": [
         "Native Code Execution (NCE) for ARM64",
@@ -303,7 +311,8 @@
         "إدارة كاملة لحزم الألعاب والملفات والتحديثات",
         "دعم معالجة Vulkan المتقدمة وتعريفات Turnip",
         "توافق عالي مع أذرع التحكم المتصلة بالبلوتوث والـ USB"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/suyu.svg"
     },
     {
       "id": "yuzu-android",
@@ -312,7 +321,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Team Yuzu",
       "version": "Build 278 (Final)",
-      "icon": "https://github.com/yuzu-emu.png",
+      "icon": "icons/emulators/yuzu-android.svg",
       "description": "The definitive final official release of Yuzu for Android before project discontinuation. Features full NCE ARM64 execution, custom Turnip driver support, local wireless multiplayer emulation, and motion controls.",
       "features": [
         "Native Code Execution (NCE) core",
@@ -336,7 +345,8 @@
         "تشغيل ألعاب Nintendo Switch بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/yuzu-android.svg"
     },
     {
       "id": "strato",
@@ -345,7 +355,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Strato Team",
       "version": "In Development (Preview)",
-      "icon": "https://github.com/strato-emu.png",
+      "icon": "icons/emulators/strato.svg",
       "description": "Next-generation successor to the Skyline emulator, designed from the ground up for ARM-native Switch emulation on Android with expanded title compatibility and graphical fidelity.",
       "features": [
         "Direct ARM-to-ARM CPU execution",
@@ -369,7 +379,8 @@
         "معالجة رسومية محسنة لمعالجات Adreno و Mali",
         "استهلاك فائق الانخفاض للذاكرة العشوائية RAM",
         "كود مفتوح المصدر وتطوير مجتمعي نشط"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/strato.svg"
     },
     {
       "id": "eden-switch",
@@ -378,7 +389,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Eden Emulator Team",
       "version": "v0.0.4+ Alpha",
-      "icon": "https://github.com/yuzu-emu.png",
+      "icon": "icons/emulators/eden-switch.svg",
       "description": "Next-generation performance-focused Nintendo Switch emulator for Android. Engineered with a clean mobile-first UI, rewritten Vulkan memory management, NCE (Native Code Execution) ARM64 acceleration, and deep custom Turnip GPU driver optimizations.",
       "features": [
         "Zero-overhead NCE (Native Code Execution) on ARM64 CPUs",
@@ -402,7 +413,8 @@
         "تقليل استهلاك الذاكرة العشوائية وتحسين استقرار الإطارات عبر Vulkan",
         "دعم مباشر لتعريفات Mesa Turnip المخصصة لمعالجات Snapdragon",
         "إعدادات مخصصة لكل لعبة مع مثبت تحديثات وإضافات DLC مدمج"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/eden-switch.svg"
     },
     {
       "id": "citron-switch",
@@ -411,7 +423,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Citron Homebrew Team",
       "version": "v0.6.1+ Neo",
-      "icon": "https://github.com/LeVonikke.png",
+      "icon": "icons/emulators/citron-switch.svg",
       "description": "Actively developed Nintendo Switch homebrew & game emulator for Android featuring ground-up Vulkan shader pipeline optimizations, local wireless multiplayer rooms, and enhanced thermal efficiency on handhelds.",
       "features": [
         "Optimized Vulkan 1.3 shader caching & frame pacing",
@@ -435,7 +447,8 @@
         "دعم غرف اللعب الجماعي والشبكة المحلية على الهواتف",
         "تشغيل أصلي لمعمارية ARM64 مع توافق كامل مع تعريفات Turnip",
         "تخصيص كامل لأزرار اللمس والجيروسكوب وأذرع التحكم"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/citron-switch.svg"
     },
     {
       "id": "kenji-nx",
@@ -444,7 +457,7 @@
       "system_name": "Nintendo Switch",
       "developer": "Kenji-NX Contributors",
       "version": "v2.0.4+",
-      "icon": "https://github.com/Kenji-NX.png",
+      "icon": "icons/emulators/kenji-nx.svg",
       "description": "Accuracy-driven open-source Nintendo Switch emulator for Android built on the Ryujinx/Ryubing architecture rather than Yuzu. Boots titles that glitch on Yuzu-derived forks with high-precision GPU & audio emulation.",
       "features": [
         "Ryujinx-derived high-accuracy Switch emulation on ARM64",
@@ -468,7 +481,8 @@
         "توافق ممتاز مع الألعاب الصعبة والحديثة على Nintendo Switch",
         "دعم الشاشات القابلة للطي والأجهزة اللوحية مع تحجيم أزرار اللمس",
         "واجهة Vulkan 1.3 مع دعم تعريفات Adreno Turnip"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/kenji-nx.svg"
     },
     {
       "id": "cemu-android",
@@ -477,7 +491,7 @@
       "system_name": "Nintendo Wii U",
       "developer": "SSimco & Cemu Contributors",
       "version": "v0.5+",
-      "icon": "https://github.com/SSimco.png",
+      "icon": "icons/emulators/cemu-android.svg",
       "description": "Native ARM64 Android port of the legendary Cemu Nintendo Wii U emulator. Runs Breath of the Wild, Mario Kart 8, Wind Waker HD, and Xenoblade Chronicles X with graphic packs and Vulkan acceleration.",
       "features": [
         "Native ARM64 JIT recompiler for Wii U Espresso PowerPC CPU",
@@ -501,7 +515,8 @@
         "دعم كامل لحزم Graphic Packs لرفع الدقة ومعدل الإطارات",
         "دعم صيغ الألعاب المضغوطة WUA و WUX وملفات التحديثات",
         "أداء ممتاز مع تعريفات Mesa Turnip عبر واجهة Vulkan 1.3"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/cemu-android.svg"
     },
     {
       "id": "dolphin-official",
@@ -510,7 +525,7 @@
       "system_name": "Nintendo GameCube & Wii",
       "developer": "Dolphin Emulator Project",
       "version": "2509+ Rolling Release",
-      "icon": "https://github.com/dolphin-emu.png",
+      "icon": "icons/emulators/dolphin-official.svg",
       "description": "The gold-standard GameCube and Wii emulator for Android. Delivers ultra-smooth JIT recompilation, motion controls emulated via device gyroscope, RVZ compression support, and online multiplayer.",
       "features": [
         "Full GameCube & Wii library compatibility",
@@ -536,7 +551,8 @@
         "دعم كامل لواجهات Vulkan و OpenGL ES",
         "محاكاة أجهزة تحكم Wii Remote عبر شاشة اللمس وأذرع التحكم",
         "دعم إدراج حزم الإكساءات المخصصة عالية الدقة HD"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/dolphin-official.svg"
     },
     {
       "id": "dolphin-mmjr",
@@ -545,7 +561,7 @@
       "system_name": "Nintendo GameCube & Wii",
       "developer": "Bankaimaster999 & Lumince",
       "version": "v2.0-17849",
-      "icon": "https://github.com/Bankaimaster999.png",
+      "icon": "icons/emulators/dolphin-mmjr.svg",
       "description": "Performance-centric community modifications of Dolphin tailored specifically for Android handhelds (Retroid, Odin) and mid-range MediaTek Dimensity/Snapdragon SoCs with speed-hack presets.",
       "features": [
         "Aggressive performance optimizations for mid-tier chipsets",
@@ -570,7 +586,8 @@
         "إعدادات سريعة لتجاوز معالجة الرسوميات الثقيلة وتثبيت 60 FPS",
         "واجهة مستخدم مخصصة سهلة التبديل وتحديد الإعدادات",
         "دعم موسع لتعريفات Turnip المخصصة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/dolphin-mmjr.svg"
     },
     {
       "id": "lime3ds",
@@ -579,7 +596,7 @@
       "system_name": "Nintendo 3DS",
       "developer": "Lime3DS Team",
       "version": "2119.1 (Merged into Azahar)",
-      "icon": "https://github.com/Lime3DS.png",
+      "icon": "icons/emulators/lime3ds.svg",
       "description": "Active open-source continuation of the Citra 3DS emulator. Adds Vulkan rendering fixes, custom Adreno Turnip GPU driver support, Circle Pad Pro mapping, and stereoscopic 3D post-processing.",
       "features": [
         "Active fork maintaining the Citra Android codebase",
@@ -604,7 +621,8 @@
         "محرك معالجة رسومية سريع عبر Vulkan",
         "دعم الشاشات المزدوجة مع خيارات تخصيص متعددة للحجم والموضع",
         "دعم الميكروفون واستشعار الحركة والكاميرا"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/lime3ds.svg"
     },
     {
       "id": "citra-mmj",
@@ -613,7 +631,7 @@
       "system_name": "Nintendo 3DS",
       "developer": "weihuoya",
       "version": "v20251112 StorageAccess",
-      "icon": "https://github.com/weihuoya.png",
+      "icon": "icons/emulators/citra-mmj.svg",
       "description": "Legendary speed-optimized fork of Citra for Android by developer weihuoya. Features resolution scaling hacks, custom on-screen button layouts, and smooth 60 FPS on mid-range hardware.",
       "features": [
         "Industry-leading 3DS performance on mid-range chips",
@@ -638,7 +656,8 @@
         "تخصيص شامل للشاشتين وترتيب الأزرار بدقة بالغة",
         "تسريع معالجة الرسوميات وتخطي الإطارات الذكي",
         "دعم كامل لأجهزة الألعاب المحمولة مثل Retroid و Odin"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/citra-mmj.svg"
     },
     {
       "id": "azahar",
@@ -647,7 +666,7 @@
       "system_name": "Nintendo 3DS",
       "developer": "Azahar Emulator Team (Lime3DS + PabloMK7)",
       "version": "v2127.0.1",
-      "icon": "https://github.com/azahar-emu.png",
+      "icon": "icons/emulators/azahar.svg",
       "description": "The flagship open-source Nintendo 3DS emulator for Android, born from the official merger of Lime3DS and PabloMK7's Citra fork. Features Vulkan 1.3 rendering, Artic Base live console streaming, asynchronous shader compilation, and dual-screen handheld support.",
       "features": [
         "Official unified successor to Lime3DS and Citra",
@@ -672,7 +691,8 @@
         "معالجة رسومية فائقة عبر Vulkan 1.3 مع ترجمة التظليل غير المتزامنة",
         "دقة عرض داخلية تصل إلى 10X مع دعم حزم الإكساءات عالية الدقة",
         "دعم الأجهزة المحمولة ثنائية الشاشة وتعريفات Mesa Turnip"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/azahar.svg"
     },
     {
       "id": "ppsspp",
@@ -681,7 +701,7 @@
       "system_name": "Sony PlayStation Portable",
       "developer": "Henrik Rydgård",
       "version": "v1.20.4",
-      "icon": "https://github.com/hrydgard.png",
+      "icon": "icons/emulators/ppsspp.svg",
       "description": "The most polished and high-performance PSP emulator on Android. Runs virtually the entire PSP commercial catalog at full 60 FPS even on entry-level hardware with HD upscaling and texture packs.",
       "features": [
         "Flawless 60 FPS on nearly all hardware",
@@ -705,7 +725,8 @@
         "تشغيل ألعاب Sony PlayStation Portable بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/ppsspp.svg"
     },
     {
       "id": "ppsspp-gold",
@@ -714,7 +735,7 @@
       "system_name": "Sony PlayStation Portable",
       "developer": "Henrik Rydgård",
       "version": "v1.20.4",
-      "icon": "https://play-lh.googleusercontent.com/55DU6Ue1AKtzDsQWvsasyxXDASCE3vA7FebJm_8JW6O8pYi7ScPXGtqsvU0CRh7Tfa4sQPUMYdFKGAwChVR-PrM=s180-rw",
+      "icon": "icons/emulators/ppsspp-gold.svg",
       "description": "The official premium supporter edition of PPSSPP on the Google Play Store. Identical feature set to PPSSPP with a prestigious gold icon, directly supporting Henrik Rydgård's decade of full-time emulator development.",
       "features": [
         "Directly supports ongoing PPSSPP open-source development",
@@ -739,7 +760,8 @@
         "جميع ميزات PPSSPP المتقدمة وأعلى استقرار في الأداء",
         "تكامل سلس مع أجهزة الألعاب المحمولة والشاشات الكبيرة",
         "حفظ ومزامنة حالات اللعب عبر التخزين السحابي"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/ppsspp-gold.svg"
     },
     {
       "id": "vita3k",
@@ -748,7 +770,7 @@
       "system_name": "Sony PlayStation Vita",
       "developer": "Macdu & Vita3K Team",
       "version": "Release v12+",
-      "icon": "https://github.com/Vita3K.png",
+      "icon": "icons/emulators/vita3k.svg",
       "description": "The world's first experimental open-source PlayStation Vita emulator for Android. Boots commercial Vita PSN and cartridge dumps with custom Turnip GPU driver support and front/rear touchscreen mapping.",
       "features": [
         "Boots commercial PlayStation Vita game dumps",
@@ -772,7 +794,8 @@
         "تشغيل ألعاب Sony PlayStation Vita بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/vita3k.svg"
     },
     {
       "id": "winlator",
@@ -781,7 +804,7 @@
       "system_name": "PC / Windows (x86_64)",
       "developer": "Bruno Freitas (brunodev85)",
       "version": "v11.2.0 Official / Bionic & CMOD",
-      "icon": "https://github.com/brunodev85.png",
+      "icon": "icons/emulators/winlator.svg",
       "description": "The most user-friendly x86/x86_64 Windows PC emulator for Android powered by Wine and Box64. Features container management, direct DirectX 9/10/11 translation via DXVK 2.x, and built-in Turnip driver loader.",
       "features": [
         "Zero root required; completely sandboxed containers",
@@ -806,7 +829,8 @@
         "تكامل مسبق لمكتبات Wine و Box64 و DXVK و D8VK",
         "دعم تعريفات Turnip Adreno لتحقيق أعلى معدل إطارات",
         "لوحة تحكم باللمس قابلة للتخصيص بالكامل وأزرار ألعاب مدمجة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/winlator.svg"
     },
     {
       "id": "mobox",
@@ -815,7 +839,7 @@
       "system_name": "PC / Windows (x86_64)",
       "developer": "olegos2",
       "version": "Wow64 Box64",
-      "icon": "https://github.com/olegos2.png",
+      "icon": "icons/emulators/mobox.svg",
       "description": "Highly optimized Termux-based PC compatibility layer designed to achieve maximum framerates in demanding 3D PC games (GTA V, Skyrim, Fallout 4) via custom dynarec tuning and lightweight Wow64.",
       "features": [
         "Fastest execution speed for 3D DirectX titles",
@@ -840,7 +864,8 @@
         "دعم تشغيل كبرى ألعاب AAA الكلاسيكية والحديثة",
         "إدارة متقدمة لتعريفات Turnip ومكتبات DXVK",
         "تحسينات حصرية لمعالجات Snapdragon الرائدة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/mobox.svg"
     },
     {
       "id": "gamenative",
@@ -849,7 +874,7 @@
       "system_name": "PC / Windows & Steam Sync",
       "developer": "Utkarsh Dalal (utkarshdalal)",
       "version": "v1.4.1",
-      "icon": "https://github.com/utkarshdalal.png",
+      "icon": "icons/emulators/gamenative.svg",
       "description": "Open-source PC translation runner for Android evolved from Pluvia. Directly connects to your Steam, Epic Games, GOG, and Amazon accounts to download, install, and execute your purchased PC games locally with cloud saves.",
       "features": [
         "Local execution on ARM hardware via PC translation (no cloud streaming lag)",
@@ -874,7 +899,8 @@
         "تحميل تلقائي للحاويات المتوافقة ومكتبات DXVK",
         "واجهة مستخدم عصرية ملائمة لأجهزة الألعاب والشاشات اللمسية",
         "تعيين تلقائي لأذرع التحكم والبلوتوث"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/gamenative.svg"
     },
     {
       "id": "gamehub",
@@ -883,7 +909,7 @@
       "system_name": "PC / Windows & Cloud Suite",
       "developer": "GameHub Studio / Xiaoji",
       "version": "v4.1+ / Lite Edition",
-      "icon": "https://github.com/GameHub-App.png",
+      "icon": "icons/emulators/gamehub.svg",
       "description": "All-in-one PC gaming launcher and compatibility frontend for Android. GameHub Lite delivers a streamlined, lightweight interface optimized for lower-end and mid-range devices with GPU driver configuration and controller mapping.",
       "features": [
         "Hybrid local PC translation and cloud gaming launcher",
@@ -908,7 +934,8 @@
         "تبديل سريع بين إصدارات Wine و DXVK و Turnip",
         "أداء مستقر وسهل الاستخدام للمبتدئين",
         "دعم كامل لأجهزة التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/gamehub.svg"
     },
     {
       "id": "box64droid",
@@ -917,7 +944,7 @@
       "system_name": "PC / Windows (x86_64)",
       "developer": "Ilya114",
       "version": "v2.3+",
-      "icon": "https://github.com/Ilya114.png",
+      "icon": "icons/emulators/box64droid.svg",
       "description": "Native Box64 + Wine runner script for Termux. Provides pure 64-bit x86 translation on Android with DXVK, D8VK, and Turnip driver integration for hardcore PC gaming on Android.",
       "features": [
         "Pure 64-bit Box64 translation layer",
@@ -942,7 +969,8 @@
         "تكامل مع واجهة Vulkan عبر VirGL و DXVK",
         "تخصيص كامل لمعلمات الأداء والذاكرة",
         "توافق عالي مع ألعاب Direct3D 9 و 10 و 11"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/box64droid.svg"
     },
     {
       "id": "magic-dosbox",
@@ -951,7 +979,7 @@
       "system_name": "MS-DOS & Windows 95/98",
       "developer": "bruenor",
       "version": "v1.0.86 (Pro)",
-      "icon": "https://play-lh.googleusercontent.com/pCh9A29wFlsEBtxLQ7f_Bor5eqc4-VFHrIzeKUZV_po_fghvBs3rWtdTW7OMC_ZL8RT0qBkSReaqIbXHEsl5=s0-br30",
+      "icon": "icons/emulators/magic-dosbox.svg",
       "description": "The ultimate MS-DOS and early Windows 95/98 PC game emulator for Android. Offers fully customizable on-screen widgets, joystick/mouse/keyboard emulation, soundfont support, and IPX multiplayer.",
       "features": [
         "Custom on-screen widgets: buttons, D-pad, mouse wheel, hotkeys",
@@ -976,7 +1004,8 @@
         "دعم كامل للماوس ولوحة المفاتيح وأجهزة التحكم الخارجية",
         "صوتيات فائقة النقاء مع دعم محاكاة Sound Blaster و MIDI",
         "إنشاء اختصارات للألعاب على الشاشة الرئيسية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/magic-dosbox.svg"
     },
     {
       "id": "exagear",
@@ -985,7 +1014,7 @@
       "system_name": "Classic PC / Windows (x86)",
       "developer": "Eltechs / Community Modified",
       "version": "3.0.2 Mod / ED302",
-      "icon": "https://github.com/eltechs.png",
+      "icon": "icons/emulators/exagear.svg",
       "description": "The pioneer of PC x86 gaming on Android. Modified extensively by the community with custom Wine versions, VirGL, and Turnip Mesa drivers to run classic 2000s PC games with exceptional 2D/3D compatibility.",
       "features": [
         "Runs classic PC titles: Fallout 1/2, Heroes of Might & Magic, Diablo II",
@@ -1010,7 +1039,8 @@
         "تعديلات مجتمعية واسعة لتحسين الرسوميات والصوت",
         "استهلاك منخفض لموارد النظام والبطارية",
         "دعم مجموعة كبيرة من الألعاب الكلاسيكية القديمة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/exagear.svg"
     },
     {
       "id": "micewine",
@@ -1019,7 +1049,7 @@
       "system_name": "Windows PC (x86_64 Translation)",
       "developer": "KreitinnSoftware",
       "version": "v0.3.0+",
-      "icon": "https://github.com/KreitinnSoftware.png",
+      "icon": "icons/emulators/micewine.svg",
       "description": "Lightweight, fully open-source Windows PC compatibility tool for Android running Wine + Box64 natively on Android Bionic libc without heavy proot container overhead.",
       "features": [
         "Direct Android Bionic execution without slow proot overhead",
@@ -1043,7 +1073,8 @@
         "دمج طبقات DXVK و VKD3D-Proton لتشغيل ألعاب DirectX 9/11/12",
         "دعم تعريفات Turnip لمعالجات Adreno ومعالجات Mali الحديثة",
         "أزرار تحكم افتراضية مدمجة مع دعم الماوس ولوحة المفاتيح"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/micewine.svg"
     },
     {
       "id": "joiplay",
@@ -1052,7 +1083,7 @@
       "system_name": "RPG Maker & Ren'Py Engine",
       "developer": "cyrus120 & JoiPlay Team",
       "version": "v1.20+ (Patreon & Public)",
-      "icon": "https://github.com/joiplay.png",
+      "icon": "icons/emulators/joiplay.svg",
       "description": "The definitive game player and interpreter for Android. Runs games created in RPG Maker XP, VX, VX Ace, MV, MZ, Ren'Py, TyranoBuilder, and HTML5 natively with custom cheat menus, touch controls, and save state management.",
       "features": [
         "Native execution for RPG Maker XP, VX, VX Ace, MV, and MZ",
@@ -1077,7 +1108,8 @@
         "دعم ألعاب الروايات المرئية بمحرك Ren'Py و TyranoBuilder",
         "إمكانية إضافة أزرار مخصصة وغش في الألعاب وحفظ الحالات",
         "تحديثات مستمرة لدعم أحدث محركات الألعاب المستقلة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/joiplay.svg"
     },
     {
       "id": "touchhle",
@@ -1086,7 +1118,7 @@
       "system_name": "Early iOS / iPhone OS 2.x/3.x",
       "developer": "hikari-no-yume & touchHLE Team",
       "version": "v0.3.0+",
-      "icon": "https://github.com/touchHLE.png",
+      "icon": "icons/emulators/touchhle.svg",
       "description": "High-level emulator for early iOS apps and games (iPhone OS 2.0 to 3.1.3). Runs classic touchscreen masterpieces like Super Monkey Ball, Doom Classic, Rolando, and Crash Bandicoot Nitro Kart 3D on ARM64 Android.",
       "features": [
         "Emulates early 32-bit ARM iPhone OS binaries directly on Android",
@@ -1111,7 +1143,8 @@
         "محاكاة عالية المستوى بدون الحاجة لنظام تشغيل iOS كامل",
         "دعم شاشات اللمس والتسارع وعصي التحكم",
         "كود نظيف ومفتوح المصدر بالكامل"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/touchhle.svg"
     },
     {
       "id": "j2me-loader",
@@ -1120,7 +1153,7 @@
       "system_name": "Java ME / J2ME Retro Mobile",
       "developer": "Nikita Shakarun & Woung",
       "version": "v1.9.0 / JL-Mod",
-      "icon": "https://github.com/nikita36078.png",
+      "icon": "icons/emulators/j2me-loader.svg",
       "description": "The premiere Java ME (.jar / .jad) emulator for Android. Emulates 2D and 3D Nokia and Sony Ericsson mobile games with customizable virtual keypad, soundfont synthesis, accelerometer, and 3D M3G hardware acceleration.",
       "features": [
         "Runs 99%+ of classic 2000s Nokia / Sony Ericsson .jar games",
@@ -1145,7 +1178,8 @@
         "تسريع رسوميات ثلاثية الأبعاد عبر محرك Micro3D و M3G",
         "لوحة مفاتيح رقمية لمسية قابلة للتخصيص بالكامل",
         "تصفية وتنعيم الشاشة مع دعم الصوتيات الأصلية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/j2me-loader.svg"
     },
     {
       "id": "eka2l1",
@@ -1154,7 +1188,7 @@
       "system_name": "Symbian S60 & N-Gage",
       "developer": "Playdrop & Pent0",
       "version": "v0.0.9+",
-      "icon": "https://github.com/Playdrop.png",
+      "icon": "icons/emulators/eka2l1.svg",
       "description": "Experimental Symbian OS emulator for Android supporting S60v1, S60v3, and Nokia N-Gage devices. Allows playing original N-Gage game cards like Pathway to Glory, Tony Hawk, and Pocket Kingdom on modern devices.",
       "features": [
         "Emulates Symbian OS and Nokia N-Gage hardware",
@@ -1179,7 +1213,8 @@
         "تسريع عتادي ثلاثي الأبعاد وإطارات سلسة",
         "دعم أجهزة التحكم والشاشات اللمسية",
         "إمكانية استخراج وتثبيت حزم SIS و SISX"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/eka2l1.svg"
     },
     {
       "id": "kirikiroid2",
@@ -1188,7 +1223,7 @@
       "system_name": "KiriKiri2 / Visual Novels",
       "developer": "Zeas",
       "version": "v1.3.9+",
-      "icon": "https://github.com/zeas2.png",
+      "icon": "icons/emulators/kirikiroid2.svg",
       "description": "Mobile port of the popular Japanese KiriKiri2 engine for Android. Plays classic visual novels like Fate/stay night and Tsukihime natively on Android without needing a full Windows virtual machine.",
       "features": [
         "Native execution of KiriKiri2 / KAG visual novel games",
@@ -1213,7 +1248,8 @@
         "دعم كامل للخطوط العربية والترجمات المخصصة",
         "حفظ فوري واسترجاع سريع لحالات اللعب",
         "تحكم كامل باللمس وإيماءات السحب"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/kirikiroid2.svg"
     },
     {
       "id": "scummvm",
@@ -1222,7 +1258,7 @@
       "system_name": "Classic PC Point & Click Adventures",
       "developer": "ScummVM Team",
       "version": "v2026.4.0",
-      "icon": "https://github.com/scummvm.png",
+      "icon": "icons/emulators/scummvm.svg",
       "description": "Virtual engine interpreter replacing original game executables for LucasArts (Monkey Island, Day of the Tentacle), Sierra On-Line, Humongous Entertainment, and Revolution Software adventure games on Android.",
       "features": [
         "Native engine replacement for hundreds of classic adventure games",
@@ -1247,7 +1283,8 @@
         "محاكاة محركات ألعاب المغامرات الكلاسيكية بدون أخطاء",
         "دعم شاشات اللمس ومؤشر الفأرة التفاعلي",
         "حفظ سحابي ومزامنة عبر Google Drive و Dropbox"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/scummvm.svg"
     },
     {
       "id": "drastic-ds",
@@ -1256,7 +1293,7 @@
       "system_name": "Nintendo DS",
       "developer": "Exophase (Lordus)",
       "version": "r2.6.0.4a Definitive",
-      "icon": "https://github.com/exophase.png",
+      "icon": "icons/emulators/drastic-ds.svg",
       "description": "The definitive Nintendo DS emulator for Android. Celebrated for blistering fast performance even on budget phones, screen layout customization, 3D rendering upscaling, and microphone emulation. Now completely free.",
       "features": [
         "Unrivaled execution speed on all ARM processors",
@@ -1280,7 +1317,8 @@
         "تشغيل ألعاب Nintendo DS بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/drastic-ds.svg"
     },
     {
       "id": "melonds",
@@ -1289,7 +1327,7 @@
       "system_name": "Nintendo DS & DSi",
       "developer": "rafaelvcaetano & melonDS Team",
       "version": "v2.0.1",
-      "icon": "https://github.com/rafaelvcaetano.png",
+      "icon": "icons/emulators/melonds.svg",
       "description": "Cycle-accurate Nintendo DS and DSi emulator for Android. Supports DSi NAND dumping, DSiWare games, local wireless multiplayer emulation, and OpenGL upscaling.",
       "features": [
         "Cycle-accurate hardware emulation for DS and DSi",
@@ -1314,7 +1352,8 @@
         "دعم محاكاة نظام Nintendo DSi والكاميرا",
         "معالجة رسومية عبر OpenGL مع دعم تكبير الدقة",
         "دعم اللعب الجماعي اللاسلكي المحلي بين الأجهزة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/melonds.svg"
     },
     {
       "id": "duckstation",
@@ -1323,7 +1362,7 @@
       "system_name": "Sony PlayStation 1",
       "developer": "Stenzek",
       "version": "Rolling Release (2026.11)",
-      "icon": "https://github.com/stenzek.png",
+      "icon": "icons/emulators/duckstation.svg",
       "description": "The gold standard for PlayStation 1 emulation. Features PGXP geometry correction (eliminating polygon jitter and texture warping), up to 4K resolution, true 24-bit color, and Vulkan backend.",
       "features": [
         "PGXP geometry precision correction (no wobble or warped textures)",
@@ -1348,7 +1387,8 @@
         "واجهة معالجة رسومية حديثة عبر Vulkan و OpenGL",
         "دعم الشاشات العريضة الحقيقية 16:9 بدون تشويه للشخصيات",
         "حفظ واسترجاع الحالات مع دعم بطاقات الذاكرة المتعددة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/duckstation.svg"
     },
     {
       "id": "epsxe",
@@ -1357,7 +1397,7 @@
       "system_name": "Sony PlayStation 1",
       "developer": "ePSXe Software",
       "version": "v2.0.16",
-      "icon": "https://play-lh.googleusercontent.com/CkS6tKITvyy5WK8uAgALTDba-Czq7peFP-MG3iHNLkLaTdN5-To2JRRkqynKUIuGiu2giiMgOAEMzMuOiBjQ=s0-br30",
+      "icon": "icons/emulators/epsxe.svg",
       "description": "Legendary classic PlayStation 1 emulator for Android. Offers split-screen 2-player mode on tablets, OpenGL HD plugin, multi-disc game switching, and hardware gamepad auto-configuration.",
       "features": [
         "Pioneering mobile PS1 emulator with 99%+ game compatibility",
@@ -1382,7 +1422,8 @@
         "دعم مكوّن الرسوميات OpenGL المحسن",
         "دعم اللعب الثنائي عبر تقسيم الشاشة",
         "تكامل مع أجهزة التحكم عبر البلوتوث و USB"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/epsxe.svg"
     },
     {
       "id": "fpse",
@@ -1391,7 +1432,7 @@
       "system_name": "Sony PlayStation 1",
       "developer": "LD-Studio",
       "version": "v0.11.230",
-      "icon": "https://play-lh.googleusercontent.com/H-XvVzN0BsfRXmxRZG2gkiEauZ_ofPqC-EzRoKQWV8sDng71NSQmmRyhbvCGw-VL53i8sY9bHY17kmC8slk4Y_4=s0-br30",
+      "icon": "icons/emulators/fpse.svg",
       "description": "Feature-heavy PS1 emulator on Google Play offering hardware accelerated OpenGL shaders, VR glasses mode (Google Cardboard), and high audio DSP quality.",
       "features": [
         "Hardware accelerated OpenGL ES 3.0 graphics engine",
@@ -1416,7 +1457,8 @@
         "دعم خوذات الواقع الافتراضي ونظارات VR",
         "بروتوكول صوتي متقدم وتأثيرات بصرية ثلاثية الأبعاد",
         "أزرار تحكم قابلة للتكبير والتحريك بحرية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/fpse.svg"
     },
     {
       "id": "redream",
@@ -1425,7 +1467,7 @@
       "system_name": "Sega Dreamcast",
       "developer": "inolen (Nick Van Veen)",
       "version": "v1.1.106+ (Premium)",
-      "icon": "https://github.com/inolen.png",
+      "icon": "icons/emulators/redream.svg",
       "description": "Incredible high-performance Sega Dreamcast emulator for Android. Free version runs 85%+ of the Dreamcast library at full 60 FPS in 480p; Premium upgrade enables up to 4K internal resolution upscaling.",
       "features": [
         "Flawless 60 FPS in virtually all games with zero configuration",
@@ -1450,7 +1492,8 @@
         "يعمل فوراً دون الحاجة لملفات BIOS معقدة",
         "توافق مذهل مع مكتبة ألعاب سيجا دريم كاست",
         "واجهة استعراض ألعاب سينمائية رائعة مع أغطية الألعاب"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/redream.svg"
     },
     {
       "id": "flycast",
@@ -1459,7 +1502,7 @@
       "system_name": "Sega Dreamcast & Arcade",
       "developer": "flyinghead & Team Flycast",
       "version": "v2.7",
-      "icon": "https://github.com/flyinghead.png",
+      "icon": "icons/emulators/flycast.svg",
       "description": "Multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave arcade emulator for Android. Features Vulkan rendering, widescreen cheats, VMU screen display, and online netplay over matchmaking.",
       "features": [
         "Dreamcast, Naomi, Naomi 2, and Atomiswave arcade emulation",
@@ -1484,7 +1527,8 @@
         "دعم اللعب التنافسي عبر الإنترنت بواسطة Netplay",
         "معالجة رسومية سريعة عبر واجهة Vulkan",
         "دعم الشاشات العريضة واستبدال الإكساءات المخصصة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/flycast.svg"
     },
     {
       "id": "yaba-sanshiro-2",
@@ -1493,7 +1537,7 @@
       "system_name": "Sega Saturn",
       "developer": "devmiyax",
       "version": "v1.12.0 (Pro)",
-      "icon": "https://github.com/devmiyax.png",
+      "icon": "icons/emulators/yaba-sanshiro-2.svg",
       "description": "The premier Sega Saturn emulator for Android. Emulates Saturn's complex dual-CPU architecture with hardware-accelerated 3D polygon upscaling, cloud save sync, and Bluetooth controller support.",
       "features": [
         "Hardware-accelerated 3D polygon upscaling for Saturn titles",
@@ -1518,7 +1562,8 @@
         "معالجة رسومية محسنة تتجاوز قيود الجهاز الأصلي",
         "حفظ احتياطي للبيانات في السحابة ومزامنة الحفظ",
         "دعم أجهزة التحكم وأزرار الشاشة اللمسية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/yaba-sanshiro-2.svg"
     },
     {
       "id": "m64plus-fz",
@@ -1527,7 +1572,7 @@
       "system_name": "Nintendo 64",
       "developer": "Francisco Zurita",
       "version": "v3.0.330+ (Pro)",
-      "icon": "https://github.com/fzurita.png",
+      "icon": "icons/emulators/m64plus-fz.svg",
       "description": "The definitive Nintendo 64 emulator for Android based on Mupen64Plus. Bundles GLideN64 high-resolution texture pack support, netplay, Rumble Pak emulation, and Android TV optimization.",
       "features": [
         "GLideN64 graphics plugin with up to 4K rendering",
@@ -1552,7 +1597,8 @@
         "إمكانية استيراد حزم الإكساءات عالية الدقة HD بنقرة واحدة",
         "دعم أجهزة تحكم N64 الأصلية وأذرع البلوتوث الحديثة",
         "توافق لا مثيل له مع كافة ألعاب المنصة والمودات"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/m64plus-fz.svg"
     },
     {
       "id": "pizza-boy-gba",
@@ -1561,7 +1607,7 @@
       "system_name": "Game Boy Advance",
       "developer": "Davide Beraldo",
       "version": "v2.7.0+ (Pro)",
-      "icon": "https://github.com/davideberaldo.png",
+      "icon": "icons/emulators/pizza-boy-gba.svg",
       "description": "Superb cycle-accurate Game Boy Advance emulator for Android. Passes 100% of GBA hardware test suites, featuring 60 FPS fast forward, rewind, OpenGL shaders, and skin customization.",
       "features": [
         "100% accuracy in GBA CPU hardware compliance test suites",
@@ -1586,7 +1632,8 @@
         "واجهة مستخدم جمالية بأشكال Game Boy ملونة وقابلة للتغيير",
         "دعم استشعار الحركة والاهتزاز وحفظ الحالات السحابي",
         "تسريع اللعب وتخطي المشاهد بسلاسة فائقة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/pizza-boy-gba.svg"
     },
     {
       "id": "pizza-boy-gbc",
@@ -1595,7 +1642,7 @@
       "system_name": "Game Boy & Game Boy Color",
       "developer": "Davide Beraldo",
       "version": "v2.5.0+ (Pro)",
-      "icon": "https://github.com/davideberaldo.png",
+      "icon": "icons/emulators/pizza-boy-gbc.svg",
       "description": "Premier Game Boy and Game Boy Color emulator for Android. Features high-accuracy Z80 CPU emulation, custom palette coloring for original GB games, and gyroscope sensor support.",
       "features": [
         "Flawless Z80 and Game Boy Color hardware accuracy",
@@ -1620,7 +1667,8 @@
         "دعم الألوان المخصصة وفلاتر الشاشات القديمة كشاشات CRT و LCD",
         "مزامنة الحفظ التلقائي عبر Google Drive",
         "استهلاك بطارية فائق الانخفاض لجلسات لعب تدوم طويلاً"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/pizza-boy-gbc.svg"
     },
     {
       "id": "my-boy-gba",
@@ -1629,7 +1677,7 @@
       "system_name": "Game Boy Advance",
       "developer": "Fast Emulator",
       "version": "v2.0.0",
-      "icon": "https://play-lh.googleusercontent.com/GmMy8HhuZPLeCep5Op5SOo7hn2S_n9520IZU0G6YStm4qIzzn7AlX1BD9S2jyQ8AOlOWX5hEuHHAM-VGaa8CrTo=s0-br30",
+      "icon": "icons/emulators/my-boy-gba.svg",
       "description": "Renowned GBA emulator famous for its peer-to-peer Game Boy Advance link cable emulation over Bluetooth or local Wi-Fi, allowing Pokémon trading and battles between Android phones.",
       "features": [
         "Link cable emulation over Bluetooth or local Wi-Fi",
@@ -1653,7 +1701,8 @@
         "تشغيل ألعاب Game Boy Advance بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/my-boy-gba.svg"
     },
     {
       "id": "my-oldboy-gbc",
@@ -1662,7 +1711,7 @@
       "system_name": "Game Boy & Game Boy Color",
       "developer": "Fast Emulator",
       "version": "v2.0.0",
-      "icon": "https://play-lh.googleusercontent.com/8MXDIivg1geazXua1Mds-9KxWv-LgVdYa5AChZpkr7MFMCZ9cOXm8Vopirmc_IXoXZI6UNBZj1cT9sXv5IlCi_k=s0-br30",
+      "icon": "icons/emulators/my-oldboy-gbc.svg",
       "description": "Classic high-speed Game Boy / Game Boy Color emulator featuring link cable emulation over Bluetooth/Wi-Fi, tilt sensor emulation via Android gyroscope, and cheat support.",
       "features": [
         "Link cable emulation over Bluetooth / Wi-Fi",
@@ -1686,7 +1735,8 @@
         "تشغيل ألعاب Game Boy & Game Boy Color بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/my-oldboy-gbc.svg"
     },
     {
       "id": "mgba",
@@ -1695,7 +1745,7 @@
       "system_name": "Game Boy Advance, Color & Classic",
       "developer": "Jeffrey Pfau (endrift)",
       "version": "v0.10.5",
-      "icon": "https://github.com/mgba-emu.png",
+      "icon": "icons/emulators/mgba.svg",
       "description": "The definitive modern, highly accurate Game Boy Advance and Game Boy emulator. Emulates solar sensors (Boktai), rumble cartridges, and game link cable with laser-precise timing.",
       "features": [
         "Laser-accurate GBA timing passing obscure test suites",
@@ -1720,7 +1770,8 @@
         "كود مفتوح المصدر بالكامل مع دعم التحديث المستمر",
         "دعم شفرات الغش وحزم التعديل وملفات IPS",
         "متوفر كـ Core أساسي في RetroArch وتطبيقات المحاكاة"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/mgba.svg"
     },
     {
       "id": "snes9x-ex-plus",
@@ -1729,7 +1780,7 @@
       "system_name": "Super Nintendo (SNES)",
       "developer": "Robert Broglia",
       "version": "v1.5.80+",
-      "icon": "https://github.com/snes9xgit.png",
+      "icon": "icons/emulators/snes9x-ex-plus.svg",
       "description": "Highly compatible open-source Super Nintendo emulator based on Snes9x. Features zero audio latency, MSU-1 CD quality audio enhancement, multi-tap controller support, and Super FX acceleration.",
       "features": [
         "Near 100% Super Nintendo catalog compatibility",
@@ -1753,7 +1804,8 @@
         "تشغيل ألعاب Super Nintendo (SNES) بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/snes9x-ex-plus.svg"
     },
     {
       "id": "retroarch-64",
@@ -1762,7 +1814,7 @@
       "system_name": "All-in-One Multi-System Frontend",
       "developer": "Libretro Team",
       "version": "v1.22.2",
-      "icon": "https://github.com/libretro.png",
+      "icon": "icons/emulators/retroarch-64.svg",
       "description": "The ultimate open-source cross-platform emulation engine. Gives Android users access to over 100+ libretro emulation cores, CRT scanline shaders, netplay, runahead latency reduction, and automatic controller mapping.",
       "features": [
         "100+ emulation cores from Atari 2600 to PlayStation and Arcade",
@@ -1787,7 +1839,8 @@
         "فلاتر تظليل بصرية خارقة مثل Mega Bezel و CRT-Royale",
         "تقنية Run-Ahead لإلغاء زمن استجابة الإدخال تماماً",
         "دعم إنجازات RetroAchievements واللعب عبر الشبكة Netplay"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/retroarch-64.svg"
     },
     {
       "id": "lemuroid",
@@ -1796,7 +1849,7 @@
       "system_name": "All-in-One Retro Multi-System",
       "developer": "Filippo Scognamiglio (Swordfish90)",
       "version": "v1.17.0",
-      "icon": "https://github.com/Swordfish90.png",
+      "icon": "icons/emulators/lemuroid.svg",
       "description": "Clean, elegant, zero-configuration retro gaming frontend powered by Libretro cores. Beautiful touch controls with haptic feedback, automatic save sync, and local multiplayer for up to 4 players.",
       "features": [
         "Zero configuration required; automatically scrapes ROM box art",
@@ -1821,7 +1874,8 @@
         "دعم تلقائي لألعاب NES و SNES و GBA و N64 و PS1 و DS والمزيد",
         "حفظ سحابي ومزامنة تلقائية للحالات عبر التخزين السحابي",
         "خالٍ تماماً من الإعلانات والتتبع ومفتوح المصدر 100%"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/lemuroid.svg"
     },
     {
       "id": "daijisho",
@@ -1830,7 +1884,7 @@
       "system_name": "Retro Gaming Launcher & Frontend",
       "developer": "TapiocaFox",
       "version": "v1.4.67+",
-      "icon": "https://github.com/TapiocaFox.png",
+      "icon": "icons/emulators/daijisho.svg",
       "description": "Award-winning retro launcher designed specifically for Android handhelds and TVs. Automatically scrapes boxart, synopsis, and retroachievements, seamlessly launching into RetroArch or standalone emulators.",
       "features": [
         "Seamless deep-link launching into standalone and RetroArch emulators",
@@ -1855,7 +1909,8 @@
         "إطلاق الألعاب مباشرة في المحاكي المخصص بنقرة واحدة",
         "واجهة سينمائية ملائمة للأجهزة المحمولة مثل Odin و Retroid",
         "تكامل مدمج مع نظام إنجازات RetroAchievements"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/daijisho.svg"
     },
     {
       "id": "beacon-launcher",
@@ -1864,7 +1919,7 @@
       "system_name": "Premium Retro Frontend Launcher",
       "developer": "Rayyan Khokhar",
       "version": "v1.6.0+",
-      "icon": "https://play-lh.googleusercontent.com/9k3xoQaMinZqR19EHHU5ZkrfikV9NQWvg8U8tWpiFFKbobUE_JkVc24frgqCfsbVaebJGjKwU0l3UfnmJBJdyfk=s0-br30",
+      "icon": "icons/emulators/beacon-launcher.svg",
       "description": "Sleek, lightweight premium launcher designed for Android phones and gaming handhelds like Retroid Pocket and Odin. Fast boxart scraping, clean aesthetics, and zero bloat.",
       "features": [
         "Ultra-clean, modern minimalist aesthetic",
@@ -1889,7 +1944,8 @@
         "تنزيل ذكي للأغلفة والموسيقى التصويرية وتفاصيل الألعاب",
         "دعم ألعاب أندرويد والألعاب المعاد بناؤها والمحاكيات معاً",
         "تنقل كامل وسلس عبر أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/beacon-launcher.svg"
     },
     {
       "id": "mame4droid",
@@ -1898,7 +1954,7 @@
       "system_name": "Arcade / MAME Multi-Machine",
       "developer": "David Valdeita (Seleuco)",
       "version": "v1.15.5+",
-      "icon": "https://play-lh.googleusercontent.com/uCsgZ6hjdKMhzM3LlfaRO3z4TqN4h10fxX94F25XyFxjTC6JIAA8Xfq6eTVuDzBo-42dRIb_fsRtXw-C_RkOAQ=s0-br30",
+      "icon": "icons/emulators/mame4droid.svg",
       "description": "Arcade emulator for Android based on MAME. Supports over 8,000 vintage arcade ROMs including Capcom CPS1/2/3, Neo Geo MVS, Cave, and Namco System 16 with external controller auto-mapping.",
       "features": [
         "Over 8,000 arcade classics emulated with high accuracy",
@@ -1923,7 +1979,8 @@
         "أزرار تحكم لمسية وعصا أركيد افتراضية متجاوبة",
         "دعم أذرع التحكم وأزرار الأركيد الخارجية عبر USB",
         "محاكاة أصيلة للوحة القيادة ومسدس التصويب الضوئي"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/mame4droid.svg"
     },
     {
       "id": "es-de",
@@ -1932,7 +1989,7 @@
       "system_name": "Console Frontend & Launcher",
       "developer": "Leon Styhre & ES-DE Team",
       "version": "v3.1.1+",
-      "icon": "https://github.com/RetroPie.png",
+      "icon": "icons/emulators/es-de.svg",
       "description": "The gold-standard console-grade frontend for Android handhelds (AYN Odin 2, Retroid Pocket 5, Razer Edge). Organizes ROM libraries, native Android apps, video previews, 3D boxarts, and rich themes into a unified controller-driven dashboard.",
       "features": [
         "Console-grade gamepad UI tailored for Odin, Retroid & Anbernic",
@@ -1956,7 +2013,8 @@
         "جلب تلقائي للأغلفة والصور ثلاثية الأبعاد وعروض الفيديو للألعاب",
         "عشرات الثيمات الاحترافية القابلة للتحميل والتخصيص الفوري",
         "إطلاق مباشر للمحاكيات المستقلة ونوى RetroArch وبورتات أندرويد"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/es-de.svg"
     },
     {
       "id": "adrenotools-turnip",
@@ -1965,7 +2023,7 @@
       "system_name": "Mesa Turnip GPU Drivers",
       "developer": "Kimchi, Weab-chan, Bylaws & Mesa Team",
       "version": "Mesa 26.0 / Qualcomm v840+",
-      "icon": "https://github.com/K11MCH1.png",
+      "icon": "icons/emulators/adrenotools-turnip.svg",
       "description": "Custom open-source Vulkan 1.3+ GPU drivers compiled for Qualcomm Snapdragon Adreno 6xx, 7xx, and 8xx (8 Elite) GPUs. Resolves graphical glitches, texture flickers, and boosts framerates dramatically across native recompilations, NetherSX2, Eden, Azahar, Dolphin, Winlator, and RPCSX.",
       "features": [
         "Direct AdrenoTools zip format; loaded at runtime without root",
@@ -1989,7 +2047,8 @@
         "تشغيل ألعاب Mesa Turnip GPU Drivers بسرعة وسلاسة",
         "معالجة رسومية متقدمة",
         "دعم أذرع التحكم الخارجية"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/adrenotools-turnip.svg"
     },
     {
       "id": "stevenmxz-turnip",
@@ -1998,7 +2057,7 @@
       "system_name": "Mesa Turnip GPU Drivers",
       "developer": "StevenMXZ, The412Banner & Mesa Freedreno",
       "version": "Mesa 26.0 Automated CI",
-      "icon": "https://github.com/StevenMXZ.png",
+      "icon": "icons/emulators/stevenmxz-turnip.svg",
       "description": "Automated bleeding-edge Mesa Turnip Vulkan 1.3/1.4 AdrenoTools driver packages compiled directly from upstream Mesa commits. Essential for newest Snapdragon 8 Gen 3, 8s Gen 3, and 8 Elite (Adreno 7xx/8xx) devices.",
       "features": [
         "Bi-weekly & per-commit automated upstream Mesa 26.x Turnip builds",
@@ -2022,7 +2081,8 @@
         "إصلاحات رسومية متقدمة لمعالجات Adreno 7xx و 8xx الحديثة",
         "ملفات مضغوطة جاهزة للتحميل داخل Eden و Azahar و Cemu و Winlator",
         "دعم التحديث التلقائي المباشر عبر تطبيق Obtainium"
-      ]
+      ],
+      "icon_asset": "assets/icons/emulators/stevenmxz-turnip.svg"
     }
   ]
 }

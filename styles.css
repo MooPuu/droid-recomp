@@ -76,52 +76,54 @@
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* ExodeUI Liquid Glass UI Kit Theme (Replaces Light Theme) */
+[data-theme="glass"],
 [data-theme="light"] {
-  --midnight: #F1F5F9;
-  --midnight-alt: #FFFFFF;
-  --frost: #0F172A;
-  --cyan: #0284C7;
-  --cyan-glow: rgba(2, 132, 199, 0.25);
-  --cyan-soft: rgba(2, 132, 199, 0.10);
-  --cyan-border: rgba(2, 132, 199, 0.35);
-  --muted: #475569;
-  --line: rgba(15, 23, 42, 0.12);
-  --line-strong: rgba(15, 23, 42, 0.22);
-  --glass: #FFFFFF;
-  --glass-card: #FFFFFF;
-  --glass-hover: #F8FAFC;
-  --glass-active: rgba(2, 132, 199, 0.12);
-  --glass-highlight: rgba(2, 132, 199, 0.14);
+  --midnight: #DCE8FF;
+  --midnight-alt: rgba(255, 255, 255, 0.56);
+  --frost: #0B1528;
+  --cyan: #0066FF;
+  --cyan-glow: rgba(0, 102, 255, 0.28);
+  --cyan-soft: rgba(0, 102, 255, 0.12);
+  --cyan-border: rgba(0, 118, 255, 0.36);
+  --muted: #334868;
+  --line: rgba(255, 255, 255, 0.75);
+  --line-strong: rgba(255, 255, 255, 0.94);
+  --glass: rgba(255, 255, 255, 0.46);
+  --glass-card: rgba(255, 255, 255, 0.52);
+  --glass-hover: rgba(255, 255, 255, 0.70);
+  --glass-active: rgba(0, 118, 255, 0.16);
+  --glass-highlight: rgba(255, 255, 255, 0.88);
   --success: #059669;
   --warning: #D97706;
-  --card-foot-bg: #F8FAFC;
-  --select-bg: #FFFFFF;
-  --select-border: rgba(15, 23, 42, 0.22);
-  --bg: #F1F5F9;
+  --card-foot-bg: rgba(255, 255, 255, 0.38);
+  --select-bg: rgba(255, 255, 255, 0.66);
+  --select-border: rgba(255, 255, 255, 0.86);
+  --bg: #E2EEFF;
   --btn-brand-text: #FFFFFF;
-  --btn-action-bg: #E0F2FE;
-  --btn-action-text: #0284C7;
-  --btn-action-border: #BAE6FD;
-  --btn-action-hover-bg: #0284C7;
+  --btn-action-bg: rgba(255, 255, 255, 0.60);
+  --btn-action-text: #0058D6;
+  --btn-action-border: rgba(255, 255, 255, 0.88);
+  --btn-action-hover-bg: #0066FF;
   --btn-action-hover-text: #FFFFFF;
-  --acc: #0284C7;
-  --acc2: #2563EB;
-  --brand: linear-gradient(180deg, var(--acc), var(--acc2));
-  --brand-h: linear-gradient(135deg, #0284C7 0%, #2563EB 100%);
-  --nav-bg: rgba(255, 255, 255, 0.94);
-  --card-bg: #FFFFFF;
-  --input-bg: #FFFFFF;
-  --modal-bg: #FFFFFF;
-  --modal-overlay: rgba(15, 23, 42, 0.6);
-  --mobile-nav-bg: rgba(255, 255, 255, 0.96);
-  --hero-fade: linear-gradient(90deg, #F1F5F9 0%, rgba(241, 245, 249, 0.92) 45%, rgba(241, 245, 249, 0.2) 100%);
-  --poster-fade: linear-gradient(0deg, #FFFFFF 0%, rgba(255, 255, 255, 0.9) 60%, rgba(255, 255, 255, 0.2) 100%);
-  --scrollbar-thumb: rgba(15, 23, 42, 0.25);
-  --scrollbar-thumb-hover: rgba(2, 132, 199, 0.65);
+  --acc: #007AFF;
+  --acc2: #4F46E5;
+  --brand: linear-gradient(180deg, #007AFF, #4F46E5);
+  --brand-h: linear-gradient(135deg, #007AFF 0%, #38BDF8 50%, #6366F1 100%);
+  --nav-bg: rgba(255, 255, 255, 0.48);
+  --card-bg: rgba(255, 255, 255, 0.50);
+  --input-bg: rgba(255, 255, 255, 0.62);
+  --modal-bg: rgba(242, 248, 255, 0.84);
+  --modal-overlay: rgba(15, 28, 58, 0.36);
+  --mobile-nav-bg: rgba(255, 255, 255, 0.58);
+  --hero-fade: linear-gradient(90deg, rgba(11, 21, 40, 0.85) 0%, rgba(11, 21, 40, 0.55) 48%, rgba(11, 21, 40, 0.15) 100%);
+  --poster-fade: linear-gradient(0deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.72) 60%, rgba(255, 255, 255, 0.1) 100%);
+  --scrollbar-thumb: rgba(30, 58, 138, 0.24);
+  --scrollbar-thumb-hover: rgba(0, 102, 255, 0.6);
   --scrollbar-track: transparent;
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
-  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 0 1px rgba(15, 23, 42, 0.15);
-  --shadow-glow: 0 0 20px rgba(2, 132, 199, 0.2);
+  --shadow-sm: inset 0 1px 1px rgba(255, 255, 255, 0.92), 0 4px 14px rgba(30, 58, 138, 0.08);
+  --shadow-card: inset 0 1.5px 1px rgba(255, 255, 255, 0.94), inset 0 -1px 2px rgba(56, 189, 248, 0.18), 0 16px 38px -10px rgba(30, 58, 138, 0.14);
+  --shadow-glow: 0 8px 28px rgba(0, 118, 255, 0.25);
 }
 
 [data-theme="oled"] {
@@ -3000,5 +3002,292 @@ html[dir="rtl"] .game-card-tags {
     justify-content: center;
     width: calc(100vw - 24px);
     border-radius: 14px;
+  }
+}
+
+
+/* ==========================================================================
+   EXODEUI LIQUID GLASS UI KIT — Refractive Surfaces, Caustics & Spring Physics
+   ========================================================================== */
+[data-theme="glass"] body,
+[data-theme="light"] body {
+  background: linear-gradient(135deg, #d4e4ff 0%, #e7f3ff 32%, #ede4ff 68%, #d4f4ef 100%) fixed !important;
+}
+
+[data-theme="glass"] .glow-primary,
+[data-theme="light"] .glow-primary {
+  background: radial-gradient(circle, rgba(0, 122, 255, 0.34) 0%, rgba(56, 189, 248, 0.14) 45%, transparent 72%) !important;
+  opacity: 0.9 !important;
+}
+
+[data-theme="glass"] .glow-secondary,
+[data-theme="light"] .glow-secondary {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.28) 0%, rgba(45, 212, 191, 0.15) 50%, transparent 75%) !important;
+  opacity: 0.85 !important;
+}
+
+[data-theme="glass"] .top-nav,
+[data-theme="glass"] .mobile-nav,
+[data-theme="glass"] .game-card,
+[data-theme="glass"] .poster-card,
+[data-theme="glass"] .emulator-card,
+[data-theme="glass"] .tool-card,
+[data-theme="glass"] .installed-card,
+[data-theme="glass"] .filter-bar,
+[data-theme="glass"] .modal-container,
+[data-theme="glass"] .search-dialog,
+[data-theme="glass"] .modal-sidebar-card,
+[data-theme="glass"] .disc-note,
+[data-theme="glass"] .icon-controls-group,
+[data-theme="glass"] .search-trigger-btn,
+[data-theme="light"] .top-nav,
+[data-theme="light"] .mobile-nav,
+[data-theme="light"] .game-card,
+[data-theme="light"] .poster-card,
+[data-theme="light"] .emulator-card,
+[data-theme="light"] .tool-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.66) 0%, rgba(255, 255, 255, 0.36) 54%, rgba(235, 247, 255, 0.54) 100%) !important;
+  backdrop-filter: blur(28px) saturate(200%) brightness(1.03) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(200%) brightness(1.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.82) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 2px rgba(56, 189, 248, 0.16),
+    0 14px 34px -8px rgba(30, 58, 138, 0.13),
+    0 2px 6px rgba(15, 23, 42, 0.04) !important;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, background 0.28s ease;
+}
+
+[data-theme="glass"] .game-card:hover,
+[data-theme="glass"] .poster-card:hover,
+[data-theme="glass"] .emulator-card:hover,
+[data-theme="glass"] .tool-card:hover {
+  transform: translateY(-4px) scale(1.008);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.48) 54%, rgba(224, 242, 254, 0.66) 100%) !important;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 1),
+    inset 0 -1px 3px rgba(0, 122, 255, 0.22),
+    0 22px 44px -10px rgba(0, 102, 255, 0.20) !important;
+}
+
+[data-theme="glass"] .pill,
+[data-theme="glass"] .emulators-filter-pill,
+[data-theme="glass"] .icon-chip,
+[data-theme="glass"] .btn-secondary {
+  background: rgba(255, 255, 255, 0.52) !important;
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  color: #0B1528 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 10px rgba(30, 58, 138, 0.06);
+}
+
+[data-theme="glass"] .pill.on,
+[data-theme="glass"] .emulators-filter-pill.active,
+[data-theme="glass"] .nav-link.on {
+  background: linear-gradient(135deg, rgba(0, 122, 255, 0.88), rgba(79, 70, 229, 0.88)) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 6px 18px rgba(0, 102, 255, 0.28) !important;
+}
+
+[data-theme="glass"] .hero-content h1,
+[data-theme="glass"] .hero-lead {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 14px rgba(11, 21, 40, 0.65);
+}
+
+[data-theme="glass"] .hero-gradient {
+  background: linear-gradient(90deg, rgba(11, 21, 40, 0.84) 0%, rgba(11, 21, 40, 0.55) 50%, rgba(11, 21, 40, 0.15) 100%) !important;
+}
+
+/* ==========================================================================
+   V4.0 SUITE — Compare Dock, Engine Explorer, Radar, Analytics, QR & Tester
+   ========================================================================== */
+.dr-svg {
+  display: inline-block;
+  vertical-align: -0.18em;
+  flex-shrink: 0;
+}
+
+.dl-badge-ready {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--success);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.dl-badge-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: rgba(148, 163, 184, 0.16);
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.compare-dock {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 960;
+  background: var(--modal-bg);
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid var(--cyan-border);
+  border-radius: 18px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+  max-width: calc(100vw - 32px);
+}
+
+.compare-thumbs {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.compare-thumbs img {
+  width: 34px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--line-strong);
+}
+
+.compare-table-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.compare-table th {
+  color: var(--muted);
+  font-weight: 700;
+  width: 150px;
+}
+
+.engine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.engine-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.engine-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+}
+
+.radar-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid var(--cyan-border);
+}
+
+.radar-item {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.radar-item img {
+  width: 52px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+.stat-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.stat-kpi-card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.star-rating-bar {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  color: var(--warning);
+  transition: transform 0.15s ease;
+}
+
+.star-btn:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .compare-dock {
+    bottom: 78px;
+    right: 12px;
+    left: 12px;
+    justify-content: space-between;
   }
 }

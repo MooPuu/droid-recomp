@@ -2,16 +2,23 @@ package com.droidrecomp.droid_recomp_app
 
 import android.app.Activity
 import android.app.ActivityManager
+import android.app.PendingIntent
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.content.pm.PackageManager
+import android.content.pm.ShortcutInfo
+import android.content.pm.ShortcutManager
+import android.graphics.drawable.Icon
 import android.net.Uri
 import android.opengl.EGL14
 import android.opengl.EGLConfig
 import android.opengl.GLES20
+import android.os.BatteryManager
 import android.os.Build
 import android.os.Environment
+import android.os.StatFs
 import android.provider.DocumentsContract
 import android.provider.MediaStore
 import android.provider.Settings
@@ -179,6 +186,75 @@ class MainActivity : FlutterActivity() {
                         ))
                     } catch (e: Exception) {
                         result.error("HW_ERROR", e.message, null)
+                    }
+                }
+
+                "getLiveTelemetry" -> {
+                    try {
+                        val battIntent = registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+                        val level = battIntent?.getIntExtra(BatteryManager.EXTRA_LEVEL, -1) ?: -1
+                        val scale = battIntent?.getIntExtra(BatteryManager.EXTRA_SCALE, 100) ?: 100
+                        val pct = if (level >= 0 && scale > 0) (level * 100) / scale else 100
+                        val tempTenths = battIntent?.getIntExtra(BatteryManager.EXTRA_TEMPERATURE, 320) ?: 320
+                        val tempC = tempTenths / 10.0
+                        val status = battIntent?.getIntExtra(BatteryManager.EXTRA_STATUS, -1) ?: -1
+                        val charging = status == BatteryManager.BATTERY_STATUS_CHARGING || status == BatteryManager.BATTERY_STATUS_FULL
+
+                        @Suppress("DEPRECATION")
+                        val refreshHz = (if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) display?.refreshRate else windowManager.defaultDisplay.refreshRate) ?: 60f
+
+                        val stat = StatFs(Environment.getDataDirectory().path)
+                        val freeGb = (stat.availableBlocksLong * stat.blockSizeLong).toDouble() / (1024.0 * 1024.0 * 1024.0)
+                        val totalGb = (stat.blockCountLong * stat.blockSizeLong).toDouble() / (1024.0 * 1024.0 * 1024.0)
+
+                        result.success(mapOf(
+                            "batteryPct" to pct,
+                            "tempC" to tempC,
+                            "charging" to charging,
+                            "refreshHz" to refreshHz.toInt(),
+                            "freeStorageGb" to freeGb,
+                            "totalStorageGb" to totalGb
+                        ))
+                    } catch (e: Exception) {
+                        result.error("TELEMETRY_ERR", e.message, null)
+                    }
+                }
+
+                "pinGameShortcut" -> {
+                    val gameId = call.argument<String>("gameId") ?: "game"
+                    val gameName = call.argument<String>("gameName") ?: "DroidRecomp Game"
+                    val targetPkg = call.argument<String>("packageName") ?: ""
+                    try {
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                            val sm = getSystemService(ShortcutManager::class.java)
+                            if (sm != null && sm.isRequestPinShortcutSupported) {
+                                val launchIntent = if (targetPkg.isNotEmpty() && packageManager.getLaunchIntentForPackage(targetPkg) != null) {
+                                    packageManager.getLaunchIntentForPackage(targetPkg)!!.apply {
+                                        action = Intent.ACTION_MAIN
+                                    }
+                                } else {
+                                    Intent(Intent.ACTION_VIEW, Uri.parse("https://moopuu.github.io/droid-recomp/#game/$gameId")).apply {
+                                        setPackage(applicationContext.packageName)
+                                    }
+                                }
+                                val shortcut = ShortcutInfo.Builder(this, "dr_pin_$gameId")
+                                    .setShortLabel(gameName.take(18))
+                                    .setLongLabel(gameName)
+                                    .setIcon(Icon.createWithResource(this, R.mipmap.ic_launcher))
+                                    .setIntent(launchIntent)
+                                    .build()
+                                val pinnedCallback = PendingIntent.getBroadcast(
+                                    this, 0, sm.createShortcutResultIntent(shortcut),
+                                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+                                )
+                                sm.requestPinShortcut(shortcut, pinnedCallback.intentSender)
+                                result.success(true)
+                                return@setMethodCallHandler
+                            }
+                        }
+                        result.success(false)
+                    } catch (e: Exception) {
+                        result.success(false)
                     }
                 }
 
@@ -451,6 +527,7 @@ class MainActivity : FlutterActivity() {
                 val surf = EGL14.eglCreatePbufferSurface(dpy, configs[0], surfAttr, 0)
                 val ctxAttr = intArrayOf(EGL14.EGL_CONTEXT_CLIENT_VERSION, 2, EGL14.EGL_NONE)
                 val ctx = EGL14.eglCreateContext(dpy, configs[0], EGL14.EGL_NO_CONTEXT, ctxAttr, 0)
+                EGL14.eglMakeCurrent(dpy, EGL14.EGL_NO_SURFACE, EGL14.EGL_NO_SURFACE, EGL14.EGL_NO_CONTEXT)
                 EGL14.eglMakeCurrent(dpy, surf, surf, ctx)
                 renderer = GLES20.glGetString(GLES20.GL_RENDERER) ?: renderer
                 vendor = GLES20.glGetString(GLES20.GL_VENDOR) ?: vendor

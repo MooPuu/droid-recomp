@@ -13,7 +13,7 @@
 [![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-500%2B%20Playable%20%26%20Alpha-34F2E8?style=for-the-badge)](catalog.json)
 [![Emulators Hub](https://img.shields.io/badge/Emulators-60%20Curated%20Suites-34F2E8?style=for-the-badge)](emulators.json)
 [![BYOR Legal](https://img.shields.io/badge/Zero%20ROMs-100%25%20Legal%20BYOR-52B788?style=for-the-badge)](#-legal-compliance--byor-architecture)
-[![Themes](https://img.shields.io/badge/Themes-Midnight%20%7C%20Light%20%7C%20OLED-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
+[![Themes](https://img.shields.io/badge/Themes-Midnight%20%7C%20Liquid%20Glass%20%7C%20OLED-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
 [![Obtainium Ready](https://img.shields.io/badge/Sync-Obtainium%20Ready-F77F00?style=for-the-badge)](https://github.com/ImranR98/Obtainium)
 
 <p align="center">
@@ -48,7 +48,7 @@ DroidRecomp indexes **500+ verified native Android ports and static recompilatio
         <li><b>Mobile Bottom Navigation:</b> 5-tab responsive touch navigation (Discover, Browse, Emulators, Library, Guide).</li>
         <li><b>Native Flutter Android App:</b> Full native Android app with smart APK package recognition, manual app linking, and direct intent launching.</li>
         <li><b>Dual Language Support:</b> Complete English & Arabic RTL localization across both Web and Android platforms.</li>
-        <li><b>Triple Theme Engine:</b> Midnight Dark Slate, Cyber-Frost Light, and Pure AMOLED OLED Black.</li>
+        <li><b>Triple Theme Engine:</b> Midnight Dark Slate, ExodeUI Liquid Glass, and Pure AMOLED OLED Black.</li>
       </ul>
     </td>
     <td width="50%">

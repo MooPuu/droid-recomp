@@ -155,13 +155,6 @@
       "org.libsdl.balatro",
       "com.balatro.android"
     ],
-    "doom-doom-ii-heretic-hexen": [
-      "com.opentouchgaming.deltatouch",
-      "net.nullsum.freedoom",
-      "com.recomp.doom.doom.ii.heretic.hexen",
-      "org.libsdl.doomdoomiiheretichexen",
-      "com.doomdoomiiheretichexen.android"
-    ],
     "forza-horizon": [
       "com.recomp.forza.horizon",
       "org.libsdl.forzahorizon",
@@ -241,11 +234,6 @@
       "com.recomp.call.of.duty.modern.warfare.2",
       "org.libsdl.callofdutymodernwarfare2",
       "com.callofdutymodernwarfare2.android"
-    ],
-    "grand-theft-auto-iv-liberty-recompiled": [
-      "com.recomp.grand.theft.auto.iv.liberty.recompiled",
-      "org.libsdl.grandtheftautoivlibertyrecompiled",
-      "com.grandtheftautoivlibertyrecompiled.android"
     ],
     "ace-combat-3-electrosphere": [
       "com.recomp.ace.combat.3.electrosphere",
@@ -341,11 +329,6 @@
       "org.libsdl.newsupermariobroswii",
       "com.newsupermariobroswii.android"
     ],
-    "pikmin-1-amp-2": [
-      "com.recomp.pikmin.1.amp.2",
-      "org.libsdl.pikmin1amp2",
-      "com.pikmin1amp2.android"
-    ],
     "pilotwings-64": [
       "com.recomp.pilotwings.64",
       "org.libsdl.pilotwings64",
@@ -406,11 +389,6 @@
       "com.recomp.the.legend.of.zelda.a.link.to.the.past",
       "org.libsdl.thelegendofzeldaalinktothepast",
       "com.thelegendofzeldaalinktothepast.android"
-    ],
-    "tomb-raider-i-iii-remastered": [
-      "com.recomp.tomb.raider.i.iii.remastered",
-      "org.libsdl.tombraideriiiiremastered",
-      "com.tombraideriiiiremastered.android"
     ],
     "wipeout": [
       "com.recomp.wipeout",
@@ -523,11 +501,6 @@
       "org.libsdl.needforspeedcarbon",
       "com.needforspeedcarbon.android"
     ],
-    "pok-mon-red-gold-amp-ruby-gen1recomp": [
-      "com.recomp.pok.mon.red.gold.amp.ruby.gen1recomp",
-      "org.libsdl.pokmonredgoldamprubygen1recomp",
-      "com.pokmonredgoldamprubygen1recomp.android"
-    ],
     "prince-of-persia-the-sands-of-time": [
       "com.recomp.prince.of.persia.the.sands.of.time",
       "org.libsdl.princeofpersiathesandsoftime",
@@ -537,11 +510,6 @@
       "com.recomp.rayman.legends",
       "org.libsdl.raymanlegends",
       "com.raymanlegends.android"
-    ],
-    "sleeping-dogs-definitive-edition": [
-      "com.recomp.sleeping.dogs.definitive.edition",
-      "org.libsdl.sleepingdogsdefinitiveedition",
-      "com.sleepingdogsdefinitiveedition.android"
     ],
     "starcraft-64": [
       "com.recomp.starcraft.64",
@@ -568,11 +536,6 @@
       "org.libsdl.metroidprime",
       "com.metroidprime.android"
     ],
-    "midnight-club-los-angeles": [
-      "com.recomp.midnight.club.los.angeles",
-      "org.libsdl.midnightclublosangeles",
-      "com.midnightclublosangeles.android"
-    ],
     "paper-mario": [
       "com.recomp.paper.mario",
       "org.libsdl.papermario",
@@ -594,20 +557,10 @@
       "org.libsdl.thelegendofzeldaechoesofwisdom",
       "com.thelegendofzeldaechoesofwisdom.android"
     ],
-    "virtua-tennis-3": [
-      "com.recomp.virtua.tennis.3",
-      "org.libsdl.virtuatennis3",
-      "com.virtuatennis3.android"
-    ],
     "lost-odyssey": [
       "com.recomp.lost.odyssey",
       "org.libsdl.lostodyssey",
       "com.lostodyssey.android"
-    ],
-    "sonic-dream-team": [
-      "com.recomp.sonic.dream.team",
-      "org.libsdl.sonicdreamteam",
-      "com.sonicdreamteam.android"
     ],
     "gears-of-war-2": [
       "com.recomp.gears.of.war.2",
@@ -830,11 +783,6 @@
       "com.recomp.devilutionx",
       "org.libsdl.devilutionx",
       "com.devilutionx.android"
-    ],
-    "dishsoap": [
-      "com.recomp.dishsoap",
-      "org.libsdl.dishsoap",
-      "com.dishsoap.android"
     ],
     "dk64-recomp-android": [
       "com.recomp.dk64.recomp.android",
@@ -1822,12 +1770,6 @@
       "org.libsdl.wwe2k14port",
       "com.wwe2k14port.android"
     ],
-    "madness-project-nexus-port": [
-      "com.gibbingtree.projectnexus",
-      "com.recomp.madness.project.nexus.port",
-      "org.libsdl.madnessprojectnexusport",
-      "com.madnessprojectnexusport.android"
-    ],
     "unreal-tournament-2004-port": [
       "com.recomp.unreal.tournament.2004.port",
       "org.libsdl.unrealtournament2004port",
@@ -1842,12 +1784,6 @@
       "com.recomp.mortal.kombat.armageddon.port",
       "org.libsdl.mortalkombatarmageddonport",
       "com.mortalkombatarmageddonport.android"
-    ],
-    "cuphead-mobile": [
-      "com.studiomdhr.cuphead",
-      "com.recomp.cuphead.mobile",
-      "org.libsdl.cupheadmobile",
-      "com.cupheadmobile.android"
     ],
     "undertale-android": [
       "com.yoyogames.undertale",
@@ -1874,18 +1810,6 @@
       "com.recomp.driver.2.redriver2",
       "org.libsdl.driver2redriver2",
       "com.driver2redriver2.android"
-    ],
-    "yu-gi-oh-forbidden-memories-recomp": [
-      "com.openfm.android",
-      "com.recomp.yu.gi.oh.forbidden.memories.recomp",
-      "org.libsdl.yugiohforbiddenmemoriesrecomp",
-      "com.yugiohforbiddenmemoriesrecomp.android"
-    ],
-    "burnout-3-takedown-port": [
-      "com.recomp.burnout3",
-      "com.recomp.burnout.3.takedown.port",
-      "org.libsdl.burnout3takedownport",
-      "com.burnout3takedownport.android"
     ],
     "amnesia-the-dark-descent-android": [
       "com.frictionalgames.amnesia",
@@ -1946,41 +1870,11 @@
       "org.libsdl.bastionandroid",
       "com.bastionandroid.android"
     ],
-    "the-binding-of-isaac-repentance-port": [
-      "com.nicalis.isaacrepentance",
-      "com.recomp.the.binding.of.isaac.repentance.port",
-      "org.libsdl.thebindingofisaacrepentanceport",
-      "com.thebindingofisaacrepentanceport.android"
-    ],
-    "cult-of-the-lamb-port": [
-      "com.massivemonster.cotl",
-      "com.recomp.cult.of.the.lamb.port",
-      "org.libsdl.cultofthelambport",
-      "com.cultofthelambport.android"
-    ],
     "darkest-dungeon-port": [
       "com.redhook.darkestdungeon",
       "com.recomp.darkest.dungeon.port",
       "org.libsdl.darkestdungeonport",
       "com.darkestdungeonport.android"
-    ],
-    "playdeads-inside-port": [
-      "com.playdead.inside",
-      "com.recomp.playdeads.inside.port",
-      "org.libsdl.playdeadsinsideport",
-      "com.playdeadsinsideport.android"
-    ],
-    "inscryption-port": [
-      "com.danielmullins.inscryption",
-      "com.recomp.inscryption.port",
-      "org.libsdl.inscryptionport",
-      "com.inscryptionport.android"
-    ],
-    "fez-pocket-edition-android": [
-      "com.polytron.fez",
-      "com.recomp.fez.pocket.edition.android",
-      "org.libsdl.fezpocketeditionandroid",
-      "com.fezpocketeditionandroid.android"
     ],
     "opencrown-dragons-crown-pro": [
       "com.nezara.opencrown",
@@ -2394,11 +2288,6 @@
       "org.libsdl.diabloiilordofdestruction",
       "com.diabloiilordofdestruction.android"
     ],
-    "donkey-kong-bananza": [
-      "com.recomp.donkey.kong.bananza",
-      "org.libsdl.donkeykongbananza",
-      "com.donkeykongbananza.android"
-    ],
     "downhill-domination": [
       "com.recomp.downhill.domination",
       "org.libsdl.downhilldomination",
@@ -2454,12 +2343,6 @@
       "com.recomp.metal.gear.solid.2.sons.of.liberty.hd",
       "org.libsdl.metalgearsolid2sonsoflibertyhd",
       "com.metalgearsolid2sonsoflibertyhd.android"
-    ],
-    "metroid-prime-2-echoes": [
-      "org.metroidprime2.port",
-      "com.recomp.metroid.prime.2.echoes",
-      "org.libsdl.metroidprime2echoes",
-      "com.metroidprime2echoes.android"
     ],
     "metroid-samus-returns": [
       "com.recomp.metroid.samus.returns",
@@ -2548,11 +2431,6 @@
       "com.recomp.sonic.free.riders",
       "org.libsdl.sonicfreeriders",
       "com.sonicfreeriders.android"
-    ],
-    "sonic-the-hedgehog-2006": [
-      "com.recomp.sonic.the.hedgehog.2006",
-      "org.libsdl.sonicthehedgehog2006",
-      "com.sonicthehedgehog2006.android"
     ],
     "soulcalibur-ii": [
       "com.recomp.soulcalibur.ii",
@@ -2814,5 +2692,6 @@
       "com.seleuco.mame4droid",
       "com.seleuco.mame4d2024"
     ]
-  }
+  },
+  "total_games": 484
 }

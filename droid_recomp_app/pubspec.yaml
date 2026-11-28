@@ -1,7 +1,7 @@
 name: droid_recomp_app
 description: "DroidRecomp — Native Console & PC Recompilations for Android"
 publish_to: 'none'
-version: 2.0.0+2
+version: 3.0.0+3
 
 environment:
   sdk: ^3.5.3
@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
   url_launcher: ^6.3.0
   shared_preferences: ^2.3.2
 
@@ -25,5 +25,6 @@ flutter:
     - assets/emulators.json
     - assets/package_registry.json
     - assets/hashes.json
-    - assets/logo.png
-
+    - assets/logo.svg
+    - assets/covers/
+    - assets/icons/emulators/

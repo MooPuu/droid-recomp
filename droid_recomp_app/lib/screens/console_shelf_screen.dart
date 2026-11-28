@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../widgets/cached_boxart.dart';
+import '../widgets/svg_icons.dart';
 
 /// Dedicated D-Pad / Gamepad Handheld Console Shelf Mode for Odin 2, Retroid Pocket 5, Razer Edge, and TVs.
+/// 100% Pure SVG icons & bundled offline boxart loading.
 class ConsoleShelfScreen extends StatefulWidget {
   final List<dynamic> allGames;
   final Set<String> installedIds;
@@ -98,13 +100,17 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
           appBar: AppBar(
             backgroundColor: Colors.transparent,
             elevation: 0,
+            leading: IconButton(
+              icon: const AppSvgIcon('arrow_back', color: Colors.white, size: 20),
+              onPressed: () => Navigator.of(context).pop(),
+            ),
             title: Row(
               children: [
-                const Icon(Icons.gamepad, color: cyan, size: 22),
+                const AppSvgIcon('gamepad', color: cyan, size: 22),
                 const SizedBox(width: 8),
                 Text(
                   isAr ? 'وضع المنصة المحمولة (Console UI)' : 'Handheld Console Mode',
-                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17),
+                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: Colors.white),
                 ),
               ],
             ),
@@ -145,7 +151,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                 ),
                                 const SizedBox(width: 8),
                                 Text(
-                                  '${current.version} • ${current.type}',
+                                  '${current.version} • ${current.engine}',
                                   style: const TextStyle(color: Colors.white70, fontSize: 12),
                                 ),
                               ],
@@ -175,7 +181,11 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                           padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
                         ),
                         onPressed: () => _activateCurrent(launchIfInstalled: true),
-                        icon: Icon(widget.installedIds.contains(current.id) ? Icons.play_arrow : Icons.open_in_new),
+                        icon: AppSvgIcon(
+                          widget.installedIds.contains(current.id) ? 'play' : 'external',
+                          size: 16,
+                          color: const Color(0xFF070C16),
+                        ),
                         label: Text(
                           widget.installedIds.contains(current.id)
                               ? (isAr ? 'تشغيل' : 'LAUNCH')
@@ -219,10 +229,11 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                             children: [
                               CachedBoxartImage(
                                 url: g.cover.toString(),
+                                gameId: g.id.toString(),
                                 fit: BoxFit.cover,
                                 fallbackBuilder: () => Container(
                                   color: const Color(0xFF0E172A),
-                                  child: const Icon(Icons.videogame_asset, color: Colors.white38, size: 36),
+                                  child: const Center(child: AppSvgIcon('gamepad', color: Colors.white38, size: 34)),
                                 ),
                               ),
                               if (widget.installedIds.contains(g.id))
@@ -230,12 +241,12 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                                   top: 8,
                                   right: 8,
                                   child: Container(
-                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
                                     decoration: BoxDecoration(
                                       color: const Color(0xFF10B981),
                                       borderRadius: BorderRadius.circular(8),
                                     ),
-                                    child: const Icon(Icons.play_arrow, size: 14, color: Colors.black),
+                                    child: const AppSvgIcon('play', size: 12, color: Colors.black),
                                   ),
                                 ),
                             ],
@@ -247,7 +258,6 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                 ),
               ),
 
-              // Bottom Controller Legend Bar
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
@@ -260,7 +270,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
                   runSpacing: 6,
                   alignment: WrapAlignment.center,
                   children: [
-                    _hudHint('D-Pad ◀ ▶', isAr ? 'تصفح الألعاب' : 'Navigate Shelf'),
+                    _hudHint('D-Pad', isAr ? 'تصفح الألعاب' : 'Navigate Shelf'),
                     _hudHint('A', isAr ? 'فتح التفاصيل' : 'Open Details'),
                     _hudHint('X', isAr ? 'تشغيل فوري' : 'Quick Launch'),
                     _hudHint('Y', isAr ? 'فلتر المثبتة' : 'Toggle Installed'),

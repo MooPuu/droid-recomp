@@ -7,11 +7,9 @@
   <title>DroidRecomp — Native Console & PC Recompilations for Android</title>
   <meta name="description" content="The definitive hub for console and classic PC game static recompilations and native source ports running on Android. Bring your own ROM, play at 120 FPS.">
   <meta name="theme-color" content="#0B1220">
-  
+
   <!-- PWA & Mobile Web App -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <meta name="application-name" content="DroidRecomp">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,26 +19,22 @@
   <!-- Open Graph & Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="DroidRecomp — Native Console & PC Recompilations for Android">
-  <meta property="og:description" content="500+ verified native Android static recompilations, decompilations, and ports. Zero emulation overhead. 100% legal BYOR framework.">
-  <meta property="og:image" content="https://moopuu.github.io/droid-recomp/icon-512.png">
+  <meta property="og:description" content="484 verified native Android static recompilations, decompilations, and ports + 60 emulators & 24+ companion tools.">
+  <meta property="og:image" content="https://moopuu.github.io/droid-recomp/DroidRecomp%20Logo.svg">
   <meta property="og:site_name" content="DroidRecomp">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="DroidRecomp — Android Recompilation Hub">
-  <meta name="twitter:description" content="Play Nintendo 64, PlayStation, and Classic PC games natively on Android without emulation overhead.">
-  <meta name="twitter:image" content="https://moopuu.github.io/droid-recomp/icon-512.png">
 
   <!-- Preconnect & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="styles.css?v=3.0.0">
 
-  <!-- Immediate Critical Display Guard (Never allow overlays to render on load) -->
+  <link rel="stylesheet" href="styles.css?v=4.0.0">
+
   <style>
     #search-modal[hidden],
     #game-modal[hidden],
     #custom-game-modal[hidden],
+    #aux-modal[hidden],
     .search-overlay[hidden],
     .modal-backdrop[hidden],
     .search-overlay:not(.open),
@@ -54,7 +48,7 @@
   </style>
 </head>
 <body data-platform="android" data-ui="auto">
-  <!-- Dynamic Ambient Glow Backdrop -->
+  <!-- Dynamic Ambient & Liquid Glass Aurora Backdrop -->
   <div class="backdrop" aria-hidden="true">
     <div id="backdrop-img" class="backdrop-img"></div>
     <span class="glow glow-primary"></span>
@@ -75,32 +69,35 @@
       <nav class="main-nav desktop-only" aria-label="Main Navigation">
         <a href="#discover" data-nav="discover" class="nav-link on">Discover</a>
         <a href="#all" data-nav="all" class="nav-link">All Recomps</a>
+        <a href="#engines" data-nav="engines" class="nav-link">Engines</a>
+        <a href="#radar" data-nav="radar" class="nav-link">Radar</a>
+        <a href="#analytics" data-nav="analytics" class="nav-link">Analytics</a>
         <a href="#emulators" data-nav="emulators" class="nav-link">Emulators</a>
-        <a href="#top" data-nav="top" class="nav-link">Top Charts</a>
-        <a href="#handheld" data-nav="handheld" class="nav-link">Handhelds</a>
         <a href="#tools" data-nav="tools" class="nav-link">Tools Hub</a>
-        <a href="#how" data-nav="how" class="nav-link">Setup Guide</a>
         <a href="#library" data-nav="library" class="nav-link">Library <span class="badge-count" id="saved-count">0</span></a>
       </nav>
 
-      <!-- Header Actions -->
+      <!-- Header Actions (100% Pure SVG Icons) -->
       <div class="top-actions">
-        <!-- Search Trigger Button -->
-        <button type="button" class="search-trigger-btn desktop-only" id="search-open" aria-label="Search Recomps">
+        <button type="button" class="search-trigger-btn desktop-only" id="search-open" aria-label="Search & Command Palette">
           <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2.2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-          <span class="search-placeholder desktop-only">Search 500+ games...</span>
-          <kbd class="search-shortcut desktop-only">/</kbd>
+          <span class="search-placeholder desktop-only">Search or Command...</span>
+          <kbd class="search-shortcut desktop-only">Ctrl+K</kbd>
         </button>
 
-        <!-- Icon Controls Pod -->
         <div class="icon-controls-group">
-          <!-- Theme Switcher Button -->
-          <button type="button" class="icon-chip" id="theme-toggle" title="Switch Theme (Midnight / Light / OLED)" aria-label="Switch Theme">
+          <!-- Surprise Me Random Roulette -->
+          <button type="button" class="icon-chip" id="random-roulette-btn" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.spinRandomGame()" title="Surprise Me — Random Compatible Recomp" aria-label="Random Game">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg>
+          </button>
+
+          <!-- Theme Switcher (Midnight / ExodeUI Liquid Glass / AMOLED) -->
+          <button type="button" class="icon-chip" id="theme-toggle" title="Switch Theme (Midnight / Liquid Glass / OLED)" aria-label="Switch Theme">
             <svg class="theme-icon" id="theme-icon" viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             <span id="theme-label" class="sr-only">Midnight</span>
           </button>
 
-          <!-- Language Switcher Button (Displays only E or ع) -->
+          <!-- Language Switcher -->
           <button type="button" class="icon-chip lang-toggle-chip" id="lang-toggle" title="Switch Language / تغيير اللغة" aria-label="Switch Language">
             <svg class="globe-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"></circle>
@@ -109,7 +106,7 @@
             </svg>
           </button>
 
-          <!-- UI Mode Switcher (Desktop vs Mobile Preview) -->
+          <!-- UI Mode Switcher -->
           <button type="button" class="icon-chip desktop-only" id="ui-mode-toggle" title="Switch UI Mode" aria-label="Switch UI Mode">
             <svg viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
             <span id="ui-mode-label" class="sr-only">Mobile UI</span>
@@ -123,9 +120,9 @@
         </div>
 
         <!-- Download Android APK Button -->
-        <a class="btn btn-apk-nav desktop-only" href="https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk" target="_blank" rel="noopener" title="Download Android APK (v1.0.0)">
+        <a class="btn btn-apk-nav desktop-only" href="https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk" target="_blank" rel="noopener" title="Download Android APK">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span class="desktop-only">Get APK (v1.0)</span>
+          <span class="desktop-only">Get APK</span>
         </a>
 
         <!-- Submit Recomp CTA -->
@@ -136,7 +133,7 @@
       </div>
     </div>
 
-    <!-- Origin Sub-Navigation Bar (Horizontal Pills) -->
+    <!-- Origin Sub-Navigation Bar -->
     <div class="sub-nav-bar" id="sub-nav-bar" style="display: none;">
       <div class="sub-nav-in">
         <div class="origin-pills" id="origin-pills">
@@ -174,11 +171,10 @@
 
   <!-- MAIN VIEWPORT CONTAINER -->
   <main class="main-view" id="main-view">
-    <!-- Active View Content rendered via JavaScript -->
     <div id="view-content"></div>
   </main>
 
-  <!-- MOBILE BOTTOM NAVIGATION (Fixed at bottom for touch devices) -->
+  <!-- MOBILE BOTTOM NAVIGATION -->
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
     <a href="#discover" data-nav="discover" class="mobile-nav-item on">
       <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
@@ -188,9 +184,9 @@
       <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
       <span>Browse</span>
     </a>
-    <a href="#emulators" data-nav="emulators" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-      <span>Emulators</span>
+    <a href="#tools" data-nav="tools" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span>Tools</span>
     </a>
     <a href="#library" data-nav="library" class="mobile-nav-item">
       <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/><path d="M12 9v6M9 12h6"/></svg>
@@ -204,53 +200,62 @@
     </button>
   </nav>
 
-  <!-- SEARCH MODAL -->
+  <!-- SEARCH & COMMAND PALETTE MODAL -->
   <div class="search-overlay" id="search-modal" hidden style="display: none;">
-    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search Catalog">
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search & Command Palette">
       <div class="search-header">
         <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-        <input type="search" id="search-input" placeholder="Search by game, console, developer, or feature..." autocomplete="off" spellcheck="false">
+        <input type="search" id="search-input" placeholder="Search games, emulators, engines, or type > for commands..." autocomplete="off" spellcheck="false">
         <button type="button" class="icon-btn" id="search-close" aria-label="Close search">
           <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
       <div class="search-quick-tags">
-        <span>Popular:</span>
+        <span>Quick:</span>
+        <button type="button" class="tag-chip" data-query=">glass">Liquid Glass Theme</button>
         <button type="button" class="tag-chip" data-query="Zelda">Zelda</button>
-        <button type="button" class="tag-chip" data-query="N64">N64</button>
+        <button type="button" class="tag-chip" data-query="N64Recomp">N64Recomp</button>
         <button type="button" class="tag-chip" data-query="Xbox 360">Xbox 360</button>
-        <button type="button" class="tag-chip" data-query="Turnip">Turnip Tested</button>
-        <button type="button" class="tag-chip" data-query="Touch">Touch Friendly</button>
+        <button type="button" class="tag-chip" data-query=">random">Surprise Me</button>
       </div>
       <div class="search-results" id="search-results" role="listbox"></div>
     </div>
   </div>
 
-  <!-- GAME DETAIL MODAL / BOTTOM SHEET -->
+  <!-- GAME DETAIL MODAL -->
   <div class="modal-backdrop" id="game-modal" hidden style="display: none;">
     <div class="modal-container" role="dialog" aria-modal="true" aria-label="Game Details">
       <div class="modal-drag-handle mobile-only"></div>
       <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close modal">
         <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <div class="modal-body" id="modal-content">
-        <!-- Rendered dynamically -->
-      </div>
+      <div class="modal-body" id="modal-content"></div>
     </div>
   </div>
 
-  <!-- CUSTOM GAME / UNLISTED PORT MODAL -->
+  <!-- CUSTOM GAME MODAL -->
   <div class="modal-backdrop" id="custom-game-modal" hidden style="display: none;">
     <div class="modal-container" role="dialog" aria-modal="true" aria-label="Add Custom Game">
       <div class="modal-drag-handle mobile-only"></div>
       <button type="button" class="icon-btn modal-close" id="custom-modal-close" aria-label="Close modal">
         <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <div class="modal-body" id="custom-modal-content">
-        <!-- Rendered dynamically -->
-      </div>
+      <div class="modal-body" id="custom-modal-content"></div>
     </div>
   </div>
+
+  <!-- AUXILIARY MODAL (Side-by-Side Comparison Matrix & SVG QR Code Scanner) -->
+  <div class="modal-backdrop" id="aux-modal" hidden style="display: none;">
+    <div class="modal-container" role="dialog" aria-modal="true" aria-label="Companion Tool">
+      <button type="button" class="icon-btn modal-close" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.closeAuxModal()" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-body" id="aux-modal-content" style="padding: 26px;"></div>
+    </div>
+  </div>
+
+  <!-- FLOATING SIDE-BY-SIDE COMPARE DOCK -->
+  <div id="compare-dock" class="compare-dock" hidden></div>
 
   <!-- GLOBAL FOOTER -->
   <footer class="foot">
@@ -264,11 +269,11 @@
           <span class="badge-android">Android 8.0+</span>
         </div>
         <p class="foot-desc" id="foot-desc">
-          Community directory and installer for native console and PC recompilations running natively on ARM64 Android devices. No emulation overhead. 100% legal BYOF architecture.
+          Community directory, launcher, and companion suite for native console and PC recompilations running natively on ARM64 Android devices. No emulation overhead. 100% legal BYOF architecture.
         </p>
         <div class="foot-badges">
           <span class="foot-pill" id="foot-pill-roms">Zero ROMs Distributed</span>
-          <span class="foot-pill" id="foot-pill-releases">Direct Developer Releases</span>
+          <span class="foot-pill" id="foot-pill-releases">484 Verified Titles</span>
           <span class="foot-pill" id="foot-pill-opensource">Open Source Hub</span>
         </div>
       </div>
@@ -276,9 +281,10 @@
         <div class="foot-col">
           <h4 id="foot-col-ecosystem">Ecosystem</h4>
           <a href="#discover" id="foot-link-discover">Discover</a>
-          <a href="#all" id="foot-link-all">All 500+ Recomps & Ports</a>
-          <a href="#top" id="foot-link-top">Top Downloads</a>
-          <a href="#handheld" id="foot-link-handheld">Handheld Optimized</a>
+          <a href="#all" id="foot-link-all">All Verified Recomps & Ports</a>
+          <a href="#engines">Engines Explorer</a>
+          <a href="#radar">Release Radar</a>
+          <a href="#analytics">Analytics & Charts</a>
         </div>
         <div class="foot-col">
           <h4 id="foot-col-consoles">Consoles</h4>
@@ -286,10 +292,11 @@
           <a href="#x360" data-origin="x360">Xbox 360 Recomp</a>
           <a href="#gc" data-origin="gc">GameCube & Wii</a>
           <a href="#pc_classic" data-origin="pc_classic">Classic PC Engines</a>
+          <a href="#handheld" id="foot-link-handheld">Handheld Verified</a>
         </div>
         <div class="foot-col">
           <h4 id="foot-col-tools">Tools & Legal</h4>
-          <a href="#tools" id="foot-link-tools">ROM Tools & .z64 Converter</a>
+          <a href="#tools" id="foot-link-tools">20+ ROM & Hardware Tools</a>
           <a href="#how" id="foot-link-how">How to Setup ROMs</a>
           <a href="#obtainium" id="foot-obtainium-link">Obtainium JSON Pack</a>
           <a href="#submit" id="foot-link-submit">Submit New Port</a>
@@ -304,11 +311,12 @@
   </footer>
 
   <div id="gamepad-hud" class="gamepad-hud" hidden></div>
-  <script src="catalog.js?v=3.0.0"></script>
-  <script src="emulators.js?v=3.0.0"></script>
-  <script src="package_registry.js?v=3.0.0"></script>
-  <script src="hashes.js?v=3.0.0"></script>
-  <script src="web_features.js?v=3.0.0"></script>
-  <script src="app.js?v=3.0.0"></script>
+  <script src="svg_icons.js?v=4.0.0"></script>
+  <script src="catalog.js?v=4.0.0"></script>
+  <script src="emulators.js?v=4.0.0"></script>
+  <script src="package_registry.js?v=4.0.0"></script>
+  <script src="hashes.js?v=4.0.0"></script>
+  <script src="web_features.js?v=4.0.0"></script>
+  <script src="app.js?v=4.0.0"></script>
 </body>
 </html>
