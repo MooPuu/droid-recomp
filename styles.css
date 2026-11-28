@@ -16,160 +16,61 @@
    ========================================================================== */
 
 :root {
-  --midnight: #0B1220;
-  --midnight-alt: #0e172a;
-  --frost: #F4F8FC;
-  --cyan: #34F2E8;
-  --cyan-glow: rgba(52, 242, 232, 0.35);
-  --cyan-soft: rgba(52, 242, 232, 0.12);
-  --cyan-border: rgba(52, 242, 232, 0.35);
-  --muted: #A7B3C4;
-  --line: rgba(244, 248, 252, 0.14);
-  --line-strong: rgba(244, 248, 252, 0.25);
-  --glass: rgba(244, 248, 252, 0.07);
-  --glass-card: rgba(14, 23, 42, 0.75);
-  --glass-hover: rgba(244, 248, 252, 0.13);
-  --glass-active: rgba(52, 242, 232, 0.15);
-  --glass-highlight: rgba(52, 242, 232, 0.18);
-  --card-foot-bg: rgba(11, 18, 32, 0.45);
-  --select-bg: #111b2e;
-  --select-border: rgba(244, 248, 252, 0.18);
-  --bg: var(--midnight);
-  --btn-brand-text: #0B1220;
-  --btn-action-bg: rgba(52, 242, 232, 0.12);
-  --btn-action-text: #34F2E8;
-  --btn-action-border: rgba(52, 242, 232, 0.35);
-  --btn-action-hover-bg: #34F2E8;
-  --btn-action-hover-text: #0B1220;
-  --acc: #34F2E8;
-  --acc2: #377BB6;
-  --brand: linear-gradient(180deg, var(--acc), var(--acc2));
-  --brand-h: linear-gradient(135deg, #34F2E8 0%, #377BB6 100%);
-  --danger: #ff5c77;
-  --success: #34d399;
-  --warning: #fbbf24;
-  --wrap: 1600px;
-  --gut: clamp(16px, 3.5vw, 48px);
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --radius-full: 9999px;
-  --scrollbar-thumb: rgba(244, 248, 252, 0.22);
-  --scrollbar-thumb-hover: rgba(52, 242, 232, 0.6);
-  --scrollbar-track: transparent;
-  --font-sans: 'Figtree', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-display: 'Archivo', var(--font-sans);
-  --scrollbar-thumb: rgba(15, 23, 42, 0.25);
-  --scrollbar-thumb-hover: rgba(2, 132, 199, 0.65);
-  --scrollbar-track: transparent;
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-  --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 25px rgba(52, 242, 232, 0.25);
-  --nav-bg: rgba(11, 18, 32, 0.85);
-  --card-bg: rgba(14, 23, 42, 0.75);
-  --input-bg: #111b2e;
-  --modal-bg: #0E172A;
-  --modal-overlay: rgba(5, 9, 16, 0.8);
-  --mobile-nav-bg: rgba(11, 18, 32, 0.94);
-  --hero-fade: linear-gradient(90deg, #0B1220 0%, rgba(11, 18, 32, 0.85) 45%, rgba(11, 18, 32, 0.2) 100%);
-  --poster-fade: linear-gradient(0deg, #0E172A 0%, rgba(14, 23, 42, 0.7) 60%, rgba(14, 23, 42, 0.2) 100%);
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-/* ExodeUI Liquid Glass UI Kit Theme (Replaces Light Theme) */
-[data-theme="glass"],
-[data-theme="light"] {
-  --midnight: #DCE8FF;
-  --midnight-alt: rgba(255, 255, 255, 0.56);
-  --frost: #0B1528;
-  --cyan: #0066FF;
-  --cyan-glow: rgba(0, 102, 255, 0.28);
-  --cyan-soft: rgba(0, 102, 255, 0.12);
-  --cyan-border: rgba(0, 118, 255, 0.36);
-  --muted: #334868;
-  --line: rgba(255, 255, 255, 0.75);
-  --line-strong: rgba(255, 255, 255, 0.94);
-  --glass: rgba(255, 255, 255, 0.46);
+  /* EXODEUI LIQUID GLASS UI KIT — Exclusive Design System */
+  --midnight: #F4EDE4;
+  --midnight-alt: rgba(255, 255, 255, 0.58);
+  --frost: #0B1320;
+  --cyan: #007AFF;
+  --cyan-glow: rgba(0, 122, 255, 0.28);
+  --cyan-soft: rgba(0, 122, 255, 0.13);
+  --cyan-border: rgba(255, 255, 255, 0.88);
+  --muted: #37475E;
+  --line: rgba(255, 255, 255, 0.78);
+  --line-strong: rgba(255, 255, 255, 0.95);
+  --glass: rgba(255, 255, 255, 0.48);
   --glass-card: rgba(255, 255, 255, 0.52);
-  --glass-hover: rgba(255, 255, 255, 0.70);
-  --glass-active: rgba(0, 118, 255, 0.16);
-  --glass-highlight: rgba(255, 255, 255, 0.88);
-  --success: #059669;
-  --warning: #D97706;
-  --card-foot-bg: rgba(255, 255, 255, 0.38);
-  --select-bg: rgba(255, 255, 255, 0.66);
-  --select-border: rgba(255, 255, 255, 0.86);
-  --bg: #E2EEFF;
+  --glass-hover: rgba(255, 255, 255, 0.74);
+  --glass-active: rgba(255, 255, 255, 0.86);
+  --glass-highlight: rgba(255, 255, 255, 0.94);
+  --card-foot-bg: rgba(255, 255, 255, 0.36);
+  --select-bg: rgba(255, 255, 255, 0.68);
+  --select-border: rgba(255, 255, 255, 0.90);
+  --bg: #F4EDE4;
   --btn-brand-text: #FFFFFF;
-  --btn-action-bg: rgba(255, 255, 255, 0.60);
-  --btn-action-text: #0058D6;
-  --btn-action-border: rgba(255, 255, 255, 0.88);
-  --btn-action-hover-bg: #0066FF;
+  --btn-action-bg: rgba(255, 255, 255, 0.62);
+  --btn-action-text: #0066EE;
+  --btn-action-border: rgba(255, 255, 255, 0.90);
+  --btn-action-hover-bg: #007AFF;
   --btn-action-hover-text: #FFFFFF;
   --acc: #007AFF;
-  --acc2: #4F46E5;
-  --brand: linear-gradient(180deg, #007AFF, #4F46E5);
-  --brand-h: linear-gradient(135deg, #007AFF 0%, #38BDF8 50%, #6366F1 100%);
-  --nav-bg: rgba(255, 255, 255, 0.48);
-  --card-bg: rgba(255, 255, 255, 0.50);
-  --input-bg: rgba(255, 255, 255, 0.62);
-  --modal-bg: rgba(242, 248, 255, 0.84);
-  --modal-overlay: rgba(15, 28, 58, 0.36);
-  --mobile-nav-bg: rgba(255, 255, 255, 0.58);
-  --hero-fade: linear-gradient(90deg, rgba(11, 21, 40, 0.85) 0%, rgba(11, 21, 40, 0.55) 48%, rgba(11, 21, 40, 0.15) 100%);
-  --poster-fade: linear-gradient(0deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.72) 60%, rgba(255, 255, 255, 0.1) 100%);
-  --scrollbar-thumb: rgba(30, 58, 138, 0.24);
-  --scrollbar-thumb-hover: rgba(0, 102, 255, 0.6);
+  --acc2: #5856D6;
+  --brand: linear-gradient(180deg, #148EFF 0%, #007AFF 100%);
+  --brand-h: linear-gradient(135deg, #007AFF 0%, #5856D6 100%);
+  --danger: #FF3B30;
+  --success: #0D9F58;
+  --warning: #D97706;
+  --wrap: 1600px;
+  --gut: clamp(16px, 3.5vw, 48px);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-full: 9999px;
+  --font-sans: 'Figtree', -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  --font-display: 'Archivo', var(--font-sans);
+  --scrollbar-thumb: rgba(11, 19, 32, 0.22);
+  --scrollbar-thumb-hover: rgba(0, 122, 255, 0.65);
   --scrollbar-track: transparent;
-  --shadow-sm: inset 0 1px 1px rgba(255, 255, 255, 0.92), 0 4px 14px rgba(30, 58, 138, 0.08);
-  --shadow-card: inset 0 1.5px 1px rgba(255, 255, 255, 0.94), inset 0 -1px 2px rgba(56, 189, 248, 0.18), 0 16px 38px -10px rgba(30, 58, 138, 0.14);
-  --shadow-glow: 0 8px 28px rgba(0, 118, 255, 0.25);
-}
-
-[data-theme="oled"] {
-  --midnight: #000000;
-  --midnight-alt: #050505;
-  --frost: #FFFFFF;
-  --cyan: #00FFCC;
-  --cyan-glow: rgba(0, 255, 204, 0.45);
-  --cyan-soft: rgba(0, 255, 204, 0.12);
-  --cyan-border: rgba(0, 255, 204, 0.35);
-  --muted: #8E9BAE;
-  --line: rgba(255, 255, 255, 0.15);
-  --line-strong: rgba(255, 255, 255, 0.3);
-  --glass: rgba(255, 255, 255, 0.06);
-  --glass-card: #050505;
-  --glass-hover: rgba(255, 255, 255, 0.12);
-  --glass-active: rgba(0, 255, 204, 0.2);
-  --glass-highlight: rgba(0, 255, 204, 0.25);
-  --card-foot-bg: #030303;
-  --select-bg: #080808;
-  --select-border: rgba(255, 255, 255, 0.22);
-  --bg: #000000;
-  --btn-brand-text: #000000;
-  --btn-action-bg: rgba(0, 255, 204, 0.12);
-  --btn-action-text: #00FFCC;
-  --btn-action-border: rgba(0, 255, 204, 0.35);
-  --btn-action-hover-bg: #00FFCC;
-  --btn-action-hover-text: #000000;
-  --acc: #00FFCC;
-  --acc2: #0099FF;
-  --brand: linear-gradient(180deg, var(--acc), var(--acc2));
-  --brand-h: linear-gradient(135deg, #00FFCC 0%, #0099FF 100%);
-  --nav-bg: rgba(0, 0, 0, 0.92);
-  --card-bg: #050505;
-  --input-bg: #000000;
-  --modal-bg: #050505;
-  --modal-overlay: rgba(0, 0, 0, 0.88);
-  --mobile-nav-bg: rgba(0, 0, 0, 0.96);
-  --hero-fade: linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.88) 45%, rgba(0, 0, 0, 0.2) 100%);
-  --poster-fade: linear-gradient(0deg, #050505 0%, rgba(5, 5, 5, 0.8) 60%, rgba(5, 5, 5, 0.2) 100%);
-  --scrollbar-thumb: rgba(15, 23, 42, 0.25);
-  --scrollbar-thumb-hover: rgba(2, 132, 199, 0.65);
-  --scrollbar-track: transparent;
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.8);
-  --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.95);
-  --shadow-glow: 0 0 25px rgba(0, 255, 204, 0.35);
+  --shadow-sm: inset 0 1.5px 1.5px rgba(255, 255, 255, 0.95), 0 6px 18px rgba(15, 30, 65, 0.08);
+  --shadow-card: inset 0 2px 2px rgba(255, 255, 255, 0.96), inset 0 -1.5px 3px rgba(255, 255, 255, 0.55), 0 16px 40px -8px rgba(15, 30, 65, 0.14), 0 2px 8px rgba(15, 30, 65, 0.05);
+  --shadow-glow: 0 10px 28px rgba(0, 122, 255, 0.28);
+  --nav-bg: rgba(255, 255, 255, 0.44);
+  --card-bg: rgba(255, 255, 255, 0.48);
+  --input-bg: rgba(255, 255, 255, 0.66);
+  --modal-bg: rgba(248, 250, 255, 0.72);
+  --modal-overlay: rgba(15, 25, 45, 0.28);
+  --mobile-nav-bg: rgba(255, 255, 255, 0.46);
+  --hero-fade: linear-gradient(90deg, rgba(11, 19, 32, 0.82) 0%, rgba(11, 19, 32, 0.48) 52%, rgba(11, 19, 32, 0.12) 100%);
+  --poster-fade: linear-gradient(0deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.68) 58%, rgba(255, 255, 255, 0.05) 100%);
 }
 
 /* Base Reset */
@@ -3007,101 +2908,6 @@ html[dir="rtl"] .game-card-tags {
 
 
 /* ==========================================================================
-   EXODEUI LIQUID GLASS UI KIT — Refractive Surfaces, Caustics & Spring Physics
-   ========================================================================== */
-[data-theme="glass"] body,
-[data-theme="light"] body {
-  background: linear-gradient(135deg, #d4e4ff 0%, #e7f3ff 32%, #ede4ff 68%, #d4f4ef 100%) fixed !important;
-}
-
-[data-theme="glass"] .glow-primary,
-[data-theme="light"] .glow-primary {
-  background: radial-gradient(circle, rgba(0, 122, 255, 0.34) 0%, rgba(56, 189, 248, 0.14) 45%, transparent 72%) !important;
-  opacity: 0.9 !important;
-}
-
-[data-theme="glass"] .glow-secondary,
-[data-theme="light"] .glow-secondary {
-  background: radial-gradient(circle, rgba(139, 92, 246, 0.28) 0%, rgba(45, 212, 191, 0.15) 50%, transparent 75%) !important;
-  opacity: 0.85 !important;
-}
-
-[data-theme="glass"] .top-nav,
-[data-theme="glass"] .mobile-nav,
-[data-theme="glass"] .game-card,
-[data-theme="glass"] .poster-card,
-[data-theme="glass"] .emulator-card,
-[data-theme="glass"] .tool-card,
-[data-theme="glass"] .installed-card,
-[data-theme="glass"] .filter-bar,
-[data-theme="glass"] .modal-container,
-[data-theme="glass"] .search-dialog,
-[data-theme="glass"] .modal-sidebar-card,
-[data-theme="glass"] .disc-note,
-[data-theme="glass"] .icon-controls-group,
-[data-theme="glass"] .search-trigger-btn,
-[data-theme="light"] .top-nav,
-[data-theme="light"] .mobile-nav,
-[data-theme="light"] .game-card,
-[data-theme="light"] .poster-card,
-[data-theme="light"] .emulator-card,
-[data-theme="light"] .tool-card {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.66) 0%, rgba(255, 255, 255, 0.36) 54%, rgba(235, 247, 255, 0.54) 100%) !important;
-  backdrop-filter: blur(28px) saturate(200%) brightness(1.03) !important;
-  -webkit-backdrop-filter: blur(28px) saturate(200%) brightness(1.03) !important;
-  border: 1px solid rgba(255, 255, 255, 0.82) !important;
-  box-shadow:
-    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
-    inset 0 -1px 2px rgba(56, 189, 248, 0.16),
-    0 14px 34px -8px rgba(30, 58, 138, 0.13),
-    0 2px 6px rgba(15, 23, 42, 0.04) !important;
-  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, background 0.28s ease;
-}
-
-[data-theme="glass"] .game-card:hover,
-[data-theme="glass"] .poster-card:hover,
-[data-theme="glass"] .emulator-card:hover,
-[data-theme="glass"] .tool-card:hover {
-  transform: translateY(-4px) scale(1.008);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.48) 54%, rgba(224, 242, 254, 0.66) 100%) !important;
-  box-shadow:
-    inset 0 2px 2px rgba(255, 255, 255, 1),
-    inset 0 -1px 3px rgba(0, 122, 255, 0.22),
-    0 22px 44px -10px rgba(0, 102, 255, 0.20) !important;
-}
-
-[data-theme="glass"] .pill,
-[data-theme="glass"] .emulators-filter-pill,
-[data-theme="glass"] .icon-chip,
-[data-theme="glass"] .btn-secondary {
-  background: rgba(255, 255, 255, 0.52) !important;
-  backdrop-filter: blur(18px) saturate(180%);
-  -webkit-backdrop-filter: blur(18px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.85) !important;
-  color: #0B1528 !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 10px rgba(30, 58, 138, 0.06);
-}
-
-[data-theme="glass"] .pill.on,
-[data-theme="glass"] .emulators-filter-pill.active,
-[data-theme="glass"] .nav-link.on {
-  background: linear-gradient(135deg, rgba(0, 122, 255, 0.88), rgba(79, 70, 229, 0.88)) !important;
-  color: #FFFFFF !important;
-  border-color: rgba(255, 255, 255, 0.65) !important;
-  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 6px 18px rgba(0, 102, 255, 0.28) !important;
-}
-
-[data-theme="glass"] .hero-content h1,
-[data-theme="glass"] .hero-lead {
-  color: #FFFFFF !important;
-  text-shadow: 0 2px 14px rgba(11, 21, 40, 0.65);
-}
-
-[data-theme="glass"] .hero-gradient {
-  background: linear-gradient(90deg, rgba(11, 21, 40, 0.84) 0%, rgba(11, 21, 40, 0.55) 50%, rgba(11, 21, 40, 0.15) 100%) !important;
-}
-
-/* ==========================================================================
    V4.0 SUITE — Compare Dock, Engine Explorer, Radar, Analytics, QR & Tester
    ========================================================================== */
 .dr-svg {
@@ -3290,4 +3096,349 @@ html[dir="rtl"] .game-card-tags {
     left: 12px;
     justify-content: space-between;
   }
+}
+
+
+/* ==========================================================================
+   EXODEUI LIQUID GLASS UI KIT — Global Wallpaper, Refraction & Capsule UX
+   ========================================================================== */
+html, body {
+  background: #F4EDE4 !important;
+  color: #0B1320 !important;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  background: linear-gradient(145deg, #F6EFE6 0%, #EFE9DF 50%, #EAF1F8 100%);
+}
+
+.backdrop-img {
+  opacity: 0.16 !important;
+  filter: blur(70px) saturate(2.1) brightness(1.08) !important;
+}
+
+/* Bold ExodeUI Moving Color Spheres (so glass visibly bends what moves behind it!) */
+.lg-sphere {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(18px);
+  will-change: transform;
+}
+
+.lg-sphere-azure {
+  width: 58vw;
+  height: 58vw;
+  max-width: 780px;
+  max-height: 780px;
+  background: radial-gradient(circle at 35% 35%, #249BFF 0%, #007AFF 62%, rgba(0, 122, 255, 0) 74%);
+  bottom: -18vw;
+  left: 22vw;
+  opacity: 0.86;
+  animation: lgFloat1 22s ease-in-out infinite alternate;
+}
+
+.lg-sphere-coral {
+  width: 46vw;
+  height: 46vw;
+  max-width: 620px;
+  max-height: 620px;
+  background: radial-gradient(circle at 40% 40%, #FF703B 0%, #F45520 62%, rgba(244, 85, 32, 0) 74%);
+  top: -12vw;
+  left: -10vw;
+  opacity: 0.84;
+  animation: lgFloat2 26s ease-in-out infinite alternate;
+}
+
+.lg-sphere-violet {
+  width: 44vw;
+  height: 44vw;
+  max-width: 590px;
+  max-height: 590px;
+  background: radial-gradient(circle at 40% 40%, #905CFF 0%, #7438F5 62%, rgba(116, 56, 245, 0) 74%);
+  top: -10vw;
+  right: -8vw;
+  opacity: 0.82;
+  animation: lgFloat3 24s ease-in-out infinite alternate;
+}
+
+.lg-sphere-gold {
+  width: 32vw;
+  height: 32vw;
+  max-width: 420px;
+  max-height: 420px;
+  background: radial-gradient(circle at 50% 50%, #FFE047 0%, #FFC700 62%, rgba(255, 199, 0, 0) 74%);
+  bottom: -10vw;
+  left: -6vw;
+  opacity: 0.80;
+  animation: lgFloat2 20s ease-in-out infinite alternate-reverse;
+}
+
+.lg-sphere-emerald {
+  width: 30vw;
+  height: 30vw;
+  max-width: 390px;
+  max-height: 390px;
+  background: radial-gradient(circle at 50% 50%, #3CD87E 0%, #24B864 62%, rgba(36, 184, 100, 0) 74%);
+  bottom: -12vw;
+  right: -6vw;
+  opacity: 0.78;
+  animation: lgFloat1 25s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes lgFloat1 {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-45px, -35px, 0) scale(1.06); }
+}
+@keyframes lgFloat2 {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(50px, 40px, 0) scale(1.05); }
+}
+@keyframes lgFloat3 {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-40px, 45px, 0) scale(1.07); }
+}
+
+/* Floating Capsule Top Navbar */
+.top-nav {
+  position: sticky !important;
+  top: 12px !important;
+  margin: 12px auto 0 !important;
+  max-width: calc(var(--wrap) - 28px) !important;
+  border-radius: 30px !important;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.34) 55%, rgba(255, 255, 255, 0.52) 100%) !important;
+  backdrop-filter: blur(28px) saturate(210%) brightness(1.05) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.05) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.96),
+    inset 0 -1.5px 3px rgba(255, 255, 255, 0.50),
+    0 14px 36px -6px rgba(15, 30, 65, 0.14) !important;
+}
+
+/* Inner Capsule Tab Strip & Elevated Milky-White Active Pill (ExodeUI Signature!) */
+.main-nav {
+  background: rgba(255, 255, 255, 0.28);
+  padding: 4px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: inset 0 1px 2px rgba(15, 30, 65, 0.06);
+}
+
+.nav-link {
+  color: #0B1320 !important;
+  font-weight: 700 !important;
+  border-radius: 9999px !important;
+  border: 1px solid transparent !important;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.48) !important;
+}
+
+.nav-link.on {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.72) 100%) !important;
+  color: #007AFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.98) !important;
+  box-shadow:
+    inset 0 1.5px 1px #FFFFFF,
+    0 4px 14px rgba(0, 80, 190, 0.15) !important;
+}
+
+/* Refractive Liquid Glass Surfaces Across All Cards, Bars, Sheets & Dialogs */
+.game-card,
+.poster-card,
+.emulator-card,
+.tool-card,
+.engine-card,
+.radar-item,
+.stat-kpi-card,
+.installed-card,
+.filter-bar,
+.modal-container,
+.search-dialog,
+.modal-sidebar-card,
+.disc-note,
+.foot,
+.compare-dock,
+.gamepad-hud,
+.live-release-card,
+.turnip-rec-box {
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.68) 0%, rgba(255, 255, 255, 0.40) 52%, rgba(255, 255, 255, 0.58) 100%) !important;
+  backdrop-filter: blur(28px) saturate(210%) brightness(1.04) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.04) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.86) !important;
+  box-shadow:
+    inset 0 2px 2.5px rgba(255, 255, 255, 0.96),
+    inset 0 -1.5px 3px rgba(255, 255, 255, 0.52),
+    0 16px 38px -8px rgba(15, 30, 65, 0.14),
+    0 2px 6px rgba(15, 30, 65, 0.04) !important;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background 0.28s ease;
+}
+
+.game-card:hover,
+.poster-card:hover,
+.emulator-card:hover,
+.tool-card:hover,
+.engine-card:hover,
+.radar-item:hover {
+  transform: translateY(-4px) scale(1.008);
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.54) 52%, rgba(255, 255, 255, 0.72) 100%) !important;
+  box-shadow:
+    inset 0 2px 3px #FFFFFF,
+    0 22px 46px -10px rgba(0, 102, 255, 0.20) !important;
+}
+
+/* Tactile Press State (ExodeUI Spring Physics) */
+.btn:active,
+.pill:active,
+.icon-chip:active,
+.mobile-nav-item:active,
+.exode-search-orb:active,
+.game-card:active,
+.poster-card:active {
+  transform: scale(0.965) !important;
+}
+
+/* Capsule Pills, Controls & Secondary Buttons */
+.pill,
+.emulators-filter-pill,
+.icon-chip,
+.btn-secondary,
+.btn-card-action,
+.search-trigger-btn,
+.filter-select,
+.custom-form-input,
+.custom-form-select {
+  background: rgba(255, 255, 255, 0.58) !important;
+  backdrop-filter: blur(18px) saturate(190%);
+  -webkit-backdrop-filter: blur(18px) saturate(190%);
+  border: 1.2px solid rgba(255, 255, 255, 0.88) !important;
+  color: #0B1320 !important;
+  box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.94), 0 4px 12px rgba(15, 30, 65, 0.07);
+}
+
+.pill.on,
+.emulators-filter-pill.active,
+.library-tab-btn.active {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.78) 100%) !important;
+  color: #007AFF !important;
+  border-color: #FFFFFF !important;
+  box-shadow: inset 0 1.5px 1px #FFFFFF, 0 6px 16px rgba(0, 122, 255, 0.20) !important;
+}
+
+/* Hero Banner Readability Over Artwork */
+.hero-slider {
+  border-radius: 28px !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
+  box-shadow: 0 20px 48px -12px rgba(15, 30, 65, 0.22) !important;
+}
+
+.hero-content h1,
+.hero-title,
+.hero-lead {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 14px rgba(11, 19, 32, 0.65);
+}
+
+.hero-tags .tag {
+  background: rgba(255, 255, 255, 0.24) !important;
+  backdrop-filter: blur(14px);
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+}
+
+/* EXODEUI SIGNATURE FLOATING BOTTOM PILL TAB BAR + DETACHED SEARCH ORB */
+.exode-dock-wrap {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding-bottom: 96px !important;
+  }
+  .exode-dock-wrap {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: calc(100vw - 24px);
+    max-width: 500px;
+    pointer-events: none;
+  }
+  .exode-dock-wrap > * {
+    pointer-events: auto;
+  }
+  .mobile-nav {
+    position: static !important;
+    flex: 1;
+    height: 62px !important;
+    padding: 5px !important;
+    border-radius: 9999px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.36) 55%, rgba(255, 255, 255, 0.56) 100%) !important;
+    backdrop-filter: blur(28px) saturate(220%) brightness(1.05) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(220%) brightness(1.05) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.90) !important;
+    box-shadow:
+      inset 0 2px 3px rgba(255, 255, 255, 0.98),
+      inset 0 -1.5px 3px rgba(255, 255, 255, 0.55),
+      0 14px 34px rgba(15, 30, 65, 0.18) !important;
+  }
+  .mobile-nav-item {
+    flex: 1;
+    height: 100%;
+    border-radius: 9999px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    color: #0B1320 !important;
+    font-weight: 700 !important;
+    font-size: 0.68rem !important;
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .mobile-nav-item.on {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.72) 100%) !important;
+    color: #007AFF !important;
+    box-shadow: inset 0 1.5px 1px #FFFFFF, 0 4px 12px rgba(0, 90, 210, 0.16);
+  }
+  .exode-search-orb {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0B1320;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.44) 60%, rgba(255, 255, 255, 0.66) 100%) !important;
+    backdrop-filter: blur(28px) saturate(220%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(220%) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
+    box-shadow:
+      inset 0 2px 3px #FFFFFF,
+      0 12px 28px rgba(15, 30, 65, 0.18) !important;
+  }
+}
+
+body.mobile-mode .exode-dock-wrap {
+  display: flex !important;
+}
+
+.foot {
+  margin: 40px auto 24px !important;
+  max-width: calc(var(--wrap) - 28px);
+  border-radius: 28px !important;
 }

@@ -1,11 +1,11 @@
 import 'dart:convert';
+import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-/// Pure W3C SVG Vector Icon Widget & Liquid Glass Design Components for DroidRecomp.
-/// Replaces 100% of Material Font Icons (Icons.*) and emoji icons across the Android app.
+/// Pure W3C SVG Vector Icon Widget & Exclusive ExodeUI Liquid Glass UI Kit Components.
 class AppSvgIcon extends StatelessWidget {
   final String name;
   final double size;
@@ -26,7 +26,6 @@ class AppSvgIcon extends StatelessWidget {
     'search': '<circle cx="11" cy="11" r="7"/><path d="m20 20-4.35-4.35"/>',
     'bolt': '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
     'glass': '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"/>',
-    'moon': '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
     'globe': '<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
     'download': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
     'play': '<polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>',
@@ -77,93 +76,134 @@ class AppSvgIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final effectiveColor = color ?? IconTheme.of(context).color ?? Theme.of(context).colorScheme.onSurface;
+    final effectiveColor = color ?? IconTheme.of(context).color ?? const Color(0xFF0B1320);
     final hex = '#${(effectiveColor.value & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}';
     final body = (_svgBodies[name] ?? _svgBodies['sparkles']!).replaceAll('currentColor', hex);
     final rawSvg =
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="$hex" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">$body</svg>';
     return Opacity(
       opacity: effectiveColor.opacity.clamp(0.0, 1.0),
-      child: SvgPicture.string(
-        rawSvg,
-        width: size,
-        height: size,
-      ),
+      child: SvgPicture.string(rawSvg, width: size, height: size),
     );
   }
 }
 
-/// ExodeUI Liquid Glass Luminous Backdrop & Frosted Refractive Container
-class LiquidGlassBackdrop extends StatelessWidget {
+/// Exclusive ExodeUI Liquid Glass Animated Color-Spheres Wallpaper
+/// Gently drifts vivid Azure, Coral-Orange, Iris-Violet, Gold & Emerald spheres over a warm #F4EDE4 pearl canvas
+/// so every frosted glass card, capsule, and dock visibly bends & refracts the colors behind it!
+class LiquidGlassBackdrop extends StatefulWidget {
   final Widget child;
   final bool enabled;
 
   const LiquidGlassBackdrop({
     super.key,
     required this.child,
-    required this.enabled,
+    this.enabled = true,
   });
 
   @override
+  State<LiquidGlassBackdrop> createState() => _LiquidGlassBackdropState();
+}
+
+class _LiquidGlassBackdropState extends State<LiquidGlassBackdrop> with SingleTickerProviderStateMixin {
+  late final AnimationController _ctrl;
+
+  @override
+  void initState() {
+    super.initState();
+    _ctrl = AnimationController(vsync: this, duration: const Duration(seconds: 18))..repeat(reverse: true);
+  }
+
+  @override
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    if (!enabled) return child;
-    return Stack(
-      fit: StackFit.expand,
-      children: [
-        Container(
-          decoration: const BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [
-                Color(0xFFD9E7FF),
-                Color(0xFFE9F4FF),
-                Color(0xFFEEE5FF),
-                Color(0xFFD6F5F0),
-              ],
-            ),
-          ),
-        ),
-        Positioned(
-          top: -90,
-          left: -60,
-          child: Container(
-            width: 300,
-            height: 300,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: RadialGradient(
-                colors: [
-                  const Color(0xFF38BDF8).withOpacity(0.36),
-                  const Color(0xFF38BDF8).withOpacity(0.0),
-                ],
+    return AnimatedBuilder(
+      animation: _ctrl,
+      builder: (context, child) {
+        final t = _ctrl.value;
+        final dx1 = math.sin(t * math.pi) * 26;
+        final dy1 = math.cos(t * math.pi) * 22;
+        return Stack(
+          fit: StackFit.expand,
+          children: [
+            Container(
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    Color(0xFFF6EFE6),
+                    Color(0xFFF2EAE0),
+                    Color(0xFFEAF1F8),
+                  ],
+                ),
               ),
             ),
-          ),
-        ),
-        Positioned(
-          bottom: -80,
-          right: -50,
-          child: Container(
-            width: 320,
-            height: 320,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: RadialGradient(
-                colors: [
-                  const Color(0xFF818CF8).withOpacity(0.32),
-                  const Color(0xFF818CF8).withOpacity(0.0),
-                ],
-              ),
+            // Coral-Orange Sphere (Top-Left)
+            Positioned(
+              top: -70 + dy1,
+              left: -80 + dx1,
+              child: _sphere(300, const Color(0xFFFF6833), const Color(0xFFF45520)),
             ),
+            // Iris-Violet Sphere (Top-Right)
+            Positioned(
+              top: -50 - dy1,
+              right: -75 - dx1,
+              child: _sphere(280, const Color(0xFF905CFF), const Color(0xFF7438F5)),
+            ),
+            // Cobalt-Azure Sphere (Center-Bottom — Signature ExodeUI Blue!)
+            Positioned(
+              bottom: -60 - dy1,
+              left: 40 - dx1,
+              child: _sphere(360, const Color(0xFF249BFF), const Color(0xFF007AFF)),
+            ),
+            // Sunny Gold Sphere (Bottom-Left)
+            Positioned(
+              bottom: -70 + dy1,
+              left: -60,
+              child: _sphere(210, const Color(0xFFFFE047), const Color(0xFFFFC700)),
+            ),
+            // Emerald Sphere (Bottom-Right)
+            Positioned(
+              bottom: -75,
+              right: -55 + dx1,
+              child: _sphere(200, const Color(0xFF3CD87E), const Color(0xFF24B864)),
+            ),
+            child!,
+          ],
+        );
+      },
+      child: widget.child,
+    );
+  }
+
+  Widget _sphere(double size, Color inner, Color mid) {
+    return IgnorePointer(
+      child: Container(
+        width: size,
+        height: size,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          gradient: RadialGradient(
+            colors: [
+              inner.withOpacity(0.78),
+              mid.withOpacity(0.55),
+              mid.withOpacity(0.0),
+            ],
+            stops: const [0.0, 0.62, 1.0],
           ),
         ),
-        child,
-      ],
+      ),
     );
   }
 }
 
+/// ExodeUI Liquid Glass Capsule Surface (Refractive Frosted Blur + Specular Rim)
 class LiquidGlassCapsule extends StatelessWidget {
   final Widget child;
   final EdgeInsetsGeometry padding;
@@ -173,27 +213,15 @@ class LiquidGlassCapsule extends StatelessWidget {
     super.key,
     required this.child,
     this.padding = const EdgeInsets.all(14),
-    this.borderRadius = 18,
+    this.borderRadius = 22,
   });
 
   @override
   Widget build(BuildContext context) {
-    final isGlass = Theme.of(context).brightness == Brightness.light;
-    if (!isGlass) {
-      return Container(
-        padding: padding,
-        decoration: BoxDecoration(
-          color: Theme.of(context).cardColor,
-          borderRadius: BorderRadius.circular(borderRadius),
-          border: Border.all(color: Colors.white12),
-        ),
-        child: child,
-      );
-    }
     return ClipRRect(
       borderRadius: BorderRadius.circular(borderRadius),
       child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 22, sigmaY: 22),
+        filter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
         child: Container(
           padding: padding,
           decoration: BoxDecoration(
@@ -202,16 +230,16 @@ class LiquidGlassCapsule extends StatelessWidget {
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
               colors: [
-                Colors.white.withOpacity(0.68),
-                Colors.white.withOpacity(0.38),
-                const Color(0xFFF0F9FF).withOpacity(0.52),
+                Colors.white.withOpacity(0.72),
+                Colors.white.withOpacity(0.42),
+                Colors.white.withOpacity(0.60),
               ],
             ),
-            border: Border.all(color: Colors.white.withOpacity(0.84), width: 1.2),
+            border: Border.all(color: Colors.white.withOpacity(0.90), width: 1.5),
             boxShadow: [
               BoxShadow(
-                color: const Color(0xFF1E3A8A).withOpacity(0.09),
-                blurRadius: 24,
+                color: const Color(0xFF0F1E41).withOpacity(0.11),
+                blurRadius: 28,
                 offset: const Offset(0, 10),
               ),
             ],
@@ -223,7 +251,164 @@ class LiquidGlassCapsule extends StatelessWidget {
   }
 }
 
-/// Pure ISO/IEC 18004 QR Code Version 5-L SVG Generator for Flutter (zero plugins!)
+/// Signature ExodeUI Floating Pill Tab Bar + Detached Circular Search Orb (1:1 ExodeUI Liquid Glass UI Kit!)
+class ExodeFloatingGlassDock extends StatelessWidget {
+  final int currentIndex;
+  final List<({String icon, String label})> tabs;
+  final ValueChanged<int> onSelectTab;
+  final VoidCallback onSearchTap;
+
+  const ExodeFloatingGlassDock({
+    super.key,
+    required this.currentIndex,
+    required this.tabs,
+    required this.onSelectTab,
+    required this.onSearchTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      top: false,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+        child: Row(
+          children: [
+            // Main Refractive Pill Tab Capsule
+            Expanded(
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(999),
+                child: BackdropFilter(
+                  filter: ImageFilter.blur(sigmaX: 26, sigmaY: 26),
+                  child: Container(
+                    height: 62,
+                    padding: const EdgeInsets.all(5),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(999),
+                      gradient: LinearGradient(
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                        colors: [
+                          Colors.white.withOpacity(0.68),
+                          Colors.white.withOpacity(0.38),
+                          Colors.white.withOpacity(0.58),
+                        ],
+                      ),
+                      border: Border.all(color: Colors.white.withOpacity(0.92), width: 1.5),
+                      boxShadow: [
+                        BoxShadow(
+                          color: const Color(0xFF0F1E41).withOpacity(0.16),
+                          blurRadius: 28,
+                          offset: const Offset(0, 10),
+                        ),
+                      ],
+                    ),
+                    child: Row(
+                      children: List.generate(tabs.length, (i) {
+                        final selected = i == currentIndex;
+                        final item = tabs[i];
+                        final fg = selected ? const Color(0xFF007AFF) : const Color(0xFF0B1320);
+                        return Expanded(
+                          child: GestureDetector(
+                            behavior: HitTestBehavior.opaque,
+                            onTap: () => onSelectTab(i),
+                            child: AnimatedContainer(
+                              duration: const Duration(milliseconds: 240),
+                              curve: Curves.easeOutCubic,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(999),
+                                gradient: selected
+                                    ? LinearGradient(
+                                        begin: Alignment.topCenter,
+                                        end: Alignment.bottomCenter,
+                                        colors: [
+                                          Colors.white.withOpacity(0.95),
+                                          Colors.white.withOpacity(0.74),
+                                        ],
+                                      )
+                                    : null,
+                                border: selected ? Border.all(color: Colors.white, width: 1.2) : null,
+                                boxShadow: selected
+                                    ? [
+                                        BoxShadow(
+                                          color: const Color(0xFF0055CC).withOpacity(0.14),
+                                          blurRadius: 12,
+                                          offset: const Offset(0, 4),
+                                        ),
+                                      ]
+                                    : null,
+                              ),
+                              child: Column(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                children: [
+                                  AppSvgIcon(item.icon, size: 19, color: fg),
+                                  const SizedBox(height: 2),
+                                  Text(
+                                    item.label,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      fontSize: 10.5,
+                                      fontWeight: selected ? FontWeight.w800 : FontWeight.w700,
+                                      color: fg,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        );
+                      }),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(width: 10),
+            // Detached Circular Liquid Glass Search Orb
+            GestureDetector(
+              onTap: onSearchTap,
+              child: ClipOval(
+                child: BackdropFilter(
+                  filter: ImageFilter.blur(sigmaX: 26, sigmaY: 26),
+                  child: Container(
+                    width: 58,
+                    height: 58,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      gradient: LinearGradient(
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                        colors: [
+                          Colors.white.withOpacity(0.78),
+                          Colors.white.withOpacity(0.46),
+                          Colors.white.withOpacity(0.68),
+                        ],
+                      ),
+                      border: Border.all(color: Colors.white.withOpacity(0.95), width: 1.5),
+                      boxShadow: [
+                        BoxShadow(
+                          color: const Color(0xFF0F1E41).withOpacity(0.16),
+                          blurRadius: 24,
+                          offset: const Offset(0, 8),
+                        ),
+                      ],
+                    ),
+                    child: const Center(
+                      child: AppSvgIcon('search', size: 22, color: Color(0xFF0B1320)),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Pure ISO/IEC 18004 QR Code Version 5-L SVG Generator for Flutter
 class QrCodeSvgWidget extends StatelessWidget {
   final String data;
   final double size;
@@ -413,7 +598,7 @@ class QrCodeSvgWidget extends StatelessWidget {
     const full = n + quiet * 2;
     final sb = StringBuffer()
       ..write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 $full $full" shape-rendering="crispEdges">')
-      ..write('<rect width="$full" height="$full" rx="2" fill="#FFFFFF"/><g fill="#0B1220">');
+      ..write('<rect width="$full" height="$full" rx="2" fill="#FFFFFF"/><g fill="#0B1320">');
     for (int r = 0; r < n; r++) {
       for (int c = 0; c < n; c++) {
         if (grid[r][c] == 1) {
@@ -431,13 +616,9 @@ class QrCodeSvgWidget extends StatelessWidget {
       padding: const EdgeInsets.all(8),
       decoration: BoxDecoration(
         color: Colors.white,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(16),
       ),
-      child: SvgPicture.string(
-        buildQrSvg(data),
-        width: size,
-        height: size,
-      ),
+      child: SvgPicture.string(buildQrSvg(data), width: size, height: size),
     );
   }
 }

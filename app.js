@@ -32,8 +32,7 @@
   }
   let librarySubTab = 'installed';
   let uiMode = localStorage.getItem('droidrecomp_uimode') || 'auto'; // 'auto', 'desktop', 'mobile'
-  let currentTheme = localStorage.getItem('droidrecomp_theme') || 'dark';
-  if (currentTheme === 'light') currentTheme = 'glass';
+  // Exclusive ExodeUI Liquid Glass Design System
   let currentLang = localStorage.getItem('droidrecomp_lang') || 'en'; // 'en', 'ar'
   let isAr = (currentLang === 'ar');
 
@@ -424,35 +423,11 @@
   }
 
   function applyTheme() {
-    document.documentElement.setAttribute('data-theme', currentTheme);
-    localStorage.setItem('droidrecomp_theme', currentTheme);
-
-    const icons = {
-      dark: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
-      glass: '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/><path d="M9.5 14.5a3.5 3.5 0 0 0 5 0"/>',
-      oled: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>'
-    };
-
-    const labels = {
-      dark: 'Midnight',
-      glass: 'Liquid Glass',
-      oled: 'OLED'
-    };
-
-    if (themeIcon) themeIcon.innerHTML = icons[currentTheme] || icons.dark;
-    if (themeLabel) themeLabel.textContent = labels[currentTheme] || 'Theme';
+    document.documentElement.removeAttribute('data-theme');
+    localStorage.removeItem('droidrecomp_theme');
   }
 
-  function toggleTheme() {
-    if (currentTheme === 'dark') {
-      currentTheme = 'glass';
-    } else if (currentTheme === 'glass') {
-      currentTheme = 'oled';
-    } else {
-      currentTheme = 'dark';
-    }
-    applyTheme();
-  }
+  function toggleTheme() {}
 
   // UI Mode (Mobile vs Desktop override)
   function applyUiMode() {
@@ -1686,7 +1661,7 @@
 
             <div class="poster-card" id="preview-poster" style="cursor: default; max-width: 280px; margin: 0 auto;">
               <div class="poster-media">
-                <img id="preview-img" src="favicon.svg" alt="Preview" style="background: #111b2e;">
+                <img id="preview-img" src="favicon.svg" alt="Preview" style="background: rgba(255,255,255,0.5);">
                 <span class="poster-badge" id="preview-badge">PC CLASSIC</span>
               </div>
               <div class="poster-info">
@@ -1896,7 +1871,7 @@
 
             <div style="background: rgba(244, 248, 252, 0.04); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px; margin-bottom: 16px;">
               <strong style="color: var(--cyan); display: block; margin-bottom: 4px;">${requiredFilesLabel}</strong>
-              <div style="font-family: monospace; font-size: 0.85rem; color: #fff;">${escapeHtml(game.needs || 'Original ROM dump')}</div>
+              <div style="font-family: monospace; font-size: 0.85rem; color: var(--frost);">${escapeHtml(game.needs || 'Original ROM dump')}</div>
             </div>
 
             <div style="background: rgba(244, 248, 252, 0.04); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px; margin-bottom: 16px;">
@@ -2128,10 +2103,7 @@
     const q = query.trim().toLowerCase();
     if (q.startsWith('>')) {
       const cmds = [
-        { cmd: '>glass', label: 'Activate ExodeUI Liquid Glass Theme', run: "window.DroidRecomp.setThemeDirect('glass')" },
-        { cmd: '>midnight', label: 'Activate Midnight Dark Slate Theme', run: "window.DroidRecomp.setThemeDirect('dark')" },
-        { cmd: '>oled', label: 'Activate Pure AMOLED Black Theme', run: "window.DroidRecomp.setThemeDirect('oled')" },
-        { cmd: '>random', label: 'Surprise Me — Open Random Compatible Game', run: "document.getElementById('search-close').click(); window.DroidRecompFeatures.spinRandomGame()" },
+                                { cmd: '>random', label: 'Surprise Me — Open Random Compatible Game', run: "document.getElementById('search-close').click(); window.DroidRecompFeatures.spinRandomGame()" },
         { cmd: '>engines', label: 'Open Engine & Architecture Explorer', run: "document.getElementById('search-close').click(); location.hash='engines'" },
         { cmd: '>radar', label: 'Open Release Radar Timeline', run: "document.getElementById('search-close').click(); location.hash='radar'" },
         { cmd: '>analytics', label: 'Open Ecosystem Analytics & SVG Charts', run: "document.getElementById('search-close').click(); location.hash='analytics'" },
@@ -2262,7 +2234,7 @@
       const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
 
       out.innerHTML = `
-        <div style="color: #fff; margin-bottom: 4px;">File: <strong>${escapeHtml(file.name)}</strong></div>
+        <div style="color: var(--frost); margin-bottom: 4px;">File: <strong>${escapeHtml(file.name)}</strong></div>
         <div style="color: var(--cyan); word-break: break-all;">SHA-1: <strong>${hashHex}</strong></div>
         <div style="color: var(--success); margin-top: 6px;"> Calculated locally without upload. Check if it matches requirements.</div>
       `;

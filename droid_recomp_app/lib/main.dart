@@ -16,7 +16,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   ErrorWidget.builder = (FlutterErrorDetails details) {
     return Material(
-      color: const Color(0xFF0B1220),
+      color: const Color(0xFFF4EDE4),
       child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24.0),
@@ -61,66 +61,57 @@ void main() async {
 // THEME & COLOR TOKENS (DroidRecomp Design System)
 // ============================================================================
 class RecompTheme {
-  static const Color midnight = Color(0xFF0B1220);
-  static const Color midnightAlt = Color(0xFF0E172A);
-  static const Color cyan = Color(0xFF34F2E8);
-  static const Color steelBlue = Color(0xFF377BB6);
-  static const Color frost = Color(0xFFF4F8FC);
-  static const Color muted = Color(0xFFA7B3C4);
-  static const Color line = Color(0x24F4F8FC);
-  static const Color glass = Color(0x14F4F8FC);
-  static const Color turnipGold = Color(0xFFFBBF24);
-  static const Color successGreen = Color(0xFF34D399);
+  // Exclusive ExodeUI Liquid Glass UI Kit Tokens
+  static const Color midnight = Color(0xFFF4EDE4);
+  static const Color midnightAlt = Color(0xBCEEF5FC);
+  static const Color cyan = Color(0xFF007AFF);
+  static const Color steelBlue = Color(0xFF5856D6);
+  static const Color frost = Color(0xFF0B1320);
+  static const Color muted = Color(0xFF37475E);
+  static const Color line = Color(0xE0FFFFFF);
+  static const Color glass = Color(0x94FFFFFF);
+  static const Color turnipGold = Color(0xFFD97706);
+  static const Color successGreen = Color(0xFF0D9F58);
 
-  // Theme-aware dynamic helpers
-  static bool isLight(BuildContext context) =>
-      Theme.of(context).brightness == Brightness.light;
+  static bool isLight(BuildContext context) => true;
+  static Color text(BuildContext context) => frost;
+  static Color textMuted(BuildContext context) => muted;
+  static Color cardBg(BuildContext context) => Colors.white.withOpacity(0.60);
+  static Color cardFootBg(BuildContext context) => Colors.white.withOpacity(0.44);
+  static Color border(BuildContext context) => Colors.white.withOpacity(0.88);
+  static Color primary(BuildContext context) => cyan;
+  static Color primaryText(BuildContext context) => Colors.white;
+  static Color btnSoftBg(BuildContext context) => Colors.white.withOpacity(0.68);
+  static Color btnSoftText(BuildContext context) => const Color(0xFF0062CC);
+  static Color chipSelectedText(BuildContext context) => Colors.white;
 
-  static Color text(BuildContext context) =>
-      isLight(context) ? const Color(0xFF0F172A) : frost;
-
-  static Color textMuted(BuildContext context) =>
-      isLight(context) ? const Color(0xFF475569) : muted;
-
-  static Color cardBg(BuildContext context) =>
-      isLight(context) ? Colors.white.withOpacity(0.56) : glass;
-
-  static Color cardFootBg(BuildContext context) =>
-      isLight(context) ? Colors.white.withOpacity(0.42) : midnightAlt;
-
-  static Color border(BuildContext context) =>
-      isLight(context) ? Colors.white.withOpacity(0.84) : line;
-
-  static Color primary(BuildContext context) =>
-      isLight(context) ? const Color(0xFF0066FF) : cyan;
-
-  static Color primaryText(BuildContext context) =>
-      isLight(context) ? Colors.white : midnight;
-
-  static Color btnSoftBg(BuildContext context) =>
-      isLight(context) ? const Color(0xFFE0F2FE) : cyan.withOpacity(0.12);
-
-  static Color btnSoftText(BuildContext context) =>
-      isLight(context) ? const Color(0xFF0369A1) : cyan;
-
-  static Color chipSelectedText(BuildContext context) =>
-      isLight(context) ? Colors.white : midnight;
-
-  static ThemeData get darkTheme {
+  static ThemeData get liquidGlassTheme {
     return ThemeData(
-      brightness: Brightness.dark,
+      brightness: Brightness.light,
       scaffoldBackgroundColor: midnight,
+      cardColor: const Color(0x9EFFFFFF),
       primaryColor: cyan,
-      colorScheme: const ColorScheme.dark(
+      colorScheme: const ColorScheme.light(
         primary: cyan,
         secondary: steelBlue,
-        surface: midnightAlt,
+        surface: Color(0xCCFFFFFF),
+        onSurface: frost,
       ),
+      cardTheme: CardTheme(
+        color: Colors.white.withOpacity(0.60),
+        elevation: 0,
+        shape: RoundedRectangleBorder(
+          borderRadius: const BorderRadius.all(Radius.circular(20)),
+          side: BorderSide(color: Colors.white.withOpacity(0.88), width: 1.4),
+        ),
+      ),
+      dialogBackgroundColor: const Color(0xF0F6FAFF),
       fontFamily: 'Roboto',
       appBarTheme: const AppBarTheme(
-        backgroundColor: midnight,
+        backgroundColor: Color(0x96FFFFFF),
         elevation: 0,
         centerTitle: false,
+        iconTheme: IconThemeData(color: frost),
         titleTextStyle: TextStyle(
           color: frost,
           fontSize: 20,
@@ -128,95 +119,12 @@ class RecompTheme {
           letterSpacing: -0.5,
         ),
       ),
-      bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-        backgroundColor: Color(0xF20B1220),
-        selectedItemColor: cyan,
-        unselectedItemColor: muted,
-        type: BottomNavigationBarType.fixed,
-        elevation: 10,
-        selectedLabelStyle: TextStyle(fontWeight: FontWeight.w700, fontSize: 11),
-        unselectedLabelStyle: TextStyle(fontWeight: FontWeight.w500, fontSize: 11),
-      ),
-    );
-  }
-
-  // ExodeUI Liquid Glass UI Kit Theme (Replaces Light Theme)
-  static ThemeData get lightTheme {
-    return ThemeData(
-      brightness: Brightness.light,
-      scaffoldBackgroundColor: const Color(0xFFDCE8FF),
-      cardColor: const Color(0x8FFFFFFF),
-      primaryColor: const Color(0xFF0066FF),
-      colorScheme: const ColorScheme.light(
-        primary: Color(0xFF0066FF),
-        secondary: Color(0xFF4F46E5),
-        surface: Color(0xB8FFFFFF),
-        onSurface: Color(0xFF0B1528),
-      ),
-      cardTheme: CardTheme(
-        color: Colors.white.withOpacity(0.56),
-        elevation: 0,
-        shape: RoundedRectangleBorder(
-          borderRadius: const BorderRadius.all(Radius.circular(16)),
-          side: BorderSide(color: Colors.white.withOpacity(0.85), width: 1.2),
-        ),
-      ),
-      dialogBackgroundColor: const Color(0xEBEEF6FF),
-      fontFamily: 'Roboto',
-      appBarTheme: const AppBarTheme(
-        backgroundColor: Color(0x88EDF5FF),
-        elevation: 0,
-        centerTitle: false,
-        iconTheme: IconThemeData(color: Color(0xFF0B1528)),
-        titleTextStyle: TextStyle(
-          color: Color(0xFF0B1528),
-          fontSize: 20,
-          fontWeight: FontWeight.w800,
-          letterSpacing: -0.5,
-        ),
-      ),
-      bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-        backgroundColor: Color(0xA6F2F8FF),
-        selectedItemColor: Color(0xFF0066FF),
-        unselectedItemColor: Color(0xFF334868),
-        type: BottomNavigationBarType.fixed,
-        elevation: 0,
-        selectedLabelStyle: TextStyle(fontWeight: FontWeight.w800, fontSize: 11),
-        unselectedLabelStyle: TextStyle(fontWeight: FontWeight.w600, fontSize: 11),
-      ),
-    );
-  }
-
-  static ThemeData get oledTheme {
-    return ThemeData(
-      brightness: Brightness.dark,
-      scaffoldBackgroundColor: Colors.black,
-      primaryColor: const Color(0xFF00FFCC),
-      colorScheme: const ColorScheme.dark(
-        primary: Color(0xFF00FFCC),
-        secondary: Color(0xFF0099FF),
-        surface: Color(0xFF080808),
-      ),
-      fontFamily: 'Roboto',
-      appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.black,
-        elevation: 0,
-        centerTitle: false,
-        titleTextStyle: TextStyle(
-          color: Colors.white,
-          fontSize: 20,
-          fontWeight: FontWeight.w800,
-          letterSpacing: -0.5,
-        ),
-      ),
-      bottomNavigationBarTheme: const BottomNavigationBarThemeData(
-        backgroundColor: Colors.black,
-        selectedItemColor: Color(0xFF00FFCC),
-        unselectedItemColor: Color(0xFF8E9BAE),
-        type: BottomNavigationBarType.fixed,
-        elevation: 10,
-        selectedLabelStyle: TextStyle(fontWeight: FontWeight.w700, fontSize: 11),
-        unselectedLabelStyle: TextStyle(fontWeight: FontWeight.w500, fontSize: 11),
+      chipTheme: ChipThemeData(
+        backgroundColor: Colors.white.withOpacity(0.62),
+        selectedColor: Colors.white.withOpacity(0.95),
+        side: BorderSide(color: Colors.white.withOpacity(0.90), width: 1.2),
+        shape: const StadiumBorder(),
+        labelStyle: const TextStyle(color: frost, fontWeight: FontWeight.w700),
       ),
     );
   }
@@ -509,7 +417,6 @@ class EmulatorApp {
 // ============================================================================
 // MAIN APP ROOT & THEME STATE
 // ============================================================================
-final ValueNotifier<String> appThemeNotifier = ValueNotifier<String>('dark');
 
 // ============================================================================
 // LOCALIZATION (ENGLISH & ARABIC)
@@ -768,35 +675,21 @@ class DroidRecompApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ValueListenableBuilder<String>(
-      valueListenable: appThemeNotifier,
-      builder: (context, themeName, _) {
-        ThemeData activeTheme;
-        if (themeName == 'light') {
-          activeTheme = RecompTheme.lightTheme;
-        } else if (themeName == 'oled') {
-          activeTheme = RecompTheme.oledTheme;
-        } else {
-          activeTheme = RecompTheme.darkTheme;
-        }
-
-        return ValueListenableBuilder<String>(
-          valueListenable: appLanguageNotifier,
-          builder: (context, langCode, _) {
-            final isArabic = langCode == 'ar';
-            return MaterialApp(
-              title: isArabic ? 'درويد ريكومب' : 'DroidRecomp',
-              debugShowCheckedModeBanner: false,
-              theme: activeTheme,
-              locale: Locale(langCode),
-              builder: (context, child) {
-                return Directionality(
-                  textDirection: isArabic ? TextDirection.rtl : TextDirection.ltr,
-                  child: child!,
-                );
-              },
-              home: const MainNavigationScreen(),
+      valueListenable: appLanguageNotifier,
+      builder: (context, langCode, _) {
+        final isArabic = langCode == 'ar';
+        return MaterialApp(
+          title: isArabic ? 'درويد ريكومب' : 'DroidRecomp',
+          debugShowCheckedModeBanner: false,
+          theme: RecompTheme.liquidGlassTheme,
+          locale: Locale(langCode),
+          builder: (context, child) {
+            return Directionality(
+              textDirection: isArabic ? TextDirection.rtl : TextDirection.ltr,
+              child: child!,
             );
           },
+          home: const MainNavigationScreen(),
         );
       },
     );
@@ -825,7 +718,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   @override
   void initState() {
     super.initState();
-    _loadTheme();
     _loadLanguage();
     EcosystemRegistry.instance.ensureLoaded();
     CompanionStore.instance.init();
@@ -863,11 +755,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     }
   }
 
-  Future<void> _loadTheme() async {
-    final prefs = await SharedPreferences.getInstance();
-    final savedTheme = prefs.getString('app_theme') ?? 'dark';
-    appThemeNotifier.value = savedTheme;
-  }
 
   Future<void> _loadLanguage() async {
     final prefs = await SharedPreferences.getInstance();
@@ -884,20 +771,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   }
 
 
-  Future<void> _cycleTheme() async {
-    final current = appThemeNotifier.value;
-    String nextTheme;
-    if (current == 'dark') {
-      nextTheme = 'light';
-    } else if (current == 'light') {
-      nextTheme = 'oled';
-    } else {
-      nextTheme = 'dark';
-    }
-    appThemeNotifier.value = nextTheme;
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString('app_theme', nextTheme);
-  }
 
   Future<void> _loadCatalog() async {
     try {
@@ -1576,32 +1449,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
               );
             },
           ),
-          ValueListenableBuilder<String>(
-            valueListenable: appThemeNotifier,
-            builder: (context, themeName, _) {
-              String iconName;
-              Color iconColor;
-              String label;
-              if (themeName == 'light') {
-                iconName = 'glass';
-                iconColor = const Color(0xFF0066FF);
-                label = 'Liquid Glass';
-              } else if (themeName == 'oled') {
-                iconName = 'bolt';
-                iconColor = const Color(0xFF00FFCC);
-                label = 'OLED';
-              } else {
-                iconName = 'moon';
-                iconColor = RecompTheme.cyan;
-                label = 'Midnight';
-              }
-              return IconButton(
-                icon: AppSvgIcon(iconName, color: iconColor, size: 19),
-                tooltip: 'Theme: $label (Tap to switch)',
-                onPressed: _cycleTheme,
-              );
-            },
-          ),
           IconButton(
             icon: const AppSvgIcon('gamepad'),
             tooltip: appLanguageNotifier.value == 'ar' ? 'وضع المنصة المحمولة' : 'Handheld Console Mode',
@@ -1656,41 +1503,28 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           ),
         ],
       ),
-      body: LiquidGlassBackdrop(enabled: RecompTheme.isLight(context), child: screens[_currentIndex]),
-      bottomNavigationBar: BottomNavigationBar(
-        currentIndex: _currentIndex,
-        onTap: (index) {
-          if (index == 4) {
-            showSearch(
-              context: context,
-              delegate: GameSearchDelegate(games: _allGames, onSelect: _openGameDetail),
-            );
-            return;
-          }
-          setState(() => _currentIndex = index);
-        },
-        type: BottomNavigationBarType.fixed,
-        items: [
-          BottomNavigationBarItem(icon: const AppSvgIcon('explore'), activeIcon: const AppSvgIcon('explore'), label: AppL10n.tr('Discover')),
-          BottomNavigationBarItem(icon: const AppSvgIcon('grid'), activeIcon: const AppSvgIcon('grid'), label: AppL10n.tr('Browse')),
-          BottomNavigationBarItem(icon: const AppSvgIcon('memory'), activeIcon: const AppSvgIcon('memory'), label: AppL10n.tr('Emulators')),
-          BottomNavigationBarItem(icon: const AppSvgIcon('gamepad'), activeIcon: const AppSvgIcon('gamepad'), label: AppL10n.tr('Library')),
-          BottomNavigationBarItem(
-            icon: Container(
-              width: 32,
-              height: 32,
-              decoration: const BoxDecoration(
-                shape: BoxShape.circle,
-                gradient: LinearGradient(
-                  colors: [RecompTheme.cyan, RecompTheme.steelBlue],
-                ),
-              ),
-              child: const AppSvgIcon('search', color: RecompTheme.midnight, size: 18),
-            ),
-            label: AppL10n.tr('Search'),
-          ),
-        ],
+      extendBody: true,
+      body: LiquidGlassBackdrop(
+        child: Padding(
+          padding: const EdgeInsets.only(bottom: 76),
+          child: screens[_currentIndex],
+        ),
       ),
+      bottomNavigationBar: ExodeFloatingGlassDock(
+        currentIndex: _currentIndex,
+        tabs: [
+          (icon: 'explore', label: AppL10n.tr('Discover')),
+          (icon: 'grid', label: AppL10n.tr('Browse')),
+          (icon: 'memory', label: AppL10n.tr('Emulators')),
+          (icon: 'gamepad', label: AppL10n.tr('Library')),
+        ],
+        onSelectTab: (index) => setState(() => _currentIndex = index),
+        onSearchTap: () {
+          showSearch(
+            context: context,
+            delegate: GameSearchDelegate(games: _allGames, onSelect: _openGameDetail),
+          );
+        },      ),
     );
   }
 
@@ -4229,7 +4063,8 @@ class GameDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: CustomScrollView(
+      body: LiquidGlassBackdrop(
+        child: CustomScrollView(
         slivers: [
           SliverAppBar(
             expandedHeight: 240,
@@ -4804,6 +4639,7 @@ class GameDetailScreen extends StatelessWidget {
           ),
         ],
       ),
+      ),
     );
   }
 
@@ -4864,7 +4700,7 @@ class GameDetailScreen extends StatelessWidget {
                 children: [
                   Text(
                     '${game.name}',
-                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: Colors.white),
+                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: RecompTheme.frost),
                   ),
                   const SizedBox(height: 8),
                   if (loadingRel)
@@ -4872,12 +4708,12 @@ class GameDetailScreen extends StatelessWidget {
                       children: [
                         const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
                         const SizedBox(width: 10),
-                        Expanded(child: Text(statusText, style: const TextStyle(color: Colors.white70, fontSize: 13))),
+                        Expanded(child: Text(statusText, style: const TextStyle(color: RecompTheme.muted, fontSize: 13))),
                       ],
                     )
                   else if (apkAsset != null) ...[
                     Text(
-                      '📦 ${apkAsset!['name']} (${((apkAsset!['size'] as num? ?? 0) / (1024 * 1024)).toStringAsFixed(2)} MB)',
+                      '${apkAsset!['name']} (${((apkAsset!['size'] as num? ?? 0) / (1024 * 1024)).toStringAsFixed(2)} MB)',
                       style: const TextStyle(color: Color(0xFF34F2E8), fontWeight: FontWeight.w700, fontSize: 13),
                     ),
                     if (rel?['body'] != null && rel!['body'].toString().trim().isNotEmpty) ...[
@@ -4887,7 +4723,7 @@ class GameDetailScreen extends StatelessWidget {
                         padding: const EdgeInsets.all(10),
                         decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(8)),
                         child: SingleChildScrollView(
-                          child: Text(rel!['body'].toString(), style: const TextStyle(fontSize: 11.5, color: Colors.white70)),
+                          child: Text(rel!['body'].toString(), style: const TextStyle(fontSize: 11.5, color: RecompTheme.frost)),
                         ),
                       ),
                     ],
@@ -4895,7 +4731,7 @@ class GameDetailScreen extends StatelessWidget {
                     if (downloading) ...[
                       LinearProgressIndicator(value: progress > 0 ? progress : null, color: const Color(0xFF10B981)),
                       const SizedBox(height: 6),
-                      Text(statusText, style: const TextStyle(fontSize: 12, color: Colors.white70)),
+                      Text(statusText, style: const TextStyle(fontSize: 12, color: RecompTheme.muted)),
                     ] else
                       SizedBox(
                         width: double.infinity,
@@ -4946,7 +4782,7 @@ class GameDetailScreen extends StatelessWidget {
                         ),
                       ),
                   ] else ...[
-                    Text(statusText, style: const TextStyle(color: Colors.white70, fontSize: 13)),
+                    Text(statusText, style: const TextStyle(color: RecompTheme.muted, fontSize: 13)),
                     const SizedBox(height: 12),
                     SizedBox(
                       width: double.infinity,

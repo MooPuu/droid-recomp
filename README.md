@@ -13,7 +13,7 @@
 [![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-500%2B%20Playable%20%26%20Alpha-34F2E8?style=for-the-badge)](catalog.json)
 [![Emulators Hub](https://img.shields.io/badge/Emulators-60%20Curated%20Suites-34F2E8?style=for-the-badge)](emulators.json)
 [![BYOR Legal](https://img.shields.io/badge/Zero%20ROMs-100%25%20Legal%20BYOR-52B788?style=for-the-badge)](#-legal-compliance--byor-architecture)
-[![Themes](https://img.shields.io/badge/Themes-Midnight%20%7C%20Liquid%20Glass%20%7C%20OLED-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
+[![Themes](https://img.shields.io/badge/Themes-ExodeUI%20Liquid%20Glass%20UI-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
 [![Obtainium Ready](https://img.shields.io/badge/Sync-Obtainium%20Ready-F77F00?style=for-the-badge)](https://github.com/ImranR98/Obtainium)
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 **DroidRecomp** is the definitive open-source catalog, game launcher, and native Android application designed specifically for mobile retro gaming, game recompilations, source ports, and verified emulators. While traditional emulators interpret machine instructions dynamically with heavy performance overhead, **static recompilations and decompilations** recompile original game machine code directly into native ARM64 C/C++ or compile cleanly from reverse-engineered source trees.
 
-DroidRecomp indexes **500+ verified native Android ports and static recompilations** and **60 curated Android emulators (Free & Paid) + Mesa Turnip GPU driver suites** with step-by-step setup guides, hardware compatibility flags, dual English & Arabic localization, triple-theme switching (Midnight Slate, Cyber Frost Light, and Pure AMOLED Black), an integrated 1-tap game launcher with device app auto-detection, and deep-linking into **Obtainium** for seamless background updates.
+DroidRecomp indexes **500+ verified native Android ports and static recompilations** and **60 curated Android emulators (Free & Paid) + Mesa Turnip GPU driver suites** with step-by-step setup guides, hardware compatibility flags, dual English & Arabic localization, the ExodeUI Liquid Glass UI Kit design system, an integrated 1-tap game launcher with device app auto-detection, and deep-linking into **Obtainium** for seamless background updates.
 
 ---
 

@@ -3,8 +3,7 @@ import 'package:flutter/services.dart';
 import '../widgets/cached_boxart.dart';
 import '../widgets/svg_icons.dart';
 
-/// Dedicated D-Pad / Gamepad Handheld Console Shelf Mode for Odin 2, Retroid Pocket 5, Razer Edge, and TVs.
-/// 100% Pure SVG icons & bundled offline boxart loading.
+/// Handheld Console Shelf Mode — Styled exclusively with ExodeUI Liquid Glass UI Kit.
 class ConsoleShelfScreen extends StatefulWidget {
   final List<dynamic> allGames;
   final Set<String> installedIds;
@@ -75,7 +74,8 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
     final list = _items;
     final current = list.isNotEmpty ? list[_selectedIndex.clamp(0, list.length - 1)] : null;
     final isAr = widget.isAr;
-    const cyan = Color(0xFF34F2E8);
+    const accent = Color(0xFF007AFF);
+    const ink = Color(0xFF0B1320);
 
     return CallbackShortcuts(
       bindings: {
@@ -96,21 +96,21 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
         focusNode: _rootFocus,
         autofocus: true,
         child: Scaffold(
-          backgroundColor: const Color(0xFF070C16),
+          backgroundColor: const Color(0xFFF4EDE4),
           appBar: AppBar(
-            backgroundColor: Colors.transparent,
+            backgroundColor: Colors.white.withOpacity(0.55),
             elevation: 0,
             leading: IconButton(
-              icon: const AppSvgIcon('arrow_back', color: Colors.white, size: 20),
+              icon: const AppSvgIcon('arrow_back', color: ink, size: 20),
               onPressed: () => Navigator.of(context).pop(),
             ),
             title: Row(
               children: [
-                const AppSvgIcon('gamepad', color: cyan, size: 22),
+                const AppSvgIcon('gamepad', color: accent, size: 22),
                 const SizedBox(width: 8),
                 Text(
-                  isAr ? 'وضع المنصة المحمولة (Console UI)' : 'Handheld Console Mode',
-                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: Colors.white),
+                  isAr ? 'وضع المنصة المحمولة (Liquid Glass)' : 'Handheld Console Mode',
+                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: ink),
                 ),
               ],
             ),
@@ -118,7 +118,7 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
               FilterChip(
                 label: Text(isAr ? 'المثبتة فقط' : 'Installed Only', style: const TextStyle(fontSize: 11)),
                 selected: _installedOnly,
-                selectedColor: cyan.withOpacity(0.22),
+                selectedColor: accent.withOpacity(0.18),
                 onSelected: (v) => setState(() {
                   _installedOnly = v;
                   _selectedIndex = 0;
@@ -127,158 +127,170 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
               const SizedBox(width: 12),
             ],
           ),
-          body: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              if (current != null)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 14),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
+          body: LiquidGlassBackdrop(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (current != null)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 10),
+                    child: LiquidGlassCapsule(
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Container(
-                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                                  decoration: BoxDecoration(color: cyan, borderRadius: BorderRadius.circular(12)),
-                                  child: Text(
-                                    current.originFormatted.toString(),
-                                    style: const TextStyle(color: Color(0xFF070C16), fontWeight: FontWeight.w900, fontSize: 11),
-                                  ),
+                                Row(
+                                  children: [
+                                    Container(
+                                      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
+                                      decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(999)),
+                                      child: Text(
+                                        current.originFormatted.toString(),
+                                        style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 11),
+                                      ),
+                                    ),
+                                    const SizedBox(width: 8),
+                                    Expanded(
+                                      child: Text(
+                                        '${current.version} • ${current.engine}',
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: const TextStyle(color: Color(0xFF37475E), fontSize: 12, fontWeight: FontWeight.w600),
+                                      ),
+                                    ),
+                                  ],
                                 ),
-                                const SizedBox(width: 8),
+                                const SizedBox(height: 6),
                                 Text(
-                                  '${current.version} • ${current.engine}',
-                                  style: const TextStyle(color: Colors.white70, fontSize: 12),
+                                  current.name.toString(),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: ink),
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  (isAr && current.blurbAr.toString().isNotEmpty ? current.blurbAr : current.blurb).toString(),
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(fontSize: 12.5, color: Color(0xFF37475E)),
                                 ),
                               ],
                             ),
-                            const SizedBox(height: 6),
-                            Text(
-                              current.name.toString(),
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: Colors.white),
+                          ),
+                          const SizedBox(width: 12),
+                          ElevatedButton.icon(
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: accent,
+                              foregroundColor: Colors.white,
+                              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(999)),
                             ),
-                            const SizedBox(height: 4),
-                            Text(
-                              (isAr && current.blurbAr.toString().isNotEmpty ? current.blurbAr : current.blurb).toString(),
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(fontSize: 12.5, color: Colors.white70),
+                            onPressed: () => _activateCurrent(launchIfInstalled: true),
+                            icon: AppSvgIcon(
+                              widget.installedIds.contains(current.id) ? 'play' : 'external',
+                              size: 16,
+                              color: Colors.white,
                             ),
-                          ],
-                        ),
+                            label: Text(
+                              widget.installedIds.contains(current.id)
+                                  ? (isAr ? 'تشغيل' : 'LAUNCH')
+                                  : (isAr ? 'التفاصيل' : 'DETAILS'),
+                              style: const TextStyle(fontWeight: FontWeight.w900),
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(width: 12),
-                      ElevatedButton.icon(
-                        style: ElevatedButton.styleFrom(
-                          backgroundColor: cyan,
-                          foregroundColor: const Color(0xFF070C16),
-                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                    ),
+                  ),
+
+                Expanded(
+                  child: ListView.builder(
+                    controller: _scrollController,
+                    scrollDirection: Axis.horizontal,
+                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+                    itemCount: list.length,
+                    itemBuilder: (context, idx) {
+                      final g = list[idx];
+                      final focused = idx == _selectedIndex;
+                      return GestureDetector(
+                        onTap: () {
+                          setState(() => _selectedIndex = idx);
+                          _activateCurrent();
+                        },
+                        child: AnimatedContainer(
+                          duration: const Duration(milliseconds: 180),
+                          width: focused ? 158 : 140,
+                          margin: const EdgeInsets.only(right: 14),
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(18),
+                            border: Border.all(color: focused ? accent : Colors.white.withOpacity(0.9), width: focused ? 3.5 : 1.5),
+                            boxShadow: [
+                              BoxShadow(
+                                color: focused ? accent.withOpacity(0.35) : const Color(0xFF0F1E41).withOpacity(0.12),
+                                blurRadius: focused ? 22 : 12,
+                                offset: const Offset(0, 6),
+                              ),
+                            ],
+                          ),
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(15),
+                            child: Stack(
+                              fit: StackFit.expand,
+                              children: [
+                                CachedBoxartImage(
+                                  url: g.cover.toString(),
+                                  gameId: g.id.toString(),
+                                  fit: BoxFit.cover,
+                                  fallbackBuilder: () => Container(
+                                    color: Colors.white70,
+                                    child: const Center(child: AppSvgIcon('gamepad', color: ink, size: 34)),
+                                  ),
+                                ),
+                                if (widget.installedIds.contains(g.id))
+                                  Positioned(
+                                    top: 8,
+                                    right: 8,
+                                    child: Container(
+                                      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
+                                      decoration: BoxDecoration(
+                                        color: const Color(0xFF0D9F58),
+                                        borderRadius: BorderRadius.circular(999),
+                                      ),
+                                      child: const AppSvgIcon('play', size: 12, color: Colors.white),
+                                    ),
+                                  ),
+                              ],
+                            ),
+                          ),
                         ),
-                        onPressed: () => _activateCurrent(launchIfInstalled: true),
-                        icon: AppSvgIcon(
-                          widget.installedIds.contains(current.id) ? 'play' : 'external',
-                          size: 16,
-                          color: const Color(0xFF070C16),
-                        ),
-                        label: Text(
-                          widget.installedIds.contains(current.id)
-                              ? (isAr ? 'تشغيل' : 'LAUNCH')
-                              : (isAr ? 'التفاصيل' : 'DETAILS'),
-                          style: const TextStyle(fontWeight: FontWeight.w900),
-                        ),
-                      ),
-                    ],
+                      );
+                    },
                   ),
                 ),
 
-              Expanded(
-                child: ListView.builder(
-                  controller: _scrollController,
-                  scrollDirection: Axis.horizontal,
-                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
-                  itemCount: list.length,
-                  itemBuilder: (context, idx) {
-                    final g = list[idx];
-                    final focused = idx == _selectedIndex;
-                    return GestureDetector(
-                      onTap: () {
-                        setState(() => _selectedIndex = idx);
-                        _activateCurrent();
-                      },
-                      child: AnimatedContainer(
-                        duration: const Duration(milliseconds: 160),
-                        width: focused ? 156 : 140,
-                        margin: const EdgeInsets.only(right: 14),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(color: focused ? cyan : Colors.white12, width: focused ? 3 : 1),
-                          boxShadow: focused
-                              ? [BoxShadow(color: cyan.withOpacity(0.35), blurRadius: 18, spreadRadius: 1)]
-                              : null,
-                        ),
-                        child: ClipRRect(
-                          borderRadius: BorderRadius.circular(11),
-                          child: Stack(
-                            fit: StackFit.expand,
-                            children: [
-                              CachedBoxartImage(
-                                url: g.cover.toString(),
-                                gameId: g.id.toString(),
-                                fit: BoxFit.cover,
-                                fallbackBuilder: () => Container(
-                                  color: const Color(0xFF0E172A),
-                                  child: const Center(child: AppSvgIcon('gamepad', color: Colors.white38, size: 34)),
-                                ),
-                              ),
-                              if (widget.installedIds.contains(g.id))
-                                Positioned(
-                                  top: 8,
-                                  right: 8,
-                                  child: Container(
-                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-                                    decoration: BoxDecoration(
-                                      color: const Color(0xFF10B981),
-                                      borderRadius: BorderRadius.circular(8),
-                                    ),
-                                    child: const AppSvgIcon('play', size: 12, color: Colors.black),
-                                  ),
-                                ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    );
-                  },
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
+                  child: LiquidGlassCapsule(
+                    borderRadius: 999,
+                    padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
+                    child: Wrap(
+                      spacing: 16,
+                      runSpacing: 6,
+                      alignment: WrapAlignment.center,
+                      children: [
+                        _hudHint('D-Pad', isAr ? 'تصفح' : 'Navigate'),
+                        _hudHint('A', isAr ? 'التفاصيل' : 'Details'),
+                        _hudHint('X', isAr ? 'تشغيل' : 'Launch'),
+                        _hudHint('Y', isAr ? 'المثبتة' : 'Installed'),
+                        _hudHint('B', isAr ? 'رجوع' : 'Back'),
+                      ],
+                    ),
+                  ),
                 ),
-              ),
-
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-                decoration: const BoxDecoration(
-                  color: Color(0xFF0B1220),
-                  border: Border(top: BorderSide(color: Colors.white12)),
-                ),
-                child: Wrap(
-                  spacing: 18,
-                  runSpacing: 6,
-                  alignment: WrapAlignment.center,
-                  children: [
-                    _hudHint('D-Pad', isAr ? 'تصفح الألعاب' : 'Navigate Shelf'),
-                    _hudHint('A', isAr ? 'فتح التفاصيل' : 'Open Details'),
-                    _hudHint('X', isAr ? 'تشغيل فوري' : 'Quick Launch'),
-                    _hudHint('Y', isAr ? 'فلتر المثبتة' : 'Toggle Installed'),
-                    _hudHint('B', isAr ? 'رجوع' : 'Exit Console UI'),
-                  ],
-                ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -290,16 +302,16 @@ class _ConsoleShelfScreenState extends State<ConsoleShelfScreen> {
       mainAxisSize: MainAxisSize.min,
       children: [
         Container(
-          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
           decoration: BoxDecoration(
-            color: const Color(0xFF34F2E8).withOpacity(0.15),
-            borderRadius: BorderRadius.circular(6),
-            border: Border.all(color: const Color(0xFF34F2E8).withOpacity(0.4)),
+            color: Colors.white.withOpacity(0.85),
+            borderRadius: BorderRadius.circular(999),
+            border: Border.all(color: Colors.white),
           ),
-          child: Text(key, style: const TextStyle(color: Color(0xFF34F2E8), fontSize: 11, fontWeight: FontWeight.w800)),
+          child: Text(key, style: const TextStyle(color: Color(0xFF007AFF), fontSize: 11, fontWeight: FontWeight.w800)),
         ),
         const SizedBox(width: 5),
-        Text(label, style: const TextStyle(color: Colors.white70, fontSize: 11.5)),
+        Text(label, style: const TextStyle(color: Color(0xFF0B1320), fontSize: 11.5, fontWeight: FontWeight.w700)),
       ],
     );
   }

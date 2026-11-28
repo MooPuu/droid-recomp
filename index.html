@@ -6,20 +6,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>DroidRecomp — Native Console & PC Recompilations for Android</title>
   <meta name="description" content="The definitive hub for console and classic PC game static recompilations and native source ports running on Android. Bring your own ROM, play at 120 FPS.">
-  <meta name="theme-color" content="#0B1220">
+  <meta name="theme-color" content="#F4EDE4">
 
   <!-- PWA & Mobile Web App -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="manifest.json">
   <meta name="application-name" content="DroidRecomp">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="DroidRecomp">
 
   <!-- Open Graph & Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="DroidRecomp — Native Console & PC Recompilations for Android">
-  <meta property="og:description" content="484 verified native Android static recompilations, decompilations, and ports + 60 emulators & 24+ companion tools.">
+  <meta property="og:description" content="484 verified native Android static recompilations, decompilations, and ports + 60 emulators & 24+ companion tools in Liquid Glass UI.">
   <meta property="og:image" content="https://moopuu.github.io/droid-recomp/DroidRecomp%20Logo.svg">
   <meta property="og:site_name" content="DroidRecomp">
 
@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=4.0.0">
+  <link rel="stylesheet" href="styles.css?v=5.0.0">
 
   <style>
     #search-modal[hidden],
@@ -48,24 +48,37 @@
   </style>
 </head>
 <body data-platform="android" data-ui="auto">
-  <!-- Dynamic Ambient & Liquid Glass Aurora Backdrop -->
+  <!-- SVG Optical Refraction Filter Definition -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+    <defs>
+      <filter id="exode-liquid-refract" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" result="noise" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- EXODEUI LIQUID GLASS MOVING COLOR SPHERES WALLPAPER -->
   <div class="backdrop" aria-hidden="true">
     <div id="backdrop-img" class="backdrop-img"></div>
-    <span class="glow glow-primary"></span>
-    <span class="glow glow-secondary"></span>
+    <span class="lg-sphere lg-sphere-azure"></span>
+    <span class="lg-sphere lg-sphere-coral"></span>
+    <span class="lg-sphere lg-sphere-violet"></span>
+    <span class="lg-sphere lg-sphere-gold"></span>
+    <span class="lg-sphere lg-sphere-emerald"></span>
   </div>
 
-  <!-- DESKTOP / TOP HEADER -->
+  <!-- FLOATING EXODEUI LIQUID GLASS CAPSULE HEADER -->
   <header class="top-nav" id="top-nav">
     <div class="top-in">
       <a class="brand" href="#" data-nav="discover">
         <div class="brand-logo">
-          <img src="DroidRecomp Logo.svg" width="36" height="36" alt="DroidRecomp Logo" class="brand-logo-img">
+          <img src="DroidRecomp Logo.svg" width="34" height="34" alt="DroidRecomp Logo" class="brand-logo-img">
         </div>
         <span class="brand-name">Droid<b>Recomp</b></span>
       </a>
 
-      <!-- Desktop Navigation Links -->
+      <!-- Capsule Tab Navigation -->
       <nav class="main-nav desktop-only" aria-label="Main Navigation">
         <a href="#discover" data-nav="discover" class="nav-link on">Discover</a>
         <a href="#all" data-nav="all" class="nav-link">All Recomps</a>
@@ -77,7 +90,7 @@
         <a href="#library" data-nav="library" class="nav-link">Library <span class="badge-count" id="saved-count">0</span></a>
       </nav>
 
-      <!-- Header Actions (100% Pure SVG Icons) -->
+      <!-- Liquid Glass Capsule Actions (Pure SVG Icons) -->
       <div class="top-actions">
         <button type="button" class="search-trigger-btn desktop-only" id="search-open" aria-label="Search & Command Palette">
           <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2.2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
@@ -89,12 +102,6 @@
           <!-- Surprise Me Random Roulette -->
           <button type="button" class="icon-chip" id="random-roulette-btn" onclick="window.DroidRecompFeatures && window.DroidRecompFeatures.spinRandomGame()" title="Surprise Me — Random Compatible Recomp" aria-label="Random Game">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg>
-          </button>
-
-          <!-- Theme Switcher (Midnight / ExodeUI Liquid Glass / AMOLED) -->
-          <button type="button" class="icon-chip" id="theme-toggle" title="Switch Theme (Midnight / Liquid Glass / OLED)" aria-label="Switch Theme">
-            <svg class="theme-icon" id="theme-icon" viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" fill="none" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            <span id="theme-label" class="sr-only">Midnight</span>
           </button>
 
           <!-- Language Switcher -->
@@ -133,7 +140,7 @@
       </div>
     </div>
 
-    <!-- Origin Sub-Navigation Bar -->
+    <!-- Origin Sub-Navigation Capsule Bar -->
     <div class="sub-nav-bar" id="sub-nav-bar" style="display: none;">
       <div class="sub-nav-in">
         <div class="origin-pills" id="origin-pills">
@@ -174,31 +181,34 @@
     <div id="view-content"></div>
   </main>
 
-  <!-- MOBILE BOTTOM NAVIGATION -->
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
-    <a href="#discover" data-nav="discover" class="mobile-nav-item on">
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-      <span>Discover</span>
-    </a>
-    <a href="#all" data-nav="all" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-      <span>Browse</span>
-    </a>
-    <a href="#tools" data-nav="tools" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-      <span>Tools</span>
-    </a>
-    <a href="#library" data-nav="library" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/><path d="M12 9v6M9 12h6"/></svg>
-      <span>Library</span>
-    </a>
-    <button type="button" class="mobile-nav-item" id="mobile-search-btn">
-      <div class="mobile-nav-search-bubble">
-        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2.2"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
-      </div>
-      <span>Search</span>
+  <!-- EXODEUI LIQUID GLASS PILL TAB BAR + DETACHED SEARCH ORB -->
+  <div class="exode-dock-wrap" id="exode-dock-wrap">
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#discover" data-nav="discover" class="mobile-nav-item on">
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        <span>Discover</span>
+      </a>
+      <a href="#all" data-nav="all" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Browse</span>
+      </a>
+      <a href="#emulators" data-nav="emulators" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        <span>Emulators</span>
+      </a>
+      <a href="#tools" data-nav="tools" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        <span>Tools</span>
+      </a>
+      <a href="#library" data-nav="library" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="8" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/><path d="M12 9v6M9 12h6"/></svg>
+        <span>Library</span>
+      </a>
+    </nav>
+    <button type="button" class="exode-search-orb" id="mobile-search-btn" aria-label="Search">
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="2.3"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.35-4.35"/></svg>
     </button>
-  </nav>
+  </div>
 
   <!-- SEARCH & COMMAND PALETTE MODAL -->
   <div class="search-overlay" id="search-modal" hidden style="display: none;">
@@ -212,10 +222,10 @@
       </div>
       <div class="search-quick-tags">
         <span>Quick:</span>
-        <button type="button" class="tag-chip" data-query=">glass">Liquid Glass Theme</button>
         <button type="button" class="tag-chip" data-query="Zelda">Zelda</button>
         <button type="button" class="tag-chip" data-query="N64Recomp">N64Recomp</button>
         <button type="button" class="tag-chip" data-query="Xbox 360">Xbox 360</button>
+        <button type="button" class="tag-chip" data-query=">engines">Engines</button>
         <button type="button" class="tag-chip" data-query=">random">Surprise Me</button>
       </div>
       <div class="search-results" id="search-results" role="listbox"></div>
@@ -296,7 +306,7 @@
         </div>
         <div class="foot-col">
           <h4 id="foot-col-tools">Tools & Legal</h4>
-          <a href="#tools" id="foot-link-tools">20+ ROM & Hardware Tools</a>
+          <a href="#tools" id="foot-link-tools">24+ ROM & Hardware Tools</a>
           <a href="#how" id="foot-link-how">How to Setup ROMs</a>
           <a href="#obtainium" id="foot-obtainium-link">Obtainium JSON Pack</a>
           <a href="#submit" id="foot-link-submit">Submit New Port</a>
@@ -311,12 +321,12 @@
   </footer>
 
   <div id="gamepad-hud" class="gamepad-hud" hidden></div>
-  <script src="svg_icons.js?v=4.0.0"></script>
-  <script src="catalog.js?v=4.0.0"></script>
-  <script src="emulators.js?v=4.0.0"></script>
-  <script src="package_registry.js?v=4.0.0"></script>
-  <script src="hashes.js?v=4.0.0"></script>
-  <script src="web_features.js?v=4.0.0"></script>
-  <script src="app.js?v=4.0.0"></script>
+  <script src="svg_icons.js?v=5.0.0"></script>
+  <script src="catalog.js?v=5.0.0"></script>
+  <script src="emulators.js?v=5.0.0"></script>
+  <script src="package_registry.js?v=5.0.0"></script>
+  <script src="hashes.js?v=5.0.0"></script>
+  <script src="web_features.js?v=5.0.0"></script>
+  <script src="app.js?v=5.0.0"></script>
 </body>
 </html>
