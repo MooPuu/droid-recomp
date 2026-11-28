@@ -7,13 +7,13 @@
 ### The Definitive Hub for Native Console & PC Recompilations & Emulators on Android
 
 [![GitHub Pages](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-34F2E8?style=for-the-badge&logo=github&logoColor=0B1220)](https://moopuu.github.io/droid-recomp/)
-[![Download APK](https://img.shields.io/badge/Download-Android%20APK%20(v1.0.0)-34F2E8?style=for-the-badge&logo=android&logoColor=0B1220)](https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk)
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK%20(v5.3.0)-34F2E8?style=for-the-badge&logo=android&logoColor=0B1220)](https://github.com/MooPuu/droid-recomp/releases/download/v5.3.0/DroidRecomp-v5.3.0-release.apk)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://moopuu.github.io/droid-recomp/)
 [![License](https://img.shields.io/badge/License-MIT-377BB6?style=for-the-badge)](LICENSE)
-[![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-500%2B%20Playable%20%26%20Alpha-34F2E8?style=for-the-badge)](catalog.json)
+[![Catalog Size](https://img.shields.io/badge/Verified%20Recomps-484%20Playable%20%26%20Alpha-34F2E8?style=for-the-badge)](catalog.json)
 [![Emulators Hub](https://img.shields.io/badge/Emulators-60%20Curated%20Suites-34F2E8?style=for-the-badge)](emulators.json)
 [![BYOR Legal](https://img.shields.io/badge/Zero%20ROMs-100%25%20Legal%20BYOR-52B788?style=for-the-badge)](#-legal-compliance--byor-architecture)
-[![Themes](https://img.shields.io/badge/Themes-ExodeUI%20Liquid%20Glass%20UI-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
+[![Themes](https://img.shields.io/badge/Themes-4%20Liquid%20Glass%20Themes-377BB6?style=for-the-badge)](https://moopuu.github.io/droid-recomp/)
 [![Obtainium Ready](https://img.shields.io/badge/Sync-Obtainium%20Ready-F77F00?style=for-the-badge)](https://github.com/ImranR98/Obtainium)
 
 <p align="center">
@@ -21,10 +21,10 @@
 </p>
 
 <p align="center">
-  <img src="./docs/assets/app_showcase.png" alt="DroidRecomp Native Android App Showcase" width="940" />
+  <img src="./docs/assets/app_showcase.png" alt="DroidRecomp Native Android App Showcase" width="960" />
 </p>
 
-[**🌐 Launch Live Web App**](https://moopuu.github.io/droid-recomp/) • [**📲 Download APK**](https://github.com/MooPuu/droid-recomp/releases/download/v1.0.0/DroidRecomp-v1.0.0-release.apk) • [**🎮 Browse Recomps**](https://moopuu.github.io/droid-recomp/#all) • [**⚡ Emulators Hub**](https://moopuu.github.io/droid-recomp/#emulators) • [**🧰 Tools Hub**](https://moopuu.github.io/droid-recomp/#tools) • [**🛠️ Submit Port**](https://moopuu.github.io/droid-recomp/#submit) • [**📥 Obtainium Pack**](https://moopuu.github.io/droid-recomp/#obtainium)
+[**🌐 Launch Live Web App**](https://moopuu.github.io/droid-recomp/) • [**📲 Download APK (v5.3.0)**](https://github.com/MooPuu/droid-recomp/releases/download/v5.3.0/DroidRecomp-v5.3.0-release.apk) • [**🎮 Browse Recomps**](https://moopuu.github.io/droid-recomp/#all) • [**⚡ Emulators Hub**](https://moopuu.github.io/droid-recomp/#emulators) • [**🧰 Tools Hub**](https://moopuu.github.io/droid-recomp/#tools) • [**🛠️ Submit Port**](https://moopuu.github.io/droid-recomp/#submit) • [**📥 Obtainium Pack**](https://moopuu.github.io/droid-recomp/#obtainium)
 
 ---
 
@@ -48,7 +48,7 @@ DroidRecomp indexes **500+ verified native Android ports and static recompilatio
         <li><b>Mobile Bottom Navigation:</b> 5-tab responsive touch navigation (Discover, Browse, Emulators, Library, Guide).</li>
         <li><b>Native Flutter Android App:</b> Full native Android app with smart APK package recognition, manual app linking, and direct intent launching.</li>
         <li><b>Dual Language Support:</b> Complete English & Arabic RTL localization across both Web and Android platforms.</li>
-        <li><b>Triple Theme Engine:</b> Midnight Dark Slate, ExodeUI Liquid Glass, and Pure AMOLED OLED Black.</li>
+        <li><b>Quad Liquid Glass Theme Engine:</b> Light Glass, Dark Midnight Glass, OLED Black Glass, and Cyber Emerald Glass across Web and Android.</li>
       </ul>
     </td>
     <td width="50%">
