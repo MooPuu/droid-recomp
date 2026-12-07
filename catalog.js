@@ -562,7 +562,7 @@ window.RECOMP_CATALOG = {
       "game": "Pokemon Gen 1",
       "origin": "gb",
       "type": "Static Recomp",
-      "version": "v0.4.8",
+      "version": "v0.4.10",
       "status": "Verified Playable",
       "author": "Community Porters",
       "repo": "bryanthaboi/gen1recomp",
@@ -606,8 +606,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-11-17",
-      "release_date": "2025-09-02",
+      "updated_at": "2026-12-07",
+      "release_date": "2026-12-07",
       "direct_apk_url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.8/gen1recomp-0.4.8-android.apk",
       "apk_size_mb": 44.4,
       "download_available": true,
@@ -2096,7 +2096,7 @@ window.RECOMP_CATALOG = {
       "game": "Need for Speed: Underground 2",
       "origin": "pc_classic",
       "type": "Static Recomp",
-      "version": "v0.14.17",
+      "version": "v0.14.19",
       "status": "Verified Playable",
       "author": "codepdbh",
       "repo": "codepdbh/nfsu2-recompiled",
@@ -2140,8 +2140,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "تم اختباره بنجاح مع تعريف Adreno Turnip Vulkan"
       ],
-      "updated_at": "2026-11-20",
-      "release_date": "2026-11-23",
+      "updated_at": "2026-12-07",
+      "release_date": "2026-12-07",
       "direct_apk_url": "https://github.com/codepdbh/nfsu2-recompiled/releases/download/v0.14.17/NFSU2-AndroidEvolved-v0.14.17-arm64.apk",
       "apk_size_mb": 67.2,
       "download_available": true,
@@ -2745,7 +2745,7 @@ window.RECOMP_CATALOG = {
       "game": "Black",
       "origin": "xbox",
       "type": "Static Recomp",
-      "version": "v1.8.1",
+      "version": "v1.9.1",
       "status": "Verified Playable",
       "author": "RanggaCasper",
       "repo": "RanggaCasper/Black-Android",
@@ -2789,8 +2789,8 @@ window.RECOMP_CATALOG = {
         "تعيين تلقائي كامل لأذرع التحكم الخارجية",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-11-01",
-      "release_date": "2026-11-01",
+      "updated_at": "2026-12-06",
+      "release_date": "2026-12-06",
       "direct_apk_url": "https://github.com/RanggaCasper/Black-Android/releases/download/v1.8.1/Black-1.8.1.apk",
       "apk_size_mb": 21.3,
       "download_available": true,
@@ -2981,7 +2981,7 @@ window.RECOMP_CATALOG = {
       "game": "Diablo 1 & Hellfire",
       "origin": "switch",
       "type": "Native Engine Port",
-      "version": "v2.3.8",
+      "version": "v2.3.9",
       "status": "Verified Playable",
       "author": "diasurgical",
       "repo": "jhaizhou-ops/d2r-mobile",
@@ -3025,8 +3025,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-12-03",
-      "release_date": "2026-12-03",
+      "updated_at": "2026-12-07",
+      "release_date": "2026-12-07",
       "direct_apk_url": "https://github.com/jhaizhou-ops/d2r-mobile/releases/download/v2.3.5/D2RMobile-android.apk",
       "apk_size_mb": 34.0,
       "download_available": true,
@@ -3748,7 +3748,7 @@ window.RECOMP_CATALOG = {
       "game": "Resident Evil 4",
       "origin": "gc",
       "type": "Decompilation",
-      "version": "1.2.5",
+      "version": "1.2.8",
       "status": "Verified Playable",
       "author": "andiweli",
       "repo": "Andiweli/CubeEvil4-Android",
@@ -3792,8 +3792,8 @@ window.RECOMP_CATALOG = {
         "أزرار تحكم باللمس قابلة للتخصيص ودعم التصويب بالجيروسكوب",
         "معالجة تظليل عالية الكفاءة وموفرة للطاقة"
       ],
-      "updated_at": "2026-12-03",
-      "release_date": "2026-12-03",
+      "updated_at": "2026-12-06",
+      "release_date": "2026-12-06",
       "direct_apk_url": "https://github.com/Andiweli/CubeEvil4-Android/releases/download/1.1.6/CubeEvil4-1.1.6-Android.apk",
       "apk_size_mb": 23.3,
       "download_available": true,
@@ -28520,5 +28520,5 @@ window.RECOMP_CATALOG = {
       "cover_cdn": "https://moopuu.github.io/droid-recomp/covers/xenogears.jpg?v=5.3"
     }
   ],
-  "updated": "2026-12-04T06:41:36Z"
+  "updated": "2026-12-07T18:52:57Z"
 };
